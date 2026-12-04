@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI議事録ツールのデータの保存場所、暗号化、AI学習、削除、SSOや二要素認証を、Circleback・Notta・tl;dv・Fireflies・Krisp・PLAUDの公式セキュリティ情報に沿って、2026年12月4日時点で整理します。">
+  <title>AI議事録の情報漏洩対策は？セキュリティ比較と導入前のチェック項目【2026年12月】</title>
+  <link rel="canonical" href="https://notetakernotes.com/ja/ai-gijiroku-security.html">
+  <meta property="og:site_name" content="Notetaker Notes">
+  <meta property="og:title" content="AI議事録の情報漏洩対策は？セキュリティ比較と導入前のチェック項目【2026年12月】">
+  <meta property="og:description" content="AI議事録ツールのデータの保存場所、暗号化、AI学習、削除、SSOや二要素認証を、Circleback・Notta・tl;dv・Fireflies・Krisp・PLAUDの公式セキュリティ情報に沿って、2026年12月4日時点で整理します。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://notetakernotes.com/ja/ai-gijiroku-security.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://notetakernotes.com/ogp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI議事録の情報漏洩対策は？セキュリティ比較と導入前のチェック項目【2026年12月】">
+  <meta name="twitter:description" content="AI議事録ツールのデータの保存場所、暗号化、AI学習、削除、SSOや二要素認証を、Circleback・Notta・tl;dv・Fireflies・Krisp・PLAUDの公式セキュリティ情報に沿って、2026年12月4日時点で整理します。">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,system-ui,sans-serif;} h1,h2,h3,.prose{font-family:inherit;line-height:1.8;}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "AI議事録の情報漏洩対策は？セキュリティ比較と導入前のチェック項目",
+      "description": "AI議事録ツールのデータの保存場所、暗号化、AI学習、削除、SSOや二要素認証を、Circleback・Notta・tl;dv・Fireflies・Krisp・PLAUDの公式セキュリティ情報に沿って、2026年12月4日時点で整理します。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "url": "https://notetakernotes.com/ja/ai-gijiroku-security.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Notetaker Notes",
+        "url": "https://notetakernotes.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AI議事録ツールは会議データを学習に使いますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "確認した公式案内では、Circleback、tl;dv、Firefliesは顧客の会議データを学習に使わないと書かれています。PLAUDは初期設定では使わず、明示的な同意が必要です。Nottaは生成AI（要約）の学習にはいずれのプランでも提供せず、音声認識用データの提供はプランにより異なります（Circlebackのセキュリティ案内、Nottaのセキュリティページ、tl;dvのAboutページ、Firefliesのセキュリティページ、PLAUD日本向けトラストページ、2026年12月4日確認）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "tl;dvで会議を削除したあと、バックアップは残りますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式ヘルプ「How to Delete Meetings」では、削除は永久で、リサイクルビンはなく、バックアップを保持せず、利用者もtl;dvのサポートも復旧できない、と案内されています（tl;dvヘルプ：会議の削除、2026年12月4日確認）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PLAUDはSSOや二要素認証に対応していますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PLAUD Teamの公式FAQでは、ソーシャルSSO（Google／Apple）に対応し、エンタープライズSSO（SAML、Okta、Microsoft Entra ID等）には対応していない、と書かれています。リリースノート（2026年4月21日）では、メールログインの2段階認証をアカウント設定で有効化できる、と案内されています（PLAUD Teamの公式ページ、PLAUDのリリースノート、2026年12月4日確認）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "録音していることは会議の相手に伝わりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Circlebackはボット参加時のチャット通知をオフにできないと案内しています。Notta、tl;dv、Fireflies、Krispにも、表示や通知、同意を求める機能の案内があります。PLAUDの公式ガイドは、録音前に相手へ伝え同意を得るよう案内しており、サービス側の自動通知は確認した公式ページでは見当たりませんでした。法令上の告知義務はサービス機能だけでは判断できません（Circlebackのエンタープライズ案内、PLAUDの録音ガイド、2026年12月4日確認）。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Notetaker Notes 日本語版</a>
+      <nav aria-label="メイン">
+        <ul class="nav-list">
+          <li><a href="./">AI議事録の比較</a></li>
+          <li><a href="ai-gijiroku-free.html">無料で使う</a></li>
+          <li><a href="../disclosure.html">広告について</a></li>
+          <li><a href="../privacy.html">プライバシー</a></li>
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <aside class="disclosure"><p><strong>【PR】本ページはアフィリエイト広告を含みます。</strong>リンク先でお申し込み・ご購入があると、当サイトが報酬を受け取ることがあります（お支払い額は変わりません）。掲載しているツールを当サイトが実際に使って試したレビューではありません。料金・対応言語は2026年12月4日（日本時間）に各社の公式ページで確認した内容で、変更されることがあります。お申し込み前に必ず公式ページで最新情報をご確認ください。</p></aside>
+      <article>
+        <header class="article-head">
+          <p class="eyebrow">2026年12月4日確認</p>
+          <h1>AI議事録の情報漏洩対策は？セキュリティ比較と導入前のチェック項目</h1>
+        </header>
+        <div class="prose">
+<p>AI議事録ツールを会社やチームで導入する際には、文字起こしや要約機能だけでなく、情報漏洩対策やデータの取り扱いを確認することが重要です。会議には、顧客情報、個人情報、未公開の事業計画などが含まれる場合があります。録音データや議事録がどこに保存され、誰が閲覧できるのかを導入前に整理しておきましょう。</p>
+<p>この記事では、AI議事録ツールのセキュリティに関する公式情報と、社内で決めておきたい運用ルールを解説します。特定のサービスで情報漏洩が起きたかどうかを調査・評価するものではありません。掲載しているツールを当サイトが実際に使って試したレビューでもありません。中小企業向けの選定観点は<a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a>、ChatGPTで議事録を作る場合のデータの扱いは<a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a>もご覧ください。</p>
+
+<h2 id="checklist">AI議事録の情報漏洩対策で確認したい8項目</h2>
+<p>導入前に、各サービスのセキュリティページやプライバシーポリシーで、以下の項目を確認しましょう。</p>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">導入前に確認したいセキュリティ項目</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">確認する内容</th>
+</tr></thead><tbody>
+<tr><th scope="row">データの保存場所</th><td><span class="col-name">確認する内容</span>保存先の国・地域、クラウド事業者</td></tr>
+<tr><th scope="row">暗号化</th><td><span class="col-name">確認する内容</span>通信時・保存時の暗号化</td></tr>
+<tr><th scope="row">AI学習への利用</th><td><span class="col-name">確認する内容</span>録音や議事録がモデルの学習に利用されるか</td></tr>
+<tr><th scope="row">データ保持期間</th><td><span class="col-name">確認する内容</span>保存期間、自動削除の設定</td></tr>
+<tr><th scope="row">データ削除</th><td><span class="col-name">確認する内容</span>手動削除、退会後の取り扱い</td></tr>
+<tr><th scope="row">ログイン認証</th><td><span class="col-name">確認する内容</span>SSO・二要素認証への対応</td></tr>
+<tr><th scope="row">管理者機能</th><td><span class="col-name">確認する内容</span>閲覧権限、外部共有の制限</td></tr>
+<tr><th scope="row">第三者認証・監査</th><td><span class="col-name">確認する内容</span>SOC 2、ISO 27001などの対応状況</td></tr>
+</tbody></table></div>
+<p>第三者認証・監査への対応だけで判断せず、契約するプランで利用できる機能や、自社の情報管理規程との整合性も確認することが大切です。</p>
+
+<h2 id="compare">AI議事録ツール6社のセキュリティ比較</h2>
+<h3>データの保存場所・暗号化・AI学習</h3>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">保存場所・暗号化・AI学習の公式案内</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">保存場所</th>
+<th scope="col">暗号化</th>
+<th scope="col">AI学習への利用</th>
+</tr></thead><tbody>
+<tr><th scope="row">Circleback</th><td><span class="col-name">保存場所</span>米国でホストおよび処理すると記載</td><td><span class="col-name">暗号化</span>保存時・通信時</td><td><span class="col-name">AI学習への利用</span>顧客データを学習に使用しない</td></tr>
+<tr><th scope="row">Notta</th><td><span class="col-name">保存場所</span>AWS東京リージョン</td><td><span class="col-name">暗号化</span>英語ヘルプは通信TLS 1.2・保存時AES-256。法人向けFAQは通信データについてAES128とも記載</td><td><span class="col-name">AI学習への利用</span>AI要約の自然言語処理エンジンの学習には提供しない。音声認識の学習条件はプランにより異なる</td></tr>
+<tr><th scope="row">tl;dv</th><td><span class="col-name">保存場所</span>EU域内、AWSフランクフルトおよびGoogle Cloud</td><td><span class="col-name">暗号化</span>AES-256。保存時・通信時の暗号化</td><td><span class="col-name">AI学習への利用</span>会議データを学習に使用しない</td></tr>
+<tr><th scope="row">Fireflies</th><td><span class="col-name">保存場所</span>標準では米国のAWSおよびGCP。EnterpriseのPrivate StorageはEUに保存し、処理は米国</td><td><span class="col-name">暗号化</span>AES-256・TLS 1.2</td><td><span class="col-name">AI学習への利用</span>会議データを学習に使用しない</td></tr>
+<tr><th scope="row">Krisp</th><td><span class="col-name">保存場所</span>標準では米国。Voice Translation向けにEUリージョン、顧客管理バケットの選択肢あり</td><td><span class="col-name">暗号化</span>AES-256・TLS 1.2以上</td><td><span class="col-name">AI学習への利用</span>外部AI事業者の学習をオプトアウト。プロバイダーは顧客データで学習しないと記載</td></tr>
+<tr><th scope="row">PLAUD</th><td><span class="col-name">保存場所</span>米国、欧州（フランクフルト）、シンガポール、日本のAWSリージョン</td><td><span class="col-name">暗号化</span>AES-256・TLS 1.2以上</td><td><span class="col-name">AI学習への利用</span>初期設定では学習に使用しない。明示的な同意（オプトイン）が必要</td></tr>
+</tbody></table></div>
+<p>（<a href="https://circleback.ai/enterprise" target="_blank" rel="noopener">Circlebackのエンタープライズ案内</a>、<a href="https://circleback.ai/docs/support/security/security" target="_blank" rel="noopener">Circlebackのセキュリティ案内</a>、<a href="https://www.notta.ai/security" target="_blank" rel="noopener">Nottaのセキュリティページ</a>、<a href="https://support.notta.ai/hc/en-us/articles/4403031459355" target="_blank" rel="noopener">Nottaヘルプ（英語）：セキュリティ</a>、<a href="https://www.notta.ai/business/faq" target="_blank" rel="noopener">Nottaの法人向けFAQ</a>、<a href="https://tldv.io/about-us/" target="_blank" rel="noopener">tl;dvのAboutページ</a>、<a href="https://guide.fireflies.ai/articles/9596505232" target="_blank" rel="noopener">Firefliesヘルプ：保存場所</a>、<a href="https://fireflies.ai/security" target="_blank" rel="noopener">Firefliesのセキュリティページ</a>、<a href="https://krisp.ai/security-for-ai-meeting-assistant/" target="_blank" rel="noopener">Krispのセキュリティ案内</a>、<a href="https://jp.plaud.ai/pages/trust" target="_blank" rel="noopener">PLAUD日本向けトラストページ</a>、2026年12月4日確認）</p>
+<p>Nottaの通信時の暗号方式は、公式ページの記載が分かれています。英語ヘルプでは通信にTLS 1.2（HTTPS）、保存時にAES-256と案内されています。法人向けFAQでは、「通信データは…AES128」との記載があります。ここでは両方を併記し、一方だけを正しい仕様とはしません（<a href="https://support.notta.ai/hc/en-us/articles/4403031459355" target="_blank" rel="noopener">Nottaヘルプ（英語）：セキュリティ</a>、<a href="https://www.notta.ai/business/faq" target="_blank" rel="noopener">Nottaの法人向けFAQ</a>、2026年12月4日確認）。</p>
+<p>Nottaの「AI学習」は、公式セキュリティページによると、音声認識エンジンを提供する第三者の国内パートナーが、音声データと認識結果の一部を学習に利用することを指します。ビジネスPlusとエンタープライズでは、この音声認識用データを提供しない環境を利用できます。生成AI（AI要約）の学習には、いずれのプランでもデータを提供しないと書かれています（<a href="https://www.notta.ai/security" target="_blank" rel="noopener">Nottaのセキュリティページ</a>、2026年12月4日確認）。料金とプランの違いの詳細は<a href="notta-ryokin.html">Nottaの料金プラン</a>をご覧ください。</p>
+
+<h3>データ保持期間・認証・管理者機能・第三者認証</h3>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">保持・認証・管理者機能・第三者認証の公式案内</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">保持・削除</th>
+<th scope="col">SSO／二要素認証</th>
+<th scope="col">管理者機能</th>
+<th scope="col">第三者認証・監査</th>
+</tr></thead><tbody>
+<tr><th scope="row">Circleback</th><td><span class="col-name">保持・削除</span>保持期間の設定が可能。期限後は完全削除</td><td><span class="col-name">SSO／二要素認証</span>SSO対応（SAML / OIDC）。独自のアプリ二要素認証の記載は確認できず。SSO未設定時は勤務先メールへログインコードを送ると案内</td><td><span class="col-name">管理者機能</span>録音・参加・共有・保持期間などを管理者で固定可能</td><td><span class="col-name">第三者認証・監査</span>SOC 2 Type II</td></tr>
+<tr><th scope="row">Notta</th><td><span class="col-name">保持・削除</span>ユーザーが削除しない限り保管。管理者の自動削除設定あり。削除後、一部バックアップは最長1年残る場合あり</td><td><span class="col-name">SSO／二要素認証</span>エンタープライズでSAML SSO。多要素認証・2段階認証は「現在対応していない」と法人FAQに記載</td><td><span class="col-name">管理者機能</span>Bot名・録画通知の統一管理、外部共有の制限、IP制限など（プランによる）</td><td><span class="col-name">第三者認証・監査</span>ISO 27001、SOC 2 Type II</td></tr>
+<tr><th scope="row">tl;dv</th><td><span class="col-name">保持・削除</span>保持期間の設定・削除。無料プランの録画保存は最長3か月との案内あり。削除は永久で、公式ヘルプはバックアップを保持しないと案内</td><td><span class="col-name">SSO／二要素認証</span>SSOの案内あり。独自の二要素認証の記載は、確認した公式ページでは見当たらず</td><td><span class="col-name">管理者機能</span>ロール別アクセス管理</td><td><span class="col-name">第三者認証・監査</span>SOC 2 Type II</td></tr>
+<tr><th scope="row">Fireflies</th><td><span class="col-name">保持・削除</span>手動削除、映像・音声・文字起こし・要約ごとの自動削除設定</td><td><span class="col-name">SSO／二要素認証</span>SSO対応（EnterpriseのSAMLなど）。独自の二要素認証設定の記載は、確認した公式ページでは見当たらず</td><td><span class="col-name">管理者機能</span>チームの公開範囲設定、管理者によるセキュリティ設定の強制</td><td><span class="col-name">第三者認証・監査</span>SOC 2 Type II、ISO/IEC 42001、GDPR。EnterpriseはHIPAA対応（BAA）の案内あり</td></tr>
+<tr><th scope="row">Krisp</th><td><span class="col-name">保持・削除</span>削除するまで保持。削除は完全削除（ハードデリート）</td><td><span class="col-name">SSO／二要素認証</span>SSO・二要素認証に対応</td><td><span class="col-name">管理者機能</span>自動共有の無効化、リンクアクセス制限、録音モードの強制など</td><td><span class="col-name">第三者認証・監査</span>SOC 2 Type II</td></tr>
+<tr><th scope="row">PLAUD</th><td><span class="col-name">保持・削除</span>本体からアプリへ転送後、本体上の録音は削除。アカウント有効期間中は保持し、無効化後は法令に従い削除または匿名化</td><td><span class="col-name">SSO／二要素認証</span>Team公式FAQではソーシャルSSO（Google／Apple）に対応し、エンタープライズSSO（SAML、Okta、Microsoft Entra ID等）は非対応。リリースノート（2026年4月21日）では、メールログインの2段階認証（設定で有効化、確認コード）を案内</td><td><span class="col-name">管理者機能</span>Teamページに、請求の一元管理、ユーザー・デバイスの割り当て、メンバー離脱時のデータ管理</td><td><span class="col-name">第三者認証・監査</span>ISO 27001、SOC 2 Type II（ほかHIPAA、ISO 27701などの記載あり）</td></tr>
+</tbody></table></div>
+<p>（<a href="https://circleback.ai/enterprise" target="_blank" rel="noopener">Circlebackのエンタープライズ案内</a>、<a href="https://circleback.ai/docs/support/security/single-sign-on/sso" target="_blank" rel="noopener">CirclebackのSSO案内</a>、<a href="https://www.notta.ai/security" target="_blank" rel="noopener">Nottaのセキュリティページ</a>、<a href="https://support.notta.ai/hc/en-us/articles/4403031459355" target="_blank" rel="noopener">Nottaヘルプ（英語）：セキュリティ</a>、<a href="https://support.notta.ai/hc/ja/articles/34627791040411" target="_blank" rel="noopener">Nottaヘルプ：法人契約の解約</a>、<a href="https://support.notta.ai/hc/ja/articles/58778497094939" target="_blank" rel="noopener">Nottaヘルプ：管理者の自動削除</a>、<a href="https://tldv.io/about-us/" target="_blank" rel="noopener">tl;dvのAboutページ</a>、<a href="https://support.tldv.io/en/articles/5946236-how-to-delete-meetings" target="_blank" rel="noopener">tl;dvヘルプ：会議の削除</a>、<a href="https://guide.fireflies.ai/articles/7434774675-responsible-and-secure-meeting-notetaking-with-fireflies" target="_blank" rel="noopener">Firefliesヘルプ：安全な会議記録</a>、<a href="https://fireflies.ai/security" target="_blank" rel="noopener">Firefliesのセキュリティページ</a>、<a href="https://krisp.ai/security-for-ai-meeting-assistant/" target="_blank" rel="noopener">Krispのセキュリティ案内</a>、<a href="https://jp.plaud.ai/pages/trust" target="_blank" rel="noopener">PLAUD日本向けトラストページ</a>、<a href="https://jp.plaud.ai/pages/plaud-team" target="_blank" rel="noopener">PLAUD Teamの公式ページ</a>、<a href="https://jp.plaud.ai/pages/plaud-release-notes" target="_blank" rel="noopener">PLAUDのリリースノート</a>、2026年12月4日確認）</p>
+<p>Circlebackの公式SSO案内では、SAML / OIDCのSSOと、任意でSSOの強制、SCIMが案内されています。SSOを使わない場合は、ログインのたびに勤務先メールへ固有のログインコードを送ると書かれています。メール側が組織のSSOや多要素認証で保護されていれば、その保護を継承する、という説明です。アプリ内の独立した二要素認証スイッチについての記載は確認できませんでした（<a href="https://circleback.ai/docs/support/security/single-sign-on/sso" target="_blank" rel="noopener">CirclebackのSSO案内</a>、2026年12月4日確認）。</p>
+<p>tl;dvとFirefliesについても、確認した公式ページではSSOの案内はある一方、独自の二要素認証設定の有無は特定できませんでした。機能が存在しない、とは書いていません。契約前に提供事業者へ確認してください。</p>
+<p>管理者機能や認証機能にはプランによる制限があります。各サービスの使い方は、<a href="circleback.html">Circleback</a>、<a href="tldv.html">tl;dv</a>、<a href="fireflies.html">Fireflies</a>、<a href="krisp.html">Krisp</a>、<a href="plaud-note-pro.html">PLAUD Note Pro</a>のガイドもご覧ください。</p>
+
+<h2 id="tldv-leak">tl;dv（tldv）の情報漏洩が気になる場合の確認ポイント</h2>
+<p>「tl dv 情報漏洩」などで検索して導入前に確認したい場合も、口コミや噂ではなく、公式のセキュリティ記載を確認するのが出発点です。本記事は公式仕様を整理するものであり、個別の情報漏洩事故の有無を調査・評価するものではありません。</p>
+<p>tl;dvの公式Aboutページでは、録音・文字起こし・会議データはEU域内（AWSフランクフルトおよびGoogle Cloud）で処理・保存する、会議データをモデル学習に使わない、SOC 2 Type IIに対応する、と案内されています。導入前には、次の点も公式ヘルプや管理画面で確認しましょう。</p>
+<ul>
+<li>議事録の共有先（個人、チーム、組織）</li>
+<li>自動参加やボットの設定</li>
+<li>外部サービスとの連携</li>
+<li>無料プランの保存期間（公式ヘルプでは最長3か月）</li>
+<li>削除後の取り扱い（公式ヘルプ「How to Delete Meetings」では、削除は永久で、リサイクルビンはなく、バックアップを保持せず、サポートでも復旧できないと案内）</li>
+</ul>
+<p>（<a href="https://tldv.io/about-us/" target="_blank" rel="noopener">tl;dvのAboutページ</a>、<a href="https://support.tldv.io/en/articles/8919450-what-are-the-limits-of-the-free-plan" target="_blank" rel="noopener">tl;dvヘルプ：無料プランの制限</a>、<a href="https://support.tldv.io/en/articles/5946236-how-to-delete-meetings" target="_blank" rel="noopener">tl;dvヘルプ：会議の削除</a>、2026年12月4日確認）</p>
+
+<h2 id="notice">AI議事録の録音は参加者に通知される？</h2>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">参加者への表示・通知の公式案内</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">参加者への表示・通知</th>
+</tr></thead><tbody>
+<tr><th scope="row">Circleback</th><td><span class="col-name">参加者への表示・通知</span>ボット参加時に、録音保存に関するチャット通知を送り、オフにできないと案内</td></tr>
+<tr><th scope="row">Notta</th><td><span class="col-name">参加者への表示・通知</span>ボットは参加者一覧に表示される。録音通知バナーあり（非表示はフリーでは不可）。デスクトップ版は他の参加者から見えない</td></tr>
+<tr><th scope="row">tl;dv</th><td><span class="col-name">参加者への表示・通知</span>録音前に参加者へ画面上で同意を求める機能あり。求めずに録音する設定も選べると案内</td></tr>
+<tr><th scope="row">Fireflies</th><td><span class="col-name">参加者への表示・通知</span>録音の自動通知設定あり。デスクトップアプリではチャット通知、音声通知、カメラ上の表示など。参加者のオプトアウトで参加しない設定も案内</td></tr>
+<tr><th scope="row">Krisp</th><td><span class="col-name">参加者への表示・通知</span>ボットは参加者一覧に表示される。設定で「Notify others you're using Krisp」を有効にできる。一部の会議ツールでは通知がブロックされ得るとの注意あり</td></tr>
+<tr><th scope="row">PLAUD</th><td><span class="col-name">参加者への表示・通知</span>公式ガイドで、録音前に相手へ伝え同意を得るよう案内。サービス側が参加者へ自動通知する機能は、確認した公式ページでは見当たらず</td></tr>
+</tbody></table></div>
+<p>（<a href="https://circleback.ai/enterprise" target="_blank" rel="noopener">Circlebackのエンタープライズ案内</a>、<a href="https://support.notta.ai/hc/ja/articles/48352814581915" target="_blank" rel="noopener">Nottaヘルプ：録音通知バナー</a>、<a href="https://support.notta.ai/hc/ja/articles/10819361670299" target="_blank" rel="noopener">Nottaヘルプ：会議ボット</a>、<a href="https://tldv.io/" target="_blank" rel="noopener">tl;dvの公式サイト</a>、<a href="https://guide.fireflies.ai/articles/7434774675-responsible-and-secure-meeting-notetaking-with-fireflies" target="_blank" rel="noopener">Firefliesヘルプ：安全な会議記録</a>、<a href="https://help.krisp.ai/hc/en-us/articles/30146816045980" target="_blank" rel="noopener">Krispヘルプ：他者への通知</a>、<a href="https://help.krisp.ai/hc/en-us/articles/12535172635804" target="_blank" rel="noopener">Krispヘルプ：データの削除</a>、<a href="https://global.plaud.ai/pages/app-recording-guide" target="_blank" rel="noopener">PLAUDの録音ガイド</a>、2026年12月4日確認）</p>
+<p>通知機能があっても、会議ツール側の設定や地域の法令によって、別途の告知や同意が必要になる場合があります。法律上の可否は断定せず、各サービスの規約と、自社の規程・必要に応じて専門家への確認を前提にしてください。</p>
+<p>PLAUD Note Proの本体側の扱い（アプリへ転送後に本体上の録音を削除する、など）やブラックフライデー価格の期限は、<a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a>に整理しています。2026年12月10日までの案内では、通常価格29,700円、セール価格23,760円です。</p>
+<p><a href="https://px.a8.net/svt/ejp?a8mat=4BIH3J+1R4CSI+5J4W+5YRHE" rel="sponsored nofollow noopener" target="_blank">PLAUD Note Proの公式サイトを見る</a></p>
+<p><a href="https://go.circleback.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Circlebackの公式サイトを見る</a>　<a href="https://partner.krisp.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Krispの公式サイトを見る</a>　<a href="https://fireflies.ai/?fpr=atsushi-79ddd1" rel="sponsored nofollow noopener" target="_blank">Firefliesの公式サイトを見る</a>　<!-- TODO: Notta A8提携（s00000024524001 審査中）承認後にアフィリエイトリンクへ差し替え --><a href="https://www.notta.ai/pricing" target="_blank" rel="noopener">Nottaの公式サイトを見る</a>　<!-- TODO: tl;dv 提携リンク（未承認）が使えるようになったら差し替え --><a href="https://tldv.io/ja/" target="_blank" rel="noopener">tl;dvの公式サイトを見る</a></p>
+
+<h2 id="rules">AI議事録の導入前に決めたい社内ルール</h2>
+<ul>
+<li><strong>参加者への告知：</strong> 録音目的や利用するサービスを事前に伝える。</li>
+<li><strong>機密会議：</strong> 人事・経営・顧客情報を扱う会議での利用可否を決める。</li>
+<li><strong>共有範囲：</strong> 外部共有や公開リンクの利用を制限する。</li>
+<li><strong>保存期間：</strong> 録音・文字起こし・要約の削除期限を設定する。</li>
+<li><strong>自動参加：</strong> 録音対象外の会議にボットが参加しないよう管理する。</li>
+<li><strong>アカウント管理：</strong> 退職者のアクセス権限を削除する。</li>
+</ul>
+
+<h2 id="summary">まとめ</h2>
+<p>AI議事録の情報漏洩対策では、サービス側のセキュリティ仕様と社内の運用ルールの両方を確認することが重要です。公式情報だけでは判断できない項目については、契約前に提供事業者へ問い合わせましょう。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>AI議事録ツールは会議データを学習に使いますか？</h3>
+<p>確認した公式案内では、Circleback、tl;dv、Firefliesは顧客の会議データを学習に使わないと書かれています。PLAUDは初期設定では使わず、明示的な同意が必要です。Nottaは生成AI（要約）の学習にはいずれのプランでも提供せず、音声認識用データの提供はプランにより異なります（<a href="https://circleback.ai/docs/support/security/security" target="_blank" rel="noopener">Circlebackのセキュリティ案内</a>、<a href="https://www.notta.ai/security" target="_blank" rel="noopener">Nottaのセキュリティページ</a>、<a href="https://tldv.io/about-us/" target="_blank" rel="noopener">tl;dvのAboutページ</a>、<a href="https://fireflies.ai/security" target="_blank" rel="noopener">Firefliesのセキュリティページ</a>、<a href="https://jp.plaud.ai/pages/trust" target="_blank" rel="noopener">PLAUD日本向けトラストページ</a>、2026年12月4日確認）。</p>
+<h3>tl;dvで会議を削除したあと、バックアップは残りますか？</h3>
+<p>公式ヘルプ「How to Delete Meetings」では、削除は永久で、リサイクルビンはなく、バックアップを保持せず、利用者もtl;dvのサポートも復旧できない、と案内されています（<a href="https://support.tldv.io/en/articles/5946236-how-to-delete-meetings" target="_blank" rel="noopener">tl;dvヘルプ：会議の削除</a>、2026年12月4日確認）。</p>
+<h3>PLAUDはSSOや二要素認証に対応していますか？</h3>
+<p>PLAUD Teamの公式FAQでは、ソーシャルSSO（Google／Apple）に対応し、エンタープライズSSO（SAML、Okta、Microsoft Entra ID等）には対応していない、と書かれています。リリースノート（2026年4月21日）では、メールログインの2段階認証をアカウント設定で有効化できる、と案内されています（<a href="https://jp.plaud.ai/pages/plaud-team" target="_blank" rel="noopener">PLAUD Teamの公式ページ</a>、<a href="https://jp.plaud.ai/pages/plaud-release-notes" target="_blank" rel="noopener">PLAUDのリリースノート</a>、2026年12月4日確認）。</p>
+<h3>録音していることは会議の相手に伝わりますか？</h3>
+<p>Circlebackはボット参加時のチャット通知をオフにできないと案内しています。Notta、tl;dv、Fireflies、Krispにも、表示や通知、同意を求める機能の案内があります。PLAUDの公式ガイドは、録音前に相手へ伝え同意を得るよう案内しており、サービス側の自動通知は確認した公式ページでは見当たりませんでした。法令上の告知義務はサービス機能だけでは判断できません（<a href="https://circleback.ai/enterprise" target="_blank" rel="noopener">Circlebackのエンタープライズ案内</a>、<a href="https://global.plaud.ai/pages/app-recording-guide" target="_blank" rel="noopener">PLAUDの録音ガイド</a>、2026年12月4日確認）。</p>
+<h2 id="sources">確認した公式ページ・出典（2026年12月4日確認）</h2>
+<ul>
+<li>('https://circleback.ai/docs/support/security/security', 'Circlebackのセキュリティ案内')</li>
+<li>('https://circleback.ai/docs/support/security/single-sign-on/sso', 'CirclebackのSSO案内')</li>
+<li>('https://circleback.ai/enterprise', 'Circlebackのエンタープライズ案内')</li>
+<li>('https://www.notta.ai/security', 'Nottaのセキュリティページ')</li>
+<li>('https://www.notta.ai/business/faq', 'Nottaの法人向けFAQ')</li>
+<li>('https://support.notta.ai/hc/ja/articles/34627791040411', 'Nottaヘルプ：法人契約の解約')</li>
+<li>('https://support.notta.ai/hc/en-us/articles/4403031459355', 'Nottaヘルプ（英語）：セキュリティ')</li>
+<li>('https://support.notta.ai/hc/ja/articles/58778497094939', 'Nottaヘルプ：管理者の自動削除')</li>
+<li>('https://support.notta.ai/hc/ja/articles/48352814581915', 'Nottaヘルプ：録音通知バナー')</li>
+<li>('https://support.notta.ai/hc/ja/articles/10819361670299', 'Nottaヘルプ：会議ボット')</li>
+<li>('https://tldv.io/about-us/', 'tl;dvのAboutページ')</li>
+<li>('https://tldv.io/', 'tl;dvの公式サイト')</li>
+<li>('https://support.tldv.io/en/articles/8919450-what-are-the-limits-of-the-free-plan', 'tl;dvヘルプ：無料プランの制限')</li>
+<li>('https://support.tldv.io/en/articles/5946236-how-to-delete-meetings', 'tl;dvヘルプ：会議の削除')</li>
+<li>('https://fireflies.ai/security', 'Firefliesのセキュリティページ')</li>
+<li>('https://fireflies.ai/privacy-policy', 'Firefliesのプライバシーポリシー')</li>
+<li>('https://guide.fireflies.ai/articles/7434774675-responsible-and-secure-meeting-notetaking-with-fireflies', 'Firefliesヘルプ：安全な会議記録')</li>
+<li>('https://guide.fireflies.ai/articles/9596505232', 'Firefliesヘルプ：保存場所')</li>
+<li>('https://krisp.ai/security-for-ai-meeting-assistant/', 'Krispのセキュリティ案内')</li>
+<li>('https://help.krisp.ai/hc/en-us/articles/30146816045980', 'Krispヘルプ：他者への通知')</li>
+<li>('https://help.krisp.ai/hc/en-us/articles/12535172635804', 'Krispヘルプ：データの削除')</li>
+<li>('https://jp.plaud.ai/pages/trust', 'PLAUD日本向けトラストページ')</li>
+<li>('https://global.plaud.ai/pages/trust', 'PLAUDグローバルのトラストページ')</li>
+<li>('https://global.plaud.ai/pages/app-recording-guide', 'PLAUDの録音ガイド')</li>
+<li>('https://jp.plaud.ai/pages/plaud-team', 'PLAUD Teamの公式ページ')</li>
+<li>('https://jp.plaud.ai/pages/plaud-release-notes', 'PLAUDのリリースノート')</li>
+</ul>
+        </div>
+      </article>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="notta-ryokin.html">Nottaの料金プラン</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="ai-mojiokoshi-douga.html">AIで動画を文字起こしする方法</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="fireflies.html">Firefliesの日本語での使い方</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-disclosure">当サイトのリンクの一部はアフィリエイトリンク（広告）です。お申し込みがあると当サイトが報酬を受け取ることがありますが、お支払い額は変わりません。</p>
+      <nav aria-label="フッター">
+        <ul class="footer-nav">
+          <li><a href="./">日本語ガイド</a></li>
+          <li><a href="../guides.html" hreflang="en" lang="en">English guides</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../disclosure.html">Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
