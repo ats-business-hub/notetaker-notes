@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ChatGPTで会議の文字起こしや録音から議事録を作る公式の使い方と、無料プランでは音声アップロードが使えないこと、有料での文字起こしは原則1録音6分まで、という制限を2026年12月4日時点の公式ヘルプに沿って整理します。">
+  <title>ChatGPTでAI議事録を作る方法｜手順・制限・専用ツールとの違い【2026年12月】</title>
+  <link rel="canonical" href="https://notetakernotes.com/ja/ai-gijiroku-chatgpt.html">
+  <meta property="og:site_name" content="Notetaker Notes">
+  <meta property="og:title" content="ChatGPTでAI議事録を作る方法｜手順・制限・専用ツールとの違い【2026年12月】">
+  <meta property="og:description" content="ChatGPTで会議の文字起こしや録音から議事録を作る公式の使い方と、無料プランでは音声アップロードが使えないこと、有料での文字起こしは原則1録音6分まで、という制限を2026年12月4日時点の公式ヘルプに沿って整理します。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://notetakernotes.com/ja/ai-gijiroku-chatgpt.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://notetakernotes.com/ogp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ChatGPTでAI議事録を作る方法｜手順・制限・専用ツールとの違い【2026年12月】">
+  <meta name="twitter:description" content="ChatGPTで会議の文字起こしや録音から議事録を作る公式の使い方と、無料プランでは音声アップロードが使えないこと、有料での文字起こしは原則1録音6分まで、という制限を2026年12月4日時点の公式ヘルプに沿って整理します。">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,system-ui,sans-serif;} h1,h2,h3,.prose{font-family:inherit;line-height:1.8;}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "ChatGPTでAI議事録を作る方法｜手順・制限・専用ツールとの違い",
+      "description": "ChatGPTで会議の文字起こしや録音から議事録を作る公式の使い方と、無料プランでは音声アップロードが使えないこと、有料での文字起こしは原則1録音6分まで、という制限を2026年12月4日時点の公式ヘルプに沿って整理します。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "url": "https://notetakernotes.com/ja/ai-gijiroku-chatgpt.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Notetaker Notes",
+        "url": "https://notetakernotes.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "無料プランでもChatGPTで議事録は作れますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "テキストの貼り付けや文書ファイルのアップロードは利用できます。公式ヘルプでは、無料ユーザーのファイルアップロードは1日3件、全体では3時間あたり最大80件（混雑時は下がることがある）と案内されています。音声ファイルのアップロードと文字起こし、ChatGPT Record、Meetingsは、公式の対象プランに無料プランは含まれていません（2026年12月4日確認）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "録音をアップロードして文字起こしできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "対象の有料プランとワークスペースではできます。無料プランでは現時点で音声アップロードは利用できません。文字起こしはChatのGPT-6 Instantで、1録音あたり最大6分、ファイル上限は512MBです。GPT-6.2はこの用途の音声理解・文字起こしに非対応です（2026年12月4日確認）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ChatGPT RecordとMeetingsの違いは何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "どちらも会議にボットを参加させず、macOS上でマイクとシステム音声を使います。RecordはChatGPT Classic向けで、対象はPlus / Pro / Business / Enterprise / Edu、1回最大2時間です。Meetingsは新しいデスクトップアプリのプラグインで、ProとBusinessのベータ、Enterpriseは限定アルファ、セッションは最長4時間で自動停止します（2026年12月4日確認）。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Notetaker Notes 日本語版</a>
+      <nav aria-label="メイン">
+        <ul class="nav-list">
+          <li><a href="./">AI議事録の比較</a></li>
+          <li><a href="ai-gijiroku-free.html">無料で使う</a></li>
+          <li><a href="../disclosure.html">広告について</a></li>
+          <li><a href="../privacy.html">プライバシー</a></li>
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <aside class="disclosure"><p><strong>【PR】本ページはアフィリエイト広告を含みます。</strong>リンク先でお申し込み・ご購入があると、当サイトが報酬を受け取ることがあります（お支払い額は変わりません）。掲載しているツールを当サイトが実際に使って試したレビューではありません。料金・対応言語は2026年12月4日（日本時間）に各社の公式ページで確認した内容で、変更されることがあります。お申し込み前に必ず公式ページで最新情報をご確認ください。</p></aside>
+      <article>
+        <header class="article-head">
+          <p class="eyebrow">2026年12月4日確認</p>
+          <h1>ChatGPTでAI議事録を作る方法｜手順・制限・専用ツールとの違い</h1>
+        </header>
+        <div class="prose">
+<p>ChatGPTは、会議のメモや文字起こしテキスト、対象プランでの録音ファイルなどから、要約や決定事項、今後の対応事項を整理できます。OpenAIの公式ヘルプでも、会議の録音を要約し、決定事項や未決事項、次の対応を抜き出す使い方が案内されています（<a href="https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPTへのファイルと音声のアップロード</a>、2026年12月4日確認）。</p>
+<p>この記事では、ChatGPTで議事録を作る公式の使い方、プランによる制限、プロンプトの作成例、専用AI議事録ツールとの役割の違いを整理します。掲載しているツールを当サイトが実際に使って試したレビューではありません。すでに文字起こしがある場合の二次利用と、会議への自動参加から記録までを一つのサービスで行う場合とでは、向き不向きが異なります。</p>
+<p>無料プランの文字起こし条件は<a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a>、Zoom・Teams・Google Meetの標準機能はそれぞれのガイド（<a href="zoom-gijiroku.html">Zoom</a>／<a href="teams-gijiroku.html">Teams</a>／<a href="google-meet-mojiokoshi.html">Google Meet</a>）もご覧ください。</p>
+
+<h2 id="methods">ChatGPTでAI議事録を作成する3つの方法</h2>
+<p>ChatGPTで議事録を作成する方法には、主に次の3つがあります（<a href="https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPTへのファイルと音声のアップロード</a>、<a href="https://help.openai.com/en/articles/11487532-chatgpt-record" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPT Record</a>、<a href="https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：Meetingsプラグイン</a>、2026年12月4日確認）。</p>
+<ul>
+<li>会議メモや文字起こし済みのテキストを貼り付ける</li>
+<li>テキストファイルや文書ファイルをアップロードする</li>
+<li>有料プランで録音ファイルをアップロードする、またはChatGPT Record／Meetingsを利用する</li>
+</ul>
+<p>すでに会議の文字起こしがある場合は、テキストを貼り付ける方法から始めると、無料プランの音声アップロード制限を受けにくいです。</p>
+
+<h2 id="steps">ChatGPTで議事録を作成する手順</h2>
+<h3>STEP1：会議の文字起こしデータを用意する</h3>
+<p>まず、会議の発言内容をまとめたテキストや会議メモを用意します。Zoom、Microsoft Teams、Google Meetなどで取得した文字起こしデータを利用する方法もあります。</p>
+<p>あとから確認しやすくするため、会議名、開催日時、参加者、発言者名などの情報も整理しておきましょう。</p>
+
+<h3>STEP2：ChatGPTにテキストやファイルを入力する</h3>
+<p>ChatGPTを開き、文字起こし済みのテキストを入力欄に貼り付けます。ファイルを利用する場合は、入力欄の「＋」から「Add photos &amp; files」で添付します。文書・テキストの例として、TXT、PDF、DOCXなどの形式が案内されています（<a href="https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPTへのファイルと音声のアップロード</a>、2026年12月4日確認）。</p>
+
+<h3>STEP3：議事録作成用のプロンプトを入力する</h3>
+<p>OpenAIの公式ガイドでは、具体的な指示と十分な背景情報を与え、回答を確認しながら指示を調整する方法が案内されています（<a href="https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPTのプロンプトの考え方</a>、2026年12月4日確認）。</p>
+<p>以下は公式の定型文ではなく、議事録作成に使うプロンプトの作成例です。</p>
+<pre>以下の会議の文字起こしデータをもとに、
+日本語で議事録を作成してください。
+
+【出力形式】
+1. 会議名・開催日時・参加者
+2. 会議の目的
+3. 議題と主な発言内容
+4. 決定事項
+5. 未決定事項・課題
+6. 今後の対応事項（担当者・期限）
+7. 会議全体の要約
+
+【条件】
+・簡潔なビジネス文書にする
+・決定事項と提案を区別する
+・原文にない情報を追加しない
+・不明な情報は「要確認」と記載する
+
+【文字起こしデータ】
+ここに会議の内容を貼り付ける</pre>
+
+<h3>STEP4：生成された議事録を確認・修正する</h3>
+<p>作成された議事録を元の会議記録と照合します。担当者名、金額、日付、期限、決定事項は重点的に確認しましょう。必要に応じて「決定事項だけを抽出してください」「対応事項を表形式にしてください」などの追加指示を入力します。</p>
+<p>公式ヘルプも、文字起こしや要約には誤りがあり得るため、重要な内容は元の記録と照合するよう案内しています。AIが生成した内容を、確認せずに正式な議事録として共有しないことが重要です（<a href="https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPTへのファイルと音声のアップロード</a>、<a href="https://help.openai.com/en/articles/11487532-chatgpt-record" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPT Record</a>、2026年12月4日確認）。</p>
+
+<h2 id="audio">ChatGPTで会議の録音・文字起こしはできる？</h2>
+<h3>録音ファイルをアップロードする方法</h3>
+<p>公式ヘルプでは、音声ファイルの例としてWAV、MP3、M4A、FLACなどが案内されています。対応する有料プランでは、録音を添付して文字起こしや議事録の作成を指示できます。</p>
+<p>ただし、音声ファイルのアップロードは、対象となる有料プランとワークスペース（Enterpriseを含む）で利用でき、<strong>無料プランでは現時点で利用できません</strong>。文字起こしは、Chatのモデル選択でGPT-6のInstantを選び、<strong>1録音あたり最大6分</strong>までと案内されています。公式ヘルプによると、GPT-6.2はこの用途の音声理解・文字起こしに非対応です。音声ファイルのサイズ上限は512MBです。利用できる機能は、プラン、ワークスペースの設定、地域、アプリの版、選択モデルによって異なります（<a href="https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPTへのファイルと音声のアップロード</a>、2026年12月4日確認）。</p>
+<p>長時間の会議録音を、分割せずに一度で文字起こししたい場合は、この6分の制限に注意が必要です。</p>
+
+<h3>ChatGPT Recordを利用する方法</h3>
+<p>ChatGPT Recordは、会議や音声メモを録音し、文字起こしと要約を生成する機能です。macOS版のChatGPT Classicで利用でき、対象プランはPlus、Pro、Business、Enterprise、Eduです。録音時間は1回につき最大2時間で、一時停止の時間は上限に含まれません（<a href="https://help.openai.com/en/articles/11487532-chatgpt-record" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPT Record</a>、2026年12月4日確認）。</p>
+<p>会議にボットを参加させる機能ではありません。マイクとシステム音声を端末側で取得します。</p>
+
+<h3>Meetingsプラグインを利用する方法</h3>
+<p>macOS向けChatGPTデスクトップアプリには、Meetingsというプラグインがあります。会議にボットを参加させず、マイクとシステム音声から議事録や対応事項を作成できます。</p>
+<p>2026年12月4日時点では、ProとBusinessを対象にベータ版が提供されています。Enterpriseは一般提供ではなく、限定的なアルファプログラムとして案内されています。セッションは最長4時間で自動停止します。Meetingsは、旧デスクトップアプリのRecord機能とは別です（<a href="https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：Meetingsプラグイン</a>、2026年12月4日確認）。</p>
+
+<h2 id="free">ChatGPTの無料プランでも議事録は作れる？</h2>
+<p>無料プランでも、テキストの貼り付けや、文書・表計算・プレゼンテーションなどのファイルアップロードは利用できます。ただしアップロードには制限があり、公式ヘルプでは無料ユーザーのファイルアップロードは1日3件、全体では3時間あたり最大80件（混雑時はさらに下がることがある）と案内されています。プロジェクトに付けられるファイル数の上限は、無料プランが5件、GoとPlusが25件、Edu / Pro / Business / Enterpriseが40件です（<a href="https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPTへのファイルと音声のアップロード</a>、<a href="https://chatgpt.com/pricing/" target="_blank" rel="noopener">ChatGPTの料金ページ</a>、2026年12月4日確認）。</p>
+<p>一方、音声ファイルのアップロードと、その文字起こしは無料プランでは利用できません。ChatGPT RecordとMeetingsも、公式の対象プランに無料プランは含まれていません。</p>
+<p>まずは文字起こし済みのテキストを使い、必要な議事録の形式を整理するとよいでしょう。</p>
+
+<h2 id="vs">ChatGPTと専用AI議事録ツールの違い</h2>
+<p>ChatGPTと専用AI議事録ツールを、会議内容の取得方法で比較します。優劣を示すものではありません。</p>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">会議内容の取得方法の違い</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">主な入力・記録方法</th>
+<th scope="col">会議ボットの自動参加</th>
+</tr></thead><tbody>
+<tr><th scope="row">ChatGPT（通常チャット）</th><td><span class="col-name">主な入力・記録方法</span>テキスト・（有料プランのみ）録音ファイル</td><td><span class="col-name">会議ボットの自動参加</span>なし</td></tr>
+<tr><th scope="row">ChatGPT Record</th><td><span class="col-name">主な入力・記録方法</span>端末で録音（macOS Classic）</td><td><span class="col-name">会議ボットの自動参加</span>なし</td></tr>
+<tr><th scope="row">ChatGPT Meetings</th><td><span class="col-name">主な入力・記録方法</span>端末の音声（macOSデスクトップアプリ）</td><td><span class="col-name">会議ボットの自動参加</span>なし（ボット不要）</td></tr>
+<tr><th scope="row">Circleback</th><td><span class="col-name">主な入力・記録方法</span>会議ボット・端末での録音・音声／動画ファイルの取り込み</td><td><span class="col-name">会議ボットの自動参加</span>対応（Zoom / Google Meet / Microsoft Teams / Webex）</td></tr>
+<tr><th scope="row">Notta</th><td><span class="col-name">主な入力・記録方法</span>会議ボットによる録音・文字起こし、デスクトップでのボットなし録音など</td><td><span class="col-name">会議ボットの自動参加</span>対応（Zoom / Google Meet / Microsoft Teams / Webex）</td></tr>
+<tr><th scope="row">Fireflies</th><td><span class="col-name">主な入力・記録方法</span>会議ボットによる記録（Chrome拡張によるボットなし記録などの案内もあり）</td><td><span class="col-name">会議ボットの自動参加</span>対応</td></tr>
+</tbody></table></div>
+<p>確認元は、上記のOpenAIヘルプ、<a href="https://circleback.ai/" target="_blank" rel="noopener">Circleback</a>、<a href="https://circleback.ai/docs/ja/support/recording/getting-started-with-recording" target="_blank" rel="noopener">Circlebackの録音の始め方</a>、<a href="https://www.notta.ai/en/features/notta-bot/" target="_blank" rel="noopener">Notta Bot</a>、<a href="https://guide.fireflies.ai/articles/9554534786-how-fireflies-joins-and-records-your-meetings-faqs" target="_blank" rel="noopener">Firefliesの会議参加に関するFAQ</a>です（2026年12月4日確認）。</p>
+<p>すでに会議記録があり、指定の書式に合わせて議事録を作りたい場合はChatGPTを、会議への自動参加から記録までを一つのサービスで行いたい場合は専用AI議事録ツールを検討する方法があります。</p>
+<p><a href="https://go.circleback.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Circlebackの公式サイトを見る</a> ／ <a href="https://fireflies.ai/?fpr=atsushi-79ddd1" rel="sponsored nofollow noopener" target="_blank">Firefliesの公式サイトを見る</a> ／ <!-- TODO: Notta A8提携（s00000024524001 審査中）承認後にアフィリエイトリンクへ差し替え --><a href="https://www.notta.ai/pricing" target="_blank" rel="noopener">Nottaの公式料金ページ</a></p>
+<p>各ツールの使い方は、<a href="circleback.html">Circleback</a>、<a href="fireflies.html">Fireflies</a>、<a href="notta-vs-circleback.html">NottaとCirclebackの比較</a>もご覧ください。無料のAI要約の範囲は<a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a>に整理しています。</p>
+
+<h2 id="caution">ChatGPTでAI議事録を作る際の注意点</h2>
+<h3>参加者への告知と同意</h3>
+<p>会議を録音する前に、参加者へ記録の目的や利用方法を説明し、必要な同意を得ましょう。OpenAIは、RecordおよびMeetingsのいずれについても、録音・記録の前に適切な同意を得て、適用される法律を守るよう案内しています。Meetingsの同意リマインダーは操作する本人に表示されるもので、他の参加者への通知や同意取得を代行するものではない、と明記されています（<a href="https://help.openai.com/en/articles/11487532-chatgpt-record" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPT Record</a>、<a href="https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：Meetingsプラグイン</a>、2026年12月4日確認）。</p>
+<p>法律上の可否は地域や状況によって異なるため、本記事では断定しません。</p>
+
+<h3>機密情報とAI学習の設定</h3>
+<p>ChatGPTでは、データコントロールから「Improve the model for everyone」（モデル改善へのデータ利用）を停止できます。また、Business、Enterprise、Edu、Healthcareのワークスペースのコンテンツは、原則としてモデルの学習に使用されない、と公式に案内されています（<a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPTのデータコントロール</a>、2026年12月4日確認）。</p>
+<p>顧客情報や営業秘密を入力する前に、社内規定を確認してください。データの保存期間、削除方法、学習への利用については、各サービスの公式プライバシーポリシーやデータ管理方針を参照しましょう。</p>
+
+<h2 id="summary">まとめ</h2>
+<p>ChatGPTでAI議事録を作成する際は、会議内容の準備、プロンプトによる指示、生成結果の確認という流れが基本です。無料プランではテキストや文書ファイルを使え、音声ファイルのアップロードやRecord／Meetingsは有料プラン向けです。有料プランでも、アップロード音声の文字起こしは原則として1録音6分までです。</p>
+<p>録音から自動化したい場合は、ChatGPT RecordやMeetings、専用AI議事録ツールも選択肢になります。会議の頻度や利用環境、情報管理のルールに合わせて使い分けましょう。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>無料プランでもChatGPTで議事録は作れますか？</h3>
+<p>テキストの貼り付けや文書ファイルのアップロードは利用できます。公式ヘルプでは、無料ユーザーのファイルアップロードは1日3件、全体では3時間あたり最大80件（混雑時は下がることがある）と案内されています。音声ファイルのアップロードと文字起こし、ChatGPT Record、Meetingsは、公式の対象プランに無料プランは含まれていません（2026年12月4日確認）。</p>
+<h3>録音をアップロードして文字起こしできますか？</h3>
+<p>対象の有料プランとワークスペースではできます。無料プランでは現時点で音声アップロードは利用できません。文字起こしはChatのGPT-6 Instantで、1録音あたり最大6分、ファイル上限は512MBです。GPT-6.2はこの用途の音声理解・文字起こしに非対応です（2026年12月4日確認）。</p>
+<h3>ChatGPT RecordとMeetingsの違いは何ですか？</h3>
+<p>どちらも会議にボットを参加させず、macOS上でマイクとシステム音声を使います。RecordはChatGPT Classic向けで、対象はPlus / Pro / Business / Enterprise / Edu、1回最大2時間です。Meetingsは新しいデスクトップアプリのプラグインで、ProとBusinessのベータ、Enterpriseは限定アルファ、セッションは最長4時間で自動停止します（2026年12月4日確認）。</p>
+<h2 id="sources">確認した公式ページ・出典（2026年12月4日確認）</h2>
+<ul>
+<li><a href="https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPTへのファイルと音声のアップロード</a></li>
+<li><a href="https://help.openai.com/en/articles/11487532-chatgpt-record" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPT Record</a></li>
+<li><a href="https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：Meetingsプラグイン</a></li>
+<li><a href="https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPTのプロンプトの考え方</a></li>
+<li><a href="https://chatgpt.com/pricing/" target="_blank" rel="noopener">ChatGPTの料金ページ</a></li>
+<li><a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" target="_blank" rel="noopener">OpenAIヘルプ：ChatGPTのデータコントロール</a></li>
+<li><a href="https://circleback.ai/" target="_blank" rel="noopener">Circleback</a></li>
+<li><a href="https://circleback.ai/docs/ja/support/recording/getting-started-with-recording" target="_blank" rel="noopener">Circleback：録音の始め方</a></li>
+<li><a href="https://www.notta.ai/en/features/notta-bot/" target="_blank" rel="noopener">Notta Bot</a></li>
+<li><a href="https://guide.fireflies.ai/articles/9554534786-how-fireflies-joins-and-records-your-meetings-faqs" target="_blank" rel="noopener">Fireflies：会議への参加に関するFAQ</a></li>
+</ul>
+        </div>
+      </article>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="fireflies.html">Firefliesの日本語での使い方</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-disclosure">当サイトのリンクの一部はアフィリエイトリンク（広告）です。お申し込みがあると当サイトが報酬を受け取ることがありますが、お支払い額は変わりません。</p>
+      <nav aria-label="フッター">
+        <ul class="footer-nav">
+          <li><a href="./">日本語ガイド</a></li>
+          <li><a href="../guides.html" hreflang="en" lang="en">English guides</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../disclosure.html">Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

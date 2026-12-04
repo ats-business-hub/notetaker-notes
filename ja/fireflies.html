@@ -34,7 +34,7 @@
       "description": "Fireflies.aiの日本語の文字起こし・画面設定、Zoom・Meet・Teamsとの連携、無料プランの条件と料金を2026年12月3日に公式ページで確認して解説します。保存400分の単位は公式で記載が分かれます。実機テストではありません。",
       "inLanguage": "ja",
       "datePublished": "2026-12-03",
-      "dateModified": "2026-12-03",
+      "dateModified": "2026-12-04",
       "url": "https://notetakernotes.com/ja/fireflies.html",
       "publisher": {
         "@type": "Organization",
@@ -135,7 +135,7 @@
 <tr><th scope="row">Private Storage</th><td><span class="col-name">Free</span>非対応</td><td><span class="col-name">Pro</span>非対応</td><td><span class="col-name">Business</span>非対応</td><td><span class="col-name">Enterprise</span>対応</td></tr>
 </tbody></table></div>
 <p>※無料プランの保存400分について、公式料金ページでは「400 mins of storage/team」（チーム単位）、公式ヘルプ「What's included in the Fireflies Free plan」では「400 minutes of storage per seat」（席単位）と記載が異なるため、適用単位はここでは断定しません。</p>
-<p>無料プランのAI機能について、公式ヘルプには月20 AIクレジット（AskFred、AI Soundbites、AI Skillsなど）と書かれています。文字起こしが条件付きで無制限でも、要約などのAI機能が無制限になるわけではありません。</p>
+<p>無料プランのAIクレジットの条件は、公式ページによって記載が分かれています（2026年12月4日確認）。「AI Credits Pricing and Overview」および「Billing Terms」では、登録時に一度限り20クレジットが付与され、チームで共有され、席を増やしても増えず、プラン付与分に有効期限はない、と案内されています。この案内では、標準の文字起こし・要約・まとめメールはAIクレジットの対象外で、AskFredやAI Skillsなどの高度な機能に使う、と書かれています。一方、「What's included in the Fireflies Free plan」では月20 AIクレジット、「Learn About Fireflies Free Plan Features」では1席あたり20の一度限りのAIクレジット（同じ記事ではAI要約は利用可能なAIクレジットで生成、とも記載）と書かれています。そのため、「毎月20」とも「席またはチームの一度限り20」とも、ここでは断定しません。最新の残量は管理画面で確認してください。</p>
 <p>2026年9月1日以降の登録者が、無料で無制限の文字起こしを使うには、公式ヘルプによると次の両方が必要です。</p>
 <ul>
 <li>Web会議リンクのあるすべての会議への自動参加（All meetings with web-conf link）</li>
@@ -148,6 +148,7 @@
 <p>公式ヘルプによると、標準のデータ保存・処理先は米国のAWSおよびGCPです。保存時はAES-256、通信時はTLSによる暗号化、会議データの所有権はユーザー、会議データをAIモデルの学習に使わない、販売しない、と案内されています。SOC 2 Type II、ISO 42001、GDPRへの準拠も公式サイトに記載があります。</p>
 <p>EnterpriseのPrivate Storageについて、公式ヘルプにはデータをEUに保存し、処理は米国で行うと書かれています。顧客自身のAWS S3またはGoogle Cloud Storageを使う方法（BYOS）も案内されています。日本国内に限定して保存できるという記載は、確認した公式ページにはありませんでした。</p>
 
+<p>無料プランのAIクレジット表記の違いを含む、各ツールの無料要約範囲は<a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a>に整理しています。文字起こし済みテキストをChatGPTで議事録にする手順は<a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a>をご覧ください。</p>
 <h2 id="faq">よくある質問</h2>
 <h3>Firefliesは日本語に対応していますか？</h3>
 <p>公式の対応言語一覧に日本語（ja）が含まれ、文字起こしと要約の対象です。管理画面の表示言語も日本語に変更できます。表示言語と文字起こし言語は別の設定です（2026年12月3日確認）。</p>
@@ -164,10 +165,12 @@
 <li><a href="https://guide.fireflies.ai/articles/4027724828" target="_blank" rel="noopener">Fireflies Help：What's included in the Fireflies Free plan</a></li>
 <li><a href="https://guide.fireflies.ai/articles/8632872350" target="_blank" rel="noopener">Fireflies Help：Unlock Unlimited Transcriptions on the Fireflies Free Plan</a></li>
 <li><a href="https://guide.fireflies.ai/articles/9596505232" target="_blank" rel="noopener">Fireflies Help：Learn about data storage and transfer</a></li>
+<li><a href="https://guide.fireflies.ai/articles/2114151875-learn-about-ai-credits" target="_blank" rel="noopener">Firefliesヘルプ：AIクレジットの概要</a></li>
+<li><a href="https://guide.fireflies.ai/articles/9606045468-fireflies-billing-terms" target="_blank" rel="noopener">Firefliesヘルプ：料金とAIクレジットの条件</a></li>
 </ul>
         </div>
       </article>
-      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li></ul><p>English version: <a href="../fireflies-review.html" hreflang="en" lang="en">read this guide in English</a></p></section>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li></ul><p>English version: <a href="../fireflies-review.html" hreflang="en" lang="en">read this guide in English</a></p></section>
     </div>
   </main>
   <footer class="site-footer">
