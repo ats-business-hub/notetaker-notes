@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Geminiアプリに音声ファイルを添付して文字起こしを依頼する手順と、音声の長さ（合計10分、Google AI ProまたはUltraは合計3時間）・容量などの上限、専用AI議事録ツールとの違いを、2026年12月5日時点の公式ヘルプに沿って整理します。">
+  <title>GeminiでAI文字起こしする方法｜音声は合計10分まで？AI Pro・Ultraの3時間と注意点【2026年12月】</title>
+  <link rel="canonical" href="https://notetakernotes.com/ja/ai-mojiokoshi-gemini.html">
+  <meta property="og:site_name" content="Notetaker Notes">
+  <meta property="og:title" content="GeminiでAI文字起こしする方法｜音声は合計10分まで？AI Pro・Ultraの3時間と注意点【2026年12月】">
+  <meta property="og:description" content="Geminiアプリに音声ファイルを添付して文字起こしを依頼する手順と、音声の長さ（合計10分、Google AI ProまたはUltraは合計3時間）・容量などの上限、専用AI議事録ツールとの違いを、2026年12月5日時点の公式ヘルプに沿って整理します。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://notetakernotes.com/ja/ai-mojiokoshi-gemini.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://notetakernotes.com/ogp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="GeminiでAI文字起こしする方法｜音声は合計10分まで？AI Pro・Ultraの3時間と注意点【2026年12月】">
+  <meta name="twitter:description" content="Geminiアプリに音声ファイルを添付して文字起こしを依頼する手順と、音声の長さ（合計10分、Google AI ProまたはUltraは合計3時間）・容量などの上限、専用AI議事録ツールとの違いを、2026年12月5日時点の公式ヘルプに沿って整理します。">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,system-ui,sans-serif;} h1,h2,h3,.prose{font-family:inherit;line-height:1.8;}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "GeminiでAI文字起こしする方法｜音声は合計10分まで？AI Pro・Ultraの3時間と注意点",
+      "description": "Geminiアプリに音声ファイルを添付して文字起こしを依頼する手順と、音声の長さ（合計10分、Google AI ProまたはUltraは合計3時間）・容量などの上限、専用AI議事録ツールとの違いを、2026年12月5日時点の公式ヘルプに沿って整理します。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "url": "https://notetakernotes.com/ja/ai-mojiokoshi-gemini.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Notetaker Notes",
+        "url": "https://notetakernotes.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Geminiで音声ファイルを文字起こしできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式ヘルプでは、Geminiアプリにファイルを添付して回答や要約を得られると案内され、音声は合計10分まで（Google AI ProまたはUltraは合計3時間まで）と書かれています。「文字起こし機能」という名称の機能や精度の記載は確認できませんでした（Geminiヘルプ：ファイルを添付して分析する、2026年12月5日確認）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Geminiに添付できる音声ファイルの容量は？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式ヘルプでは、動画は1ファイル2GBまで、その他の対応形式は1ファイル100MBまでと書かれています。1回に最大10個まで添付できます（状況により制限あり）（Geminiヘルプ：ファイルを添付して分析する、2026年12月5日確認）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Geminiは会議に自動で参加して録音しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "確認した公式ヘルプには、Geminiアプリが会議に自動参加する記載はありません。会議への自動参加はCircleback、Notta、Fireflies、tl;dvなど専用ツールの案内を確認してください（Geminiヘルプ：ファイルを添付して分析する、Circleback公式サイト、Notta公式：会議ボット機能、2026年12月5日確認）。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Notetaker Notes 日本語版</a>
+      <nav aria-label="メイン">
+        <ul class="nav-list">
+          <li><a href="./">AI議事録の比較</a></li>
+          <li><a href="ai-gijiroku-free.html">無料で使う</a></li>
+          <li><a href="../disclosure.html">広告について</a></li>
+          <li><a href="../privacy.html">プライバシー</a></li>
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <aside class="disclosure"><p><strong>【PR】本ページはアフィリエイト広告を含みます。</strong>リンク先でお申し込み・ご購入があると、当サイトが報酬を受け取ることがあります（お支払い額は変わりません）。掲載しているツールを当サイトが実際に使って試したレビューではありません。料金・対応言語は2026年12月5日（日本時間）に各社の公式ページで確認した内容で、変更されることがあります。お申し込み前に必ず公式ページで最新情報をご確認ください。</p></aside>
+      <article>
+        <header class="article-head">
+          <p class="eyebrow">2026年12月5日確認</p>
+          <h1>GeminiでAI文字起こしする方法｜音声は合計10分まで？AI Pro・Ultraの3時間と注意点</h1>
+        </header>
+        <div class="prose">
+<p>録音ファイルをGeminiアプリに添付して「文字起こしして」と頼みたい人向けに、Googleの公式ヘルプに書かれた範囲で整理します。Google Meet標準の文字起こしやGeminiによる自動メモ（<a href="google-meet-mojiokoshi.html">Google Meetの文字起こし</a>）ではなく、Geminiアプリ自体にファイルを添付する使い方が対象です。</p>
+<p>この記事は、公式ページを2026年12月5日に確認してまとめた調査ベースの解説で、当サイトが実際に使って試した結果ではありません。精度や使い勝手の評価も書いていません。ChatGPTで同じことをする場合は<a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a>をご覧ください。</p>
+
+<h2 id="can">Geminiで文字起こしはできる？（公式の書き方）</h2>
+<p>公式ヘルプは、Geminiアプリにドキュメント、スプレッドシート、ノートブック、写真、動画などを添付し、内容に関する回答・要約・分析を得られると説明しています。音声については、添付できる長さの上限が明記されています（<a href="https://support.google.com/gemini/answer/14903178?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：ファイルを添付して分析する</a>、2026年12月5日確認）。</p>
+<p>一方、このヘルプには「文字起こし機能」という名称の機能や、文字起こしの精度・話者の区別・タイムスタンプ出力についての記載は見当たりませんでした。出力は生成AIの回答なので、固有名詞や数字は元の音声と照らして確認してください。</p>
+
+<h3>Gemini Liveとの違い</h3>
+<p>Gemini Liveは、Geminiと音声で会話する機能です。履歴がオンの場合、Liveの会話の音声や文字起こしが履歴に保存され、履歴を削除すると関連する音声・文字起こしも削除されると説明されています（<a href="https://support.google.com/gemini/answer/13278892?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：履歴を管理、削除する</a>、2026年12月5日確認）。Liveを会議の記録用途に使う条件は、確認した公式ページには書かれていないため、この記事では扱いません。</p>
+
+<h2 id="steps">Geminiで音声を文字起こしする手順（ウェブ版）</h2>
+<ol>
+<li>gemini.google.com にアクセスし、ログインします（ファイルの添付にはログインが必要です）。</li>
+<li>入力欄でファイルの追加を選び、「ファイルをアップロード」から音声ファイルを選びます。Googleドライブから追加する場合は「ドライブから追加」を選びますが、履歴をオンにし、Google WorkspaceをGeminiアプリに接続する必要があります。</li>
+<li>指示文を入力して送信します。</li>
+</ol>
+<p>（<a href="https://support.google.com/gemini/answer/14903178?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：ファイルを添付して分析する</a>、2026年12月5日確認）</p>
+
+<h3>指示文の例</h3>
+<p>以下はGoogle公式の定型文ではなく、当サイトによる作成例です。</p>
+<pre>添付した音声を日本語で文字起こししてください。
+要約せず、発言順に書き、聞き取れない箇所は［聞き取り不明］としてください。</pre>
+<p>議事録も欲しい場合は「議題・決定事項・未決事項に整理し、不明な点は推測で補わないでください」と加えます。指定どおりに出力される保証はありません。</p>
+
+<h3>結果を書き出す</h3>
+<p>公式ヘルプには、Geminiの回答をGmailやGoogleドキュメントなどのGoogle Workspaceアプリにエクスポートできるとあります。ただし、Workspaceアカウントでは提供状況と管理者の設定でエクスポート方法が異なると書かれています。確認したヘルプ本文にはGoogleドキュメントへの具体的な操作手順が見当たらなかったため、メニュー名はここでは書きません。画面に表示される項目で確認してください（<a href="https://support.google.com/gemini/answer/14184041?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：回答をエクスポートする</a>、2026年12月5日確認）。</p>
+
+<h2 id="limits">音声ファイルの上限（長さ・容量・枚数）</h2>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">Geminiアプリに添付できるファイルの上限（公式ヘルプの記載）</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">公式ヘルプの記載</th>
+</tr></thead><tbody>
+<tr><th scope="row">音声の長さ</th><td><span class="col-name">公式ヘルプの記載</span>合計10分まで。Google AI ProまたはGoogle AI Ultraにアップグレードすると合計3時間まで</td></tr>
+<tr><th scope="row">動画の長さ（参考）</th><td><span class="col-name">公式ヘルプの記載</span>合計5分まで。Google AI ProまたはUltraでは合計1時間まで</td></tr>
+<tr><th scope="row">ファイルサイズ</th><td><span class="col-name">公式ヘルプの記載</span>動画は1ファイル2GBまで。その他の対応形式は1ファイル100MBまで</td></tr>
+<tr><th scope="row">1回に添付できる数</th><td><span class="col-name">公式ヘルプの記載</span>同一のプロンプトに最大10個（状況により制限がかかる場合あり）</td></tr>
+<tr><th scope="row">ZIP</th><td><span class="col-name">公式ヘルプの記載</span>最大10個のファイル、合計100MBまで。動画・音声ファイルは含められない</td></tr>
+<tr><th scope="row">対応形式</th><td><span class="col-name">公式ヘルプの記載</span>「ほとんどのファイル形式をサポート」と記載。音声の拡張子の一覧は、アプリのヘルプには見当たらない</td></tr>
+</tbody></table></div>
+<p>（<a href="https://support.google.com/gemini/answer/14903178?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：ファイルを添付して分析する</a>、2026年12月5日確認）</p>
+<p>長さは「合計」で書かれているため、複数ファイルを添付する場合は足し算で考えます。ファイルを含むチャットは一定期間の利用回数に制限があり、具体的な回数は同ページに記載がありません。上限の表現は、Google AIプランの有無や今後の改定で変わることがあります。音声ファイルの拡張子ごとの可否は、実際に添付する画面で確認してください。</p>
+
+<h3>長い録音で詳細が欠ける場合</h3>
+<p>サイズが大きすぎるファイルでは、全体のつながりや詳細が欠けた回答になる場合があると公式ヘルプにあります。Google AI ProまたはUltraでは、100万トークンのコンテキストウィンドウを利用できるとされています（<a href="https://support.google.com/gemini/answer/14903178?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：ファイルを添付して分析する</a>、2026年12月5日確認）。</p>
+
+<h2 id="lang">日本語対応とアカウントによる違い</h2>
+<p>Geminiウェブアプリは40を超える言語に対応し、日本語も含まれます。ただし、音声ファイルの文字起こしに限った対応言語の一覧は、確認した公式ページにはありませんでした（<a href="https://support.google.com/gemini/answer/13575153?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：利用できる言語と国・地域</a>、2026年12月5日確認）。</p>
+<p>仕事用・学校用アカウントでは、Googleドライブからの添付にWorkspace管理者による有効化が必要です。Geminiの履歴の設定も管理者が管理し、ユーザー側で保持期間を確認・変更できない場合があります（<a href="https://support.google.com/gemini/answer/14903178?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：ファイルを添付して分析する</a>、<a href="https://support.google.com/gemini/answer/13278892?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：履歴を管理、削除する</a>、2026年12月5日確認）。</p>
+
+<h2 id="tools">専用AI議事録ツールとの違い</h2>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">Geminiと専用AI議事録ツールの取り込み方法（各公式の記載）</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">取り込み方法（各公式の記載）</th>
+<th scope="col">会議への自動参加</th>
+</tr></thead><tbody>
+<tr><th scope="row">Gemini</th><td><span class="col-name">取り込み方法（各公式の記載）</span>添付した音声などのファイル（上限は上記）</td><td><span class="col-name">会議への自動参加</span>公式ヘルプに記載なし</td></tr>
+<tr><th scope="row">Circleback</th><td><span class="col-name">取り込み方法（各公式の記載）</span>ボット、デスクトップアプリ（ボットなしの録音）、モバイルアプリ、対面、過去の音声・動画のインポート</td><td><span class="col-name">会議への自動参加</span>ボットあり・なしを選べる。Googleカレンダー・Outlookカレンダーと連携して自動参加</td></tr>
+<tr><th scope="row">Notta</th><td><span class="col-name">取り込み方法（各公式の記載）</span>会議ボット（Zoom・Google Meet・Microsoft Teams・Webexに自動参加）、デスクトップ（ボットなし）、モバイルアプリ、ファイルのインポート</td><td><span class="col-name">会議への自動参加</span>あり</td></tr>
+<tr><th scope="row">Fireflies</th><td><span class="col-name">取り込み方法（各公式の記載）</span>ボット、Chrome拡張機能、デスクトップアプリ、モバイルアプリ、音声・動画ファイルのアップロード</td><td><span class="col-name">会議への自動参加</span>あり</td></tr>
+<tr><th scope="row">tl;dv</th><td><span class="col-name">取り込み方法（各公式の記載）</span>カレンダー予定の自動録画（Google Meet・Zoom・Microsoft Teams）。手動録画はChrome拡張機能（Google Meet）とデスクトップアプリ（Zoom・Teams）。保存済みファイルのアップロードはベータ版で、動画は3時間以内</td><td><span class="col-name">会議への自動参加</span>自動録画あり</td></tr>
+</tbody></table></div>
+<p>（<a href="https://circleback.ai/" target="_blank" rel="noopener">Circleback公式サイト</a>、<a href="https://www.notta.ai/en/features/notta-bot/" target="_blank" rel="noopener">Notta公式：会議ボット機能</a>、<a href="https://www.notta.ai/pricing/" target="_blank" rel="noopener">Notta公式：料金ページ</a>、<a href="https://guide.fireflies.ai/articles/1193528158-how-to-use-fireflies-ai" target="_blank" rel="noopener">Firefliesヘルプ：Firefliesでできること</a>、<a href="https://support.tldv.io/en/articles/8925840-understanding-and-setting-your-preferences" target="_blank" rel="noopener">tl;dvヘルプ：設定</a>、<a href="https://support.tldv.io/en/articles/7266251-uploads" target="_blank" rel="noopener">tl;dvヘルプ：アップロード</a>、2026年12月5日確認）</p>
+<p>録音済みの音声を1回だけ文字にしたい場合と、会議への参加から記録までを自動化したい場合では、必要な機能が異なります。各ツールの詳細は、<a href="circleback.html">Circlebackの使い方・日本語対応・料金</a>、<a href="notta-ryokin.html">Nottaの料金プラン</a>、<a href="fireflies.html">Firefliesの日本語での使い方</a>、<a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a>をご覧ください。保存済みの動画ファイルを後から文字起こしするサービスの比較は<a href="ai-mojiokoshi-douga.html">AIで動画を文字起こしする方法</a>に整理しています。</p>
+<p><a href="https://go.circleback.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Circlebackの公式サイトを見る</a>　<!-- TODO: Notta A8提携（s00000024524001 審査中）承認後にアフィリエイトリンクへ差し替え --><a href="https://www.notta.ai/pricing" target="_blank" rel="noopener">Nottaの公式サイトを見る</a>　<a href="https://fireflies.ai/?fpr=atsushi-79ddd1" rel="sponsored nofollow noopener" target="_blank">Firefliesの公式サイトを見る</a>　<!-- TODO: tl;dv 提携リンク（未承認）が使えるようになったら差し替え --><a href="https://tldv.io/ja/" target="_blank" rel="noopener">tl;dvの公式サイトを見る</a></p>
+
+<h2 id="notes">使う前の注意点（許可・学習・履歴）</h2>
+<ul>
+<li><strong>他者の許可：</strong>Googleは、Gemini Liveの会話を録音したり、Geminiで他者の顔や声を使用したりする前に、必ず対象者の許可を得るよう案内しています。会議の録音では、参加者への告知と同意も確認してください（<a href="https://support.google.com/gemini/answer/13594961?hl=ja" target="_blank" rel="noopener">Geminiアプリのプライバシー ハブ</a>、2026年12月5日確認）。</li>
+<li><strong>履歴と学習の設定：</strong>18歳以上のユーザーでは「履歴」が既定でオンです。履歴では、確認・削除、自動削除期間の変更（既定は18か月、3か月または36か月に変更可）、チャット内容を生成AIモデルのトレーニングに使うかどうかの管理ができます。「テキストや添付ファイルを含むチャット内容」の設定は、18歳以上では既定でオンと書かれています。音声やGemini Liveの録音データを改善に使う設定は、既定でオフです。履歴をオフにしても、会話は約2か月アカウントに保存されます（<a href="https://support.google.com/gemini/answer/13278892?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：履歴を管理、削除する</a>、2026年12月5日確認）。</li>
+<li><strong>設定が及ばない処理：</strong>公式のプライバシー情報には、Geminiの設定が、Google サービス改良のための匿名化データ作成を目的とするチャット処理には適用されないこと、保護目的で人間のレビュアーによるレビューが行われ得ることも書かれています。機密情報は、公式のプライバシーに関するお知らせを確認してから扱ってください（<a href="https://support.google.com/gemini/answer/13594961?hl=ja" target="_blank" rel="noopener">Geminiアプリのプライバシー ハブ</a>、2026年12月5日確認）。</li>
+<li><strong>保存容量：</strong>動画や写真、ドライブのファイルを添付したチャットは、Geminiアプリの保存容量を多く使います。上限に達すると、データを削除するまでファイルを添付できなくなります（<a href="https://support.google.com/gemini/answer/14903178?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：ファイルを添付して分析する</a>、2026年12月5日確認）。</li>
+</ul>
+<p>専用ツールを含むデータの保存場所や学習条件の比較は<a href="ai-gijiroku-security.html">AI議事録の情報漏洩対策・セキュリティ</a>、Geminiによる会議中の自動メモの対象条件は<a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a>をご覧ください。法律上の可否は利用状況で異なります。所属組織の規定も確認してください。</p>
+
+<h2 id="summary">まとめ</h2>
+<p>Geminiは、添付した音声に対する回答として文字にしてもらう使い方です。音声は合計10分まで（Google AI ProまたはUltraは3時間まで）、1ファイル100MBまでを目安に、出力形式を指定し、元の音声と照合しましょう。会議への自動参加まで必要なら、専用ツールの機能も比較してください。全体の比較は<a href="./">AI議事録ツール比較</a>をご覧ください。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>Geminiで音声ファイルを文字起こしできますか？</h3>
+<p>公式ヘルプでは、Geminiアプリにファイルを添付して回答や要約を得られると案内され、音声は合計10分まで（Google AI ProまたはUltraは合計3時間まで）と書かれています。「文字起こし機能」という名称の機能や精度の記載は確認できませんでした（<a href="https://support.google.com/gemini/answer/14903178?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：ファイルを添付して分析する</a>、2026年12月5日確認）。</p>
+<h3>Geminiに添付できる音声ファイルの容量は？</h3>
+<p>公式ヘルプでは、動画は1ファイル2GBまで、その他の対応形式は1ファイル100MBまでと書かれています。1回に最大10個まで添付できます（状況により制限あり）（<a href="https://support.google.com/gemini/answer/14903178?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：ファイルを添付して分析する</a>、2026年12月5日確認）。</p>
+<h3>Geminiは会議に自動で参加して録音しますか？</h3>
+<p>確認した公式ヘルプには、Geminiアプリが会議に自動参加する記載はありません。会議への自動参加はCircleback、Notta、Fireflies、tl;dvなど専用ツールの案内を確認してください（<a href="https://support.google.com/gemini/answer/14903178?hl=ja" target="_blank" rel="noopener">Geminiヘルプ：ファイルを添付して分析する</a>、<a href="https://circleback.ai/" target="_blank" rel="noopener">Circleback公式サイト</a>、<a href="https://www.notta.ai/en/features/notta-bot/" target="_blank" rel="noopener">Notta公式：会議ボット機能</a>、2026年12月5日確認）。</p>
+<h2 id="sources">確認した公式ページ・出典（2026年12月5日確認）</h2>
+<ul>
+<li>('https://support.google.com/gemini/answer/14903178?hl=ja', 'Geminiヘルプ：ファイルを添付して分析する')</li>
+<li>('https://support.google.com/gemini/answer/14184041?hl=ja', 'Geminiヘルプ：回答をエクスポートする')</li>
+<li>('https://support.google.com/gemini/answer/13575153?hl=ja', 'Geminiヘルプ：利用できる言語と国・地域')</li>
+<li>('https://support.google.com/gemini/answer/13594961?hl=ja', 'Geminiアプリのプライバシー ハブ')</li>
+<li>('https://support.google.com/gemini/answer/13278892?hl=ja', 'Geminiヘルプ：履歴を管理、削除する')</li>
+<li>('https://circleback.ai/', 'Circleback公式サイト')</li>
+<li>('https://www.notta.ai/en/features/notta-bot/', 'Notta公式：会議ボット機能')</li>
+<li>('https://www.notta.ai/pricing/', 'Notta公式：料金ページ')</li>
+<li>('https://guide.fireflies.ai/articles/1193528158-how-to-use-fireflies-ai', 'Firefliesヘルプ：Firefliesでできること')</li>
+<li>('https://support.tldv.io/en/articles/8925840-understanding-and-setting-your-preferences', 'tl;dvヘルプ：設定')</li>
+<li>('https://support.tldv.io/en/articles/7266251-uploads', 'tl;dvヘルプ：アップロード')</li>
+</ul>
+        </div>
+      </article>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-security.html">AI議事録の情報漏洩対策・セキュリティ</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="notta-ryokin.html">Nottaの料金プラン</a></li><li><a href="notta-memo-tsukaikata.html">Notta Memoの使い方・Memo Proとの違い</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="mojiokoshi-app-realtime.html">リアルタイム文字起こしアプリの選び方</a></li><li><a href="ai-mojiokoshi-douga.html">AIで動画を文字起こしする方法</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="fireflies.html">Firefliesの日本語での使い方</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-disclosure">当サイトのリンクの一部はアフィリエイトリンク（広告）です。お申し込みがあると当サイトが報酬を受け取ることがありますが、お支払い額は変わりません。</p>
+      <nav aria-label="フッター">
+        <ul class="footer-nav">
+          <li><a href="./">日本語ガイド</a></li>
+          <li><a href="../guides.html" hreflang="en" lang="en">English guides</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../disclosure.html">Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
