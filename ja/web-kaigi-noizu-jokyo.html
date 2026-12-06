@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zoom、Microsoft Teams、Google Meetの内蔵ノイズ抑制と、PC用アプリのKrisp（条件が合う場合はNVIDIA Broadcast）を、2026年12月6日の公式情報だけで比較します。音質の優劣は扱いません。Krispの日本語文字起こし・議事録は未対応です。">
+  <title>Web会議のノイズ除去を比較｜Zoom・Teams・Meetの内蔵機能とKrisp【2026年12月】</title>
+  <link rel="canonical" href="https://notetakernotes.com/ja/web-kaigi-noizu-jokyo.html">
+  <meta property="og:site_name" content="Notetaker Notes">
+  <meta property="og:title" content="Web会議のノイズ除去を比較｜Zoom・Teams・Meetの内蔵機能とKrisp【2026年12月】">
+  <meta property="og:description" content="Zoom、Microsoft Teams、Google Meetの内蔵ノイズ抑制と、PC用アプリのKrisp（条件が合う場合はNVIDIA Broadcast）を、2026年12月6日の公式情報だけで比較します。音質の優劣は扱いません。Krispの日本語文字起こし・議事録は未対応です。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://notetakernotes.com/ja/web-kaigi-noizu-jokyo.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://notetakernotes.com/ogp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Web会議のノイズ除去を比較｜Zoom・Teams・Meetの内蔵機能とKrisp【2026年12月】">
+  <meta name="twitter:description" content="Zoom、Microsoft Teams、Google Meetの内蔵ノイズ抑制と、PC用アプリのKrisp（条件が合う場合はNVIDIA Broadcast）を、2026年12月6日の公式情報だけで比較します。音質の優劣は扱いません。Krispの日本語文字起こし・議事録は未対応です。">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,system-ui,sans-serif;} h1,h2,h3,.prose{font-family:inherit;line-height:1.8;}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Web会議のノイズ除去を比較｜Zoom・Teams・Meetの内蔵機能とKrisp",
+      "description": "Zoom、Microsoft Teams、Google Meetの内蔵ノイズ抑制と、PC用アプリのKrisp（条件が合う場合はNVIDIA Broadcast）を、2026年12月6日の公式情報だけで比較します。音質の優劣は扱いません。Krispの日本語文字起こし・議事録は未対応です。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "url": "https://notetakernotes.com/ja/web-kaigi-noizu-jokyo.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Notetaker Notes",
+        "url": "https://notetakernotes.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Krispは日本語の文字起こしに対応していますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。確認した公式の文字起こし・要約対応16言語に日本語は含まれていません。日本語の議事録用途には未対応です（2026年12月6日確認）。ノイズキャンセルは別機能です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KrispのMeeting AIの料金はいくらですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Coreは月額16ドル、または年払いで月8ドル相当です。Advancedは月額30ドル、または年払いで月15ドル相当です。Free Trialは7日間で、クレジットカードは不要です。表示は米ドル、1ユーザーあたりです。税の扱いと日本円表示は、確認した料金ページに記載がありません（2026年12月6日確認）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ZoomやTeamsの内蔵機能で、相手側の環境音も減らせますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "確認したZoomのサポート記事の説明範囲は自分のマイク音声、Teamsのヘルプは自分の周囲の雑音です。どちらも相手側の環境音を除く機能の記載はありません（できないとは断定しません）。Krisp公式はスピーカー側のノイズキャンセルで、相手の環境音を減らし声は残す、と説明しています。NVIDIA BroadcastのFAQは、着信音声（incoming audio）にも使えると記載しています（2026年12月6日確認）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NVIDIA Broadcastは無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "確認した製品ページとFAQに料金の記載はありません。NVIDIA公式ブログ（2024年6月26日）には「Free application」との記述がありますが、本記事では無料とは断定しません。対応するRTX系GPUのWindows PC向けで、公式ページからダウンロードできます（2026年12月6日確認）。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Notetaker Notes 日本語版</a>
+      <nav aria-label="メイン">
+        <ul class="nav-list">
+          <li><a href="./">AI議事録の比較</a></li>
+          <li><a href="ai-gijiroku-free.html">無料で使う</a></li>
+          <li><a href="../disclosure.html">広告について</a></li>
+          <li><a href="../privacy.html">プライバシー</a></li>
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <aside class="disclosure"><p><strong>【PR】本ページはアフィリエイト広告を含みます。</strong>リンク先でお申し込み・ご購入があると、当サイトが報酬を受け取ることがあります（お支払い額は変わりません）。掲載しているツールを当サイトが実際に使って試したレビューではありません。料金・対応言語は2026年12月6日（日本時間）に各社の公式ページで確認した内容で、変更されることがあります。お申し込み前に必ず公式ページで最新情報をご確認ください。</p></aside>
+      <article>
+        <header class="article-head">
+          <p class="eyebrow">2026年12月6日確認</p>
+          <h1>Web会議のノイズ除去を比較｜Zoom・Teams・Meetの内蔵機能とKrisp</h1>
+        </header>
+        <div class="prose">
+<p>確認日は2026年12月6日（日本時間）です。公式ページの記載範囲だけを整理し、実機で検証した記述はありません。音質の優劣は扱いません。</p>
+
+<h2 id="conclusion">結論：まず内蔵機能を確認し、条件が合えばKrispを検討</h2>
+<p>自分のマイクの雑音を減らしたいだけなら、まずZoom・Teams・Meetの内蔵機能を確認しましょう。Krispが候補になるのは、次の場合です。</p>
+<ul>
+<li>複数の会議アプリで同じ設定を使いたい</li>
+<li>相手側の環境音も減らしたい（Krisp公式のSpeaker Noise Cancellation）</li>
+<li>Macでも使いたい</li>
+<li>NVIDIA Broadcastが求めるRTX系GPUがない</li>
+</ul>
+<p>対応するRTX系GPUのWindows PCなら、NVIDIA Broadcastも選択肢です。確認した製品ページとFAQに料金の記載はありません。NVIDIA公式ブログ（2024年6月26日）には「Free application」「Download NVIDIA Broadcast for free」との記述がありますが、本記事では無料とは断定しません。</p>
+<p><strong>日本語の文字起こし・議事録が目的なら、Krispは対象外です。</strong>詳細は<a href="krisp.html">Krispの日本語対応・料金</a>、他製品との整理は<a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a>へ。</p>
+
+<h2 id="builtin">Zoom・Teams・Meetの内蔵ノイズ抑制</h2>
+<h3>Zoom</h3>
+<p>サポート記事「Setting up professional audio for Zoom Meetings」（KB0059985）によると、既定でマイク音声にノイズ抑制（Noise removal）とエコーキャンセルが適用されます。Background noise suppressionのレベルは Auto（既定）／Low／Medium／High です。Highは周囲の話し声も除去対象で、CPU使用率が上がることがあります。Personalized audio isolationもあります。確認した公式ページの説明範囲は自分のマイク音声です。相手側の環境音を除く機能の記載はありません（無いとは断定しません）。</p>
+
+<h3>Microsoft Teams</h3>
+<p>Microsoftのヘルプ「Reduce background noise in Microsoft Teams meetings」によると、ノイズ抑制は既定でオンです。対象として挙がっているのはデスクトップアプリ、モバイル（iOS／Android）、Microsoft Teams Rooms on Windows、Windows Azure Virtual Desktop（AVD）で、確認したページ本文にブラウザ版の記載はありません。デスクトップの手順で示されているのはトグルです。本文は対象プラットフォームで「3つのレベル」があると書いていますが、確認したページだけでは、デスクトップ画面に Auto／Low／High があるかは確定できません。iOSでは Auto（既定）／Low／High を選べ、Highは音声以外の背景音をすべて抑制すると記載されています。公式の説明は、自分のマイクがオンのときの周囲の雑音についてです。相手側の環境音を除く機能の記載はこのページにありません（できないとは断定しません）。</p>
+
+<h3>Google Meet</h3>
+<p>ヘルプ「Filter out noise from your meeting on Google Meet」によると、タイピング、ドア、残響、工事音など声以外の音を除去し、テレビや周囲の人の声はキャンセルしません。クラウドベースのノイズキャンセルは、デスクトップ／ノートPC、Android、iOSで、Business Standard／Plus、Enterprise Essentials／Standard／Plus、Education Standard／Plus、Teaching and Learning Upgrade、Frontline、Workspace Individual、Google One 2TB以上などが対象です。確認したヘルプのこの一覧に、一般の無料Googleアカウント（デスクトップ）は含まれていません。デバイスベースのノイズキャンセルは、ほとんどのAndroidで、Workspaceの有無を問わず利用できると記載されています。</p>
+<p>既定オンの文には Business Starter が含まれますが、利用可能一覧には Business Starter がありません。扱いを混ぜて断定しません。Education Fundamentals／Plus／Standard と Teaching and Learning Upgrade は既定オフです。Google Workspace with Gemini では、Studio sound がノイズキャンセルの代わりになると記載されています。</p>
+
+<h2 id="compare">比較表（公式ページの記載範囲）</h2>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">Zoom・Teams・Meetの内蔵機能とKrisp・NVIDIA Broadcastの公式記載範囲</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">Zoom</th>
+<th scope="col">Teams</th>
+<th scope="col">Meet</th>
+<th scope="col">Krisp</th>
+<th scope="col">NVIDIA Broadcast</th>
+</tr></thead><tbody>
+<tr><th scope="row">自分のマイクの雑音</th><td><span class="col-name">Zoom</span>対応（マイク音声の処理として説明）</td><td><span class="col-name">Teams</span>対応（自分の周囲の雑音として説明）</td><td><span class="col-name">Meet</span>対応（声以外の背景音。対象プランあり）</td><td><span class="col-name">Krisp</span>対応</td><td><span class="col-name">NVIDIA Broadcast</span>対応</td></tr>
+<tr><th scope="row">相手側の環境音</th><td><span class="col-name">Zoom</span>確認したページに記載なし（説明は自分のマイク音声）</td><td><span class="col-name">Teams</span>確認したページに記載なし（説明は自分の周囲の雑音）</td><td><span class="col-name">Meet</span>会議中の声以外の背景音を除去すると説明。相手側限定かどうかの記載なし</td><td><span class="col-name">Krisp</span>スピーカー側NC（相手の環境音を減らし、声は残す）</td><td><span class="col-name">NVIDIA Broadcast</span>FAQに着信音声（incoming audio）にも使えると記載</td></tr>
+<tr><th scope="row">周囲の人の声</th><td><span class="col-name">Zoom</span>Highは周囲の話し声も除去対象</td><td><span class="col-name">Teams</span>iOSのHighは「音声以外」の背景音を抑制</td><td><span class="col-name">Meet</span>キャンセルしない</td><td><span class="col-name">Krisp</span>Voice Isolation（自分の声だけを送る）</td><td><span class="col-name">NVIDIA Broadcast</span>確認したページに記載なし</td></tr>
+<tr><th scope="row">使える範囲</th><td><span class="col-name">Zoom</span>Zoom内</td><td><span class="col-name">Teams</span>Teams内（確認したページにブラウザ版の記載なし）</td><td><span class="col-name">Meet</span>Meet内</td><td><span class="col-name">Krisp</span>仮想デバイス対応アプリ</td><td><span class="col-name">NVIDIA Broadcast</span>仮想デバイス対応アプリ</td></tr>
+<tr><th scope="row">主な条件</th><td><span class="col-name">Zoom</span>—</td><td><span class="col-name">Teams</span>—</td><td><span class="col-name">Meet</span>クラウドNCは対象プランあり</td><td><span class="col-name">Krisp</span>Mac／Windows。ヘルプの対象表記はCore・Advanced</td><td><span class="col-name">NVIDIA Broadcast</span>Windows、対応するRTX系GPU</td></tr>
+</tbody></table></div>
+
+<h2 id="krisp-nc">Krispのノイズキャンセルの仕組みと利用条件</h2>
+<p>ヘルプ「Noise Cancellation with Krisp AI Meeting Assistant」（更新2026年9月23日）の対象プラン表記は Core と Advanced です。料金ページの Free Trial カードには、期間中のノイズキャンセルが無制限とあります。このヘルプによると、処理は端末上で、音声を外部サーバーに送らない、と説明されています（ノイズキャンセルについての記載です。文字起こし全体に同じ条件が当てはまる、という意味ではありません）。機能は次の4つです。</p>
+<ul>
+<li>マイク側のノイズキャンセル</li>
+<li>Voice Isolation（周囲の人の声を除き、自分の声だけを送る）</li>
+<li>スピーカー側のノイズキャンセル（相手の環境音を減らし、声は残す）</li>
+<li>エコーキャンセル（既定オン）</li>
+</ul>
+<p>性能モードは Auto／Maximal Removal／Battery Saver です（ヘルプ更新2026年9月23日）。デスクトップで物理マイクなどを選び「Cancel my noise」「Cancel others' noise」をオンにし、会議アプリ側で「Krisp Microphone」「Krisp Speaker」を選びます。Zoom・Teams・Meetの公式手順があり、Krispは Zoom 側の抑制を Low、Teams／Meet 側を Off にするよう推奨しています。仮想デバイス対応アプリでも使えます。</p>
+<p>推奨環境は macOS 14 Sonoma 以降（Intel i5 または Apple silicon、RAM 8GB以上）、Windows 10 64bit（できれば1903以降）または Windows 11（Intel i5 または Ryzen 5、RAM 8GB以上、.NET 4.6.2）です。Linux と Chrome OS は非対応です。モバイルアプリはノイズキャンセル未対応で、デスクトップアプリが必要です。</p>
+<p>Discord内蔵のKrispは<a href="krisp-discord.html">別記事</a>で扱っています。</p>
+
+<h2 id="pricing">Krispの料金と日本語対応</h2>
+<p>Meeting AIの料金は次のとおりです（米ドル、1ユーザーあたり。2026年12月6日に公式の料金ページで確認）。税の扱い（税込み／税別）と日本円表示は、確認した料金ページに記載がありません。USD表示であり、税の扱いは公式で確認してください。</p>
+<ul>
+<li>Free Trial：0ドル、7日間、クレジットカード不要（期間中はノイズキャンセル・文字起こし・録音・AIノートが無制限、アクセント変換は制限あり）</li>
+<li>Core：月額16ドル、または年払いで月8ドル相当（ノイズキャンセル無制限）</li>
+<li>Advanced（Most popular）：月額30ドル、または年払いで月15ドル相当</li>
+</ul>
+<p>継続利用できる無料プランのカードは、確認した料金ページにありません。プラン名は2026年3月24日に Pro が Core、Business が Advanced へ変わりました（Enterprise と Free Trial は同名のまま）。</p>
+<p>文字起こし・要約の公式16言語に日本語は含まれません。<strong>日本語の文字起こし・議事録は未対応です。</strong>ノイズキャンセルと文字起こしは別機能です。</p>
+<p><a class="cta" href="https://partner.krisp.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Krispの公式サイトを見る（広告）</a></p>
+
+<h2 id="fit">向いている人・向いていない人</h2>
+<ul>
+<li><strong>Krispを検討：</strong>複数アプリで使いたい、相手側の環境音も減らしたい、Macを使う、またはRTX系GPUのないPCを使う</li>
+<li><strong>内蔵機能で足りる可能性：</strong>使う会議ツールがほぼ1つで、自分のマイクの雑音だけ減らせればよい</li>
+<li><strong>NVIDIA Broadcastを検討：</strong>Windows 10／11（Arm含む）で、GeForce RTX 2060、Quadro RTX 3000、TITAN RTX、RTX Spark以上のGPUがある（製品表の要件。FAQ本文は RTX Spark をGPU行に明示しない箇所あり）</li>
+<li><strong>Krispは対象外：</strong>日本語の文字起こし・議事録が目的、または Linux・Chrome OS・スマートフォンのみで参加する</li>
+</ul>
+
+<h2 id="summary">まとめ</h2>
+<p>まず内蔵のノイズ抑制を確認し、複数アプリや相手側の音、Mac利用などの条件に当てはまればKrispを検討するとよいでしょう。料金や対応範囲は変わることがあるため、公式ページでご確認ください。</p>
+<p><a class="cta" href="https://partner.krisp.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Krispの公式サイトを見る（広告）</a></p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>Krispは日本語の文字起こしに対応していますか？</h3>
+<p>いいえ。確認した公式の文字起こし・要約対応16言語に日本語は含まれていません。日本語の議事録用途には未対応です（2026年12月6日確認）。ノイズキャンセルは別機能です。</p>
+<h3>KrispのMeeting AIの料金はいくらですか？</h3>
+<p>Coreは月額16ドル、または年払いで月8ドル相当です。Advancedは月額30ドル、または年払いで月15ドル相当です。Free Trialは7日間で、クレジットカードは不要です。表示は米ドル、1ユーザーあたりです。税の扱いと日本円表示は、確認した料金ページに記載がありません（2026年12月6日確認）。</p>
+<h3>ZoomやTeamsの内蔵機能で、相手側の環境音も減らせますか？</h3>
+<p>確認したZoomのサポート記事の説明範囲は自分のマイク音声、Teamsのヘルプは自分の周囲の雑音です。どちらも相手側の環境音を除く機能の記載はありません（できないとは断定しません）。Krisp公式はスピーカー側のノイズキャンセルで、相手の環境音を減らし声は残す、と説明しています。NVIDIA BroadcastのFAQは、着信音声（incoming audio）にも使えると記載しています（2026年12月6日確認）。</p>
+<h3>NVIDIA Broadcastは無料ですか？</h3>
+<p>確認した製品ページとFAQに料金の記載はありません。NVIDIA公式ブログ（2024年6月26日）には「Free application」との記述がありますが、本記事では無料とは断定しません。対応するRTX系GPUのWindows PC向けで、公式ページからダウンロードできます（2026年12月6日確認）。</p>
+<h2 id="sources">確認した公式ページ・出典（2026年12月6日確認）</h2>
+<ul>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/30533083171868-Noise-Cancellation-with-Krisp-AI-Meeting-Assistant" target="_blank" rel="noopener">Noise Cancellation with Krisp AI Meeting Assistant（更新 2026-09-23）</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/30070766752028-Noise-Cancellation-Performance-modes-in-AI-Meeting-Assistant" target="_blank" rel="noopener">Noise Cancellation Performance modes（更新 2026-09-23）</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/360011979299-System-requirements-for-using-Krisp" target="_blank" rel="noopener">System requirements for using Krisp（更新 2025-12-17）</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/20282426717596-Krisp-mobile-app-record-and-transcribe-in-person-meetings" target="_blank" rel="noopener">Krisp mobile app（更新 2026-11-19）</a></li>
+<li><a href="https://krisp.ai/noise-cancellation/" target="_blank" rel="noopener">Krisp Noise Cancellation（製品ページ）</a></li>
+<li><a href="https://krisp.ai/pricing/" target="_blank" rel="noopener">Krisp Pricing（Meeting AI）</a></li>
+<li><a href="https://whatsnew.krisp.ai/announcements/krisp-3-11-4-ai-meeting-assistant-updates" target="_blank" rel="noopener">Krisp 3.11.4（2026-03-24、Pro→Core、Business→Advanced）</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/30146816045980-Record-your-meetings-with-Krisp-AI-Note-Taker" target="_blank" rel="noopener">Record your meetings with Krisp AI Note Taker（対応言語、更新 2026-09-24）</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/4420114943132-Set-up-Zoom-with-Krisp" target="_blank" rel="noopener">Set up Zoom with Krisp（更新 2026-09-22）</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/4420152310940-Set-up-Microsoft-Teams-with-Krisp" target="_blank" rel="noopener">Set up Microsoft Teams with Krisp（更新 2026-09-22）</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/4420146557340-Set-up-Google-Meet-with-Krisp" target="_blank" rel="noopener">Set up Google Meet with Krisp（更新 2026-09-22）</a></li>
+<li><a href="https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059985" target="_blank" rel="noopener">Setting up professional audio for Zoom Meetings（KB0059985）</a></li>
+<li><a href="https://support.microsoft.com/en-us/teams/meetings/reduce-background-noise-in-microsoft-teams-meetings" target="_blank" rel="noopener">Reduce background noise in Microsoft Teams meetings</a></li>
+<li><a href="https://support.google.com/meet/answer/9919960?hl=en" target="_blank" rel="noopener">Filter out noise from your meeting on Google Meet</a></li>
+<li><a href="https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/" target="_blank" rel="noopener">NVIDIA Broadcast（製品ページ）</a></li>
+<li><a href="https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/faq/" target="_blank" rel="noopener">NVIDIA Broadcast FAQ</a></li>
+<li><a href="https://blogs.nvidia.com/blog/ai-decoded-broadcast/" target="_blank" rel="noopener">NVIDIA公式ブログ「Cut the Noise: NVIDIA Broadcast Supercharges Livestreaming, Remote Work」（2024-06-26）</a></li>
+</ul>
+        </div>
+      </article>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-security.html">AI議事録の情報漏洩対策・セキュリティ</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a></li><li><a href="ai-mojiokoshi-gemini.html">GeminiでAI文字起こしする方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="circleback-apple-watch.html">CirclebackのApple Watchアプリの使い方</a></li><li><a href="circleback-mcp.html">Circleback MCPとは？接続URL・認証・対応アプリ</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="krisp-discord.html">KrispをDiscordで使う方法</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="notta-ryokin.html">Nottaの料金プラン</a></li><li><a href="notta-memo-tsukaikata.html">Notta Memoの使い方・Memo Proとの違い</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="voice-recorder-ai-muryo.html">AIボイスレコーダーは無料で使える？</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="mojiokoshi-app-realtime.html">リアルタイム文字起こしアプリの選び方</a></li><li><a href="ai-mojiokoshi-douga.html">AIで動画を文字起こしする方法</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="plaud-notepin.html">PLAUD NotePinとは？NotePin Sとの違い・料金</a></li><li><a href="fireflies.html">Firefliesの日本語での使い方</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="tldv-kaiyaku.html">tl;dvの解約・退会・アンインストール方法</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-disclosure">当サイトのリンクの一部はアフィリエイトリンク（広告）です。お申し込みがあると当サイトが報酬を受け取ることがありますが、お支払い額は変わりません。</p>
+      <nav aria-label="フッター">
+        <ul class="footer-nav">
+          <li><a href="./">日本語ガイド</a></li>
+          <li><a href="../guides.html" hreflang="en" lang="en">English guides</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../disclosure.html">Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
