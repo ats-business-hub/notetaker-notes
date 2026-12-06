@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discordに内蔵されたKrispは、公式によるとDiscord内では無料のノイズ抑制です。設定手順、データの取り扱い、単体Krispアプリ（Core／Advanced）やCirclebackデスクトップとの違いを、2026年12月6日の公式情報で整理します。">
+  <title>KrispをDiscordで使う方法｜無料のノイズ抑制とAI議事録ツールの違い【2026年12月】</title>
+  <link rel="canonical" href="https://notetakernotes.com/ja/krisp-discord.html">
+  <meta property="og:site_name" content="Notetaker Notes">
+  <meta property="og:title" content="KrispをDiscordで使う方法｜無料のノイズ抑制とAI議事録ツールの違い【2026年12月】">
+  <meta property="og:description" content="Discordに内蔵されたKrispは、公式によるとDiscord内では無料のノイズ抑制です。設定手順、データの取り扱い、単体Krispアプリ（Core／Advanced）やCirclebackデスクトップとの違いを、2026年12月6日の公式情報で整理します。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://notetakernotes.com/ja/krisp-discord.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://notetakernotes.com/ogp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="KrispをDiscordで使う方法｜無料のノイズ抑制とAI議事録ツールの違い【2026年12月】">
+  <meta name="twitter:description" content="Discordに内蔵されたKrispは、公式によるとDiscord内では無料のノイズ抑制です。設定手順、データの取り扱い、単体Krispアプリ（Core／Advanced）やCirclebackデスクトップとの違いを、2026年12月6日の公式情報で整理します。">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,system-ui,sans-serif;} h1,h2,h3,.prose{font-family:inherit;line-height:1.8;}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "KrispをDiscordで使う方法｜無料のノイズ抑制とAI議事録ツールの違い",
+      "description": "Discordに内蔵されたKrispは、公式によるとDiscord内では無料のノイズ抑制です。設定手順、データの取り扱い、単体Krispアプリ（Core／Advanced）やCirclebackデスクトップとの違いを、2026年12月6日の公式情報で整理します。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "url": "https://notetakernotes.com/ja/krisp-discord.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Notetaker Notes",
+        "url": "https://notetakernotes.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "DiscordのKrispは無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Discord公式FAQは「DiscordではKrispは無料」としています。Discord外で使う場合は、Krispの料金ページを案内しています（2026年12月6日確認）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Discordの通話は、Krispに送信されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Discord公式FAQによると、Discordで有効にしても音声などのデータはDiscord外に送られず、Krispのサーバーにも送られません。モデルは端末上で動きます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "DiscordのKrispは相手側の雑音も消せますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "消せません。公式FAQは、Krispは自分側のノイズだけを軽減する、と説明しています。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KrispでDiscordの通話の議事録を作れますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Discord公式FAQの内蔵Krispはノイズ抑制の説明です。Krisp公式ヘルプのNote Takerのページでも、Discordを対象として挙げた記載は確認できませんでした。そのため、できるとは書きません。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Notetaker Notes 日本語版</a>
+      <nav aria-label="メイン">
+        <ul class="nav-list">
+          <li><a href="./">AI議事録の比較</a></li>
+          <li><a href="ai-gijiroku-free.html">無料で使う</a></li>
+          <li><a href="../disclosure.html">広告について</a></li>
+          <li><a href="../privacy.html">プライバシー</a></li>
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <aside class="disclosure"><p><strong>【PR】本ページはアフィリエイト広告を含みます。</strong>リンク先でお申し込み・ご購入があると、当サイトが報酬を受け取ることがあります（お支払い額は変わりません）。掲載しているツールを当サイトが実際に使って試したレビューではありません。料金・対応言語は2026年12月6日（日本時間）に各社の公式ページで確認した内容で、変更されることがあります。お申し込み前に必ず公式ページで最新情報をご確認ください。</p></aside>
+      <article>
+        <header class="article-head">
+          <p class="eyebrow">2026年12月6日確認</p>
+          <h1>KrispをDiscordで使う方法｜無料のノイズ抑制とAI議事録ツールの違い</h1>
+        </header>
+        <div class="prose">
+<p>Discord公式のFAQによると、KrispはDiscordに組み込まれたノイズ抑制で、Discord内では無料で使えます。犬の鳴き声、掃除機、ドアを閉める音など、人の声以外の背景音を減らす機能で、対象は自分のマイク側です。相手がオンにしていなければ、相手側の雑音は聞こえたままになります。</p>
+<p>この記事は、Discord、Krisp、Circlebackの公式ページを2026年12月6日に確認してまとめた調査ベースの解説で、当サイトが実際に使って試した結果ではありません。内蔵Krispはノイズ抑制であり、議事録を作る機能として説明している公式ページは、確認した範囲にありませんでした。通話の記録が目的なら、単体のKrispアプリや、デスクトップ製品ページでDiscordを例示しているCirclebackも比較対象です。全体の料金は<a href="krisp.html">Krispの日本語対応・料金・無料版</a>、総合比較は<a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a>をご覧ください。</p>
+
+<h2 id="diff">内蔵Krisp・単体アプリ・Circlebackの違い</h2>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">Discord内蔵Krisp、単体Krispアプリ、Circlebackの公式の記載の違い</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">Discord内蔵Krisp</th>
+<th scope="col">単体Krispアプリ</th>
+<th scope="col">Circleback</th>
+</tr></thead><tbody>
+<tr><th scope="row">公式の範囲</th><td><span class="col-name">Discord内蔵Krisp</span>Discord内のノイズ抑制</td><td><span class="col-name">単体Krispアプリ</span>仮想マイク／スピーカー（Krisp Microphone／Speaker）でのノイズ抑制と、AI Note Taker</td><td><span class="col-name">Circleback</span>AI議事録（デスクトップアプリでの録音など）</td></tr>
+<tr><th scope="row">使い方</th><td><span class="col-name">Discord内蔵Krisp</span>Discordの設定でKrispを選ぶ。Krispアプリは不要</td><td><span class="col-name">単体Krispアプリ</span>Krispアプリを入れ、通話アプリ側で Krisp Microphone／Speaker を選ぶ</td><td><span class="col-name">Circleback</span>デスクトップアプリ（macOS／Windows）を使う</td></tr>
+<tr><th scope="row">Discordへの言及</th><td><span class="col-name">Discord内蔵Krisp</span>Discordに内蔵</td><td><span class="col-name">単体Krispアプリ</span>Krispヘルプが、アプリの代わりに使えるものとして「Discord内蔵のKrisp」を案内</td><td><span class="col-name">Circleback</span>デスクトップ製品ページが、対応する会議の例としてDiscordを挙げている</td></tr>
+<tr><th scope="row">料金</th><td><span class="col-name">Discord内蔵Krisp</span>Discord内は無料（Discord公式）</td><td><span class="col-name">単体Krispアプリ</span>Meeting AIは7日間のFree Trialのあと有料（Core／Advancedなど）</td><td><span class="col-name">Circleback</span>Freeあり（履歴30日）</td></tr>
+<tr><th scope="row">議事録</th><td><span class="col-name">Discord内蔵Krisp</span>公式FAQに記載なし</td><td><span class="col-name">単体Krispアプリ</span>Krisp公式ヘルプはNote Takerの録音を説明しているが、Discordを対象として挙げたページは確認できなかった</td><td><span class="col-name">Circleback</span>ボット参加の対象としてDiscordは挙げられていない。デスクトップアプリの録音として例示</td></tr>
+<tr><th scope="row">データ（公式）</th><td><span class="col-name">Discord内蔵Krisp</span>端末上で処理し、Discord外やKrispのサーバーへ送らない（Discord公式）</td><td><span class="col-name">単体Krispアプリ</span>各社の公式条件を確認</td><td><span class="col-name">Circleback</span>各社の公式条件を確認</td></tr>
+</tbody></table></div>
+
+<h2 id="enable">オンにする方法と、うまく使えない場合</h2>
+<p>手順はDiscord公式FAQ（日本語版の更新日は2025年4月7日、英語版は2025年3月25日）によります。画面の項目名はアプリの更新で変わることがあります。</p>
+<p>デスクトップでは、ボイスチャンネルに接続中のノイズ抑制アイコンから切り替えるか、ユーザー設定 → 音声・ビデオ → ノイズ抑制 で Krisp を選びます。モバイルでは、接続中に左上のチャンネル名をタップして、ノイズ抑制でKrispを有効にするか、ユーザー設定 → アプリの設定 → 音声 → ノイズ抑制 で選びます。</p>
+<p>公式によると、一度オンにすると、オフにするまで新しいボイスチャットでも有効です。ビデオ通話と、ボイスチャンネルでのGo Liveでも使えます。</p>
+<p>常にオンがよい、とは書かれていません。静かな環境や高性能のマイクでは音声品質が下がることがあり、ノイズ抑制が要らない静かな場所ではオフのまま通話するよう案内されています。端末のCPU使用率が非常に高いと、Krispは自動でオフになり、通知されます。</p>
+<p>対応環境について、FAQは Windows、Linux、Mac、Android、iOS を挙げ、Macは Apple CPU と OS 12 以降が必要、としています。ブラウザについては「2023年10月30日現在、ChromeおよびFirefox」という記載です。現在の対応状況はDiscord公式のFAQで確認してください。</p>
+
+<h2 id="privacy">音声データは外部に送られるか</h2>
+<p>Discord公式は、Discordで内蔵Krispを有効にしても、音声、ユーザー、ビデオなどのデータをDiscord外に送ることはなく、Krispのサーバーにも送られない、機械学習モデルは端末上で動く、と説明しています。この説明は内蔵のノイズ抑制についてです。単体Krispアプリや、外部の議事録ツールに同じ条件が当てはまる、という意味ではありません。</p>
+
+<h2 id="standalone">単体Krispアプリの料金（Core／Advanced）</h2>
+<p>Discord以外のアプリでも使いたい場合の話です。Krispヘルプ「Set up any app with Krisp」（2026年9月22日更新）によると、MacとWindowsで、物理マイクとスピーカーを選び、Noise Cancellation をオンにし、通話アプリの音声設定で Krisp Microphone と Krisp Speaker を選びます。同じページが、アプリの代わりに、Krispのインストールが不要なDiscord内蔵のKrispも案内しています。</p>
+<p>Meeting AIの料金は米ドル、1ユーザーあたりです（Krisp公式の料金ページ、2026年12月6日確認）。継続して使える無料プランのカードは、確認したページにありません。</p>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">Krisp Meeting AIの料金プラン（通常価格）</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">月払い</th>
+<th scope="col">年払い（月額換算）</th>
+</tr></thead><tbody>
+<tr><th scope="row">Free Trial</th><td><span class="col-name">月払い</span>$0（7日間、クレジットカード不要）</td><td><span class="col-name">年払い（月額換算）</span>—</td></tr>
+<tr><th scope="row">Core</th><td><span class="col-name">月払い</span>$16</td><td><span class="col-name">年払い（月額換算）</span>$8</td></tr>
+<tr><th scope="row">Advanced</th><td><span class="col-name">月払い</span>$30</td><td><span class="col-name">年払い（月額換算）</span>$15</td></tr>
+<tr><th scope="row">Enterprise</th><td><span class="col-name">月払い</span>要問い合わせ（Custom Pricing）</td><td><span class="col-name">年払い（月額換算）</span>要問い合わせ</td></tr>
+</tbody></table></div>
+<p>2026年3月24日の公式アップデート（Krisp 3.11.4）で、プラン名が Pro から Core、Business から Advanced に変わりました。Enterprise と Free Trial は同じ名前のままです。Krispの文字起こし・要約の公式対応言語は16言語で、日本語は含まれません。これらは単体アプリの料金で、Discord内蔵Krispの利用料ではありません。</p>
+<p><a class="cta" href="https://partner.krisp.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Krispの料金を公式サイトで確認する</a></p>
+
+<h2 id="minutes">Discord通話の議事録とCircleback</h2>
+<p>Circlebackのデスクトップ製品ページは、パソコンで参加する会議として、Zoom、Google Meet、Microsoft Teams、Webex、Discord、RingCentralなどを挙げています。アプリはmacOSとWindows向けで、ボットを入れずにマイクとパソコンの音声を録音します。ボットが会議に参加する方式の対象は、録音入門ページによるとZoom、Google Meet、Microsoft Teams、Webexで、Discordは含まれていません。Freeは$0で、履歴は30日です。詳細は<a href="circleback.html">Circlebackの使い方・日本語対応・料金</a>をご覧ください。</p>
+<p>通話を記録する場合は、参加者への説明、同意、組織のルール、法令を、使う人自身が確認してください。本記事では可否を判断しません。</p>
+<p><a class="cta" href="https://go.circleback.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Circlebackの公式サイトでデスクトップアプリを確認する</a></p>
+
+<h2 id="summary">まとめ</h2>
+<p>雑音を減らしたい場合は、Discord公式が無料としている内蔵Krispが候補です。ほかの通話アプリでも使いたい場合は単体のKrisp（Core／Advanced）、通話を議事録として残したい場合は、デスクトップ製品ページがDiscordを例示しているCirclebackも選択肢になります。目的ごとに、公式の機能・料金・データの扱いを分けて確認してください。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>DiscordのKrispは無料ですか？</h3>
+<p>Discord公式FAQは「DiscordではKrispは無料」としています。Discord外で使う場合は、Krispの料金ページを案内しています（2026年12月6日確認）。</p>
+<h3>Discordの通話は、Krispに送信されますか？</h3>
+<p>Discord公式FAQによると、Discordで有効にしても音声などのデータはDiscord外に送られず、Krispのサーバーにも送られません。モデルは端末上で動きます。</p>
+<h3>DiscordのKrispは相手側の雑音も消せますか？</h3>
+<p>消せません。公式FAQは、Krispは自分側のノイズだけを軽減する、と説明しています。</p>
+<h3>KrispでDiscordの通話の議事録を作れますか？</h3>
+<p>Discord公式FAQの内蔵Krispはノイズ抑制の説明です。Krisp公式ヘルプのNote Takerのページでも、Discordを対象として挙げた記載は確認できませんでした。そのため、できるとは書きません。</p>
+<h2 id="sources">確認した公式ページ・出典（2026年12月6日確認）</h2>
+<ul>
+<li><a href="https://support.discord.com/hc/ja/articles/360040843952-Krisp-FAQ" target="_blank" rel="noopener">Discordサポート（日本語）：Krisp FAQ（更新 2025-04-07）</a></li>
+<li><a href="https://support.discord.com/hc/en-us/articles/360040843952-Krisp-FAQ" target="_blank" rel="noopener">Discordサポート（英語）：Krisp FAQ（更新 2025-03-25）</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/360017441080-Set-up-any-app-with-Krisp" target="_blank" rel="noopener">Krispヘルプ（英語）：Set up any app with Krisp（更新 2026-09-22）</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/30146816045980-Record-your-meetings-with-Krisp-AI-Note-Taker" target="_blank" rel="noopener">Krispヘルプ（英語）：Record your meetings with Krisp AI Note Taker（更新 2026-09-24、対応16言語）</a></li>
+<li><a href="https://krisp.ai/pricing/" target="_blank" rel="noopener">Krisp公式：料金ページ（Meeting AI）</a></li>
+<li><a href="https://whatsnew.krisp.ai/announcements/krisp-3-11-4-ai-meeting-assistant-updates" target="_blank" rel="noopener">Krisp公式アップデート：3.11.4（2026-03-24、Pro→Core、Business→Advanced）</a></li>
+<li><a href="https://circleback.ai/desktop" target="_blank" rel="noopener">Circleback公式：デスクトップアプリ</a></li>
+<li><a href="https://circleback.ai/docs/support/recording/getting-started-with-recording" target="_blank" rel="noopener">Circlebackサポート（英語）：Getting started with recording</a></li>
+<li><a href="https://circleback.ai/pricing.md" target="_blank" rel="noopener">Circleback公式：pricing.md（料金の構造化版）</a></li>
+</ul>
+        </div>
+      </article>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-security.html">AI議事録の情報漏洩対策・セキュリティ</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a></li><li><a href="ai-mojiokoshi-gemini.html">GeminiでAI文字起こしする方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="circleback-apple-watch.html">CirclebackのApple Watchアプリの使い方</a></li><li><a href="circleback-mcp.html">Circleback MCPとは？接続URL・認証・対応アプリ</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="notta-ryokin.html">Nottaの料金プラン</a></li><li><a href="notta-memo-tsukaikata.html">Notta Memoの使い方・Memo Proとの違い</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="voice-recorder-ai-muryo.html">AIボイスレコーダーは無料で使える？</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="mojiokoshi-app-realtime.html">リアルタイム文字起こしアプリの選び方</a></li><li><a href="ai-mojiokoshi-douga.html">AIで動画を文字起こしする方法</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="plaud-notepin.html">PLAUD NotePinとは？NotePin Sとの違い・料金</a></li><li><a href="fireflies.html">Firefliesの日本語での使い方</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="tldv-kaiyaku.html">tl;dvの解約・退会・アンインストール方法</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-disclosure">当サイトのリンクの一部はアフィリエイトリンク（広告）です。お申し込みがあると当サイトが報酬を受け取ることがありますが、お支払い額は変わりません。</p>
+      <nav aria-label="フッター">
+        <ul class="footer-nav">
+          <li><a href="./">日本語ガイド</a></li>
+          <li><a href="../guides.html" hreflang="en" lang="en">English guides</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../disclosure.html">Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

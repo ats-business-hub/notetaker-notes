@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Circleback MCP（接続先 https://circleback.ai/api/mcp）は、Freeを含む全プランで使えます。認証、できること、履歴30日の条件、主要アプリへの公式手順、Krisp MCPとの違いを2026年12月6日の公式情報で整理します。">
+  <title>Circleback MCPとは？接続URL・認証・対応アプリとプラン条件【2026年12月】</title>
+  <link rel="canonical" href="https://notetakernotes.com/ja/circleback-mcp.html">
+  <meta property="og:site_name" content="Notetaker Notes">
+  <meta property="og:title" content="Circleback MCPとは？接続URL・認証・対応アプリとプラン条件【2026年12月】">
+  <meta property="og:description" content="Circleback MCP（接続先 https://circleback.ai/api/mcp）は、Freeを含む全プランで使えます。認証、できること、履歴30日の条件、主要アプリへの公式手順、Krisp MCPとの違いを2026年12月6日の公式情報で整理します。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://notetakernotes.com/ja/circleback-mcp.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://notetakernotes.com/ogp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Circleback MCPとは？接続URL・認証・対応アプリとプラン条件【2026年12月】">
+  <meta name="twitter:description" content="Circleback MCP（接続先 https://circleback.ai/api/mcp）は、Freeを含む全プランで使えます。認証、できること、履歴30日の条件、主要アプリへの公式手順、Krisp MCPとの違いを2026年12月6日の公式情報で整理します。">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,system-ui,sans-serif;} h1,h2,h3,.prose{font-family:inherit;line-height:1.8;}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Circleback MCPとは？接続URL・認証・対応アプリとプラン条件",
+      "description": "Circleback MCP（接続先 https://circleback.ai/api/mcp）は、Freeを含む全プランで使えます。認証、できること、履歴30日の条件、主要アプリへの公式手順、Krisp MCPとの違いを2026年12月6日の公式情報で整理します。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "url": "https://notetakernotes.com/ja/circleback-mcp.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Notetaker Notes",
+        "url": "https://notetakernotes.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Circleback MCPは無料プランでも使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "使えます。公式の製品ページと料金ページは、MCPアクセスをFreeを含む全プランに含めています。Freeのミーティング履歴は30日です（2026年12月6日確認）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Circleback MCPの接続URLは何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "https://circleback.ai/api/mcp です。通信方式はStreamable HTTP、認証はOAuthです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Circleback MCPで、AIアプリから会議データを変更できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。ただし、書き込み権限が必要です。接続時にCirclebackが権限を求め、AIアプリ側でも確認を求められることがあります。読み取りだけにしたい場合は、認可リクエストで scope=user を指定します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Krisp MCPはどのプランで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Krispヘルプの冒頭に Core and Advanced と書かれています（2026年11月30日更新）。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Notetaker Notes 日本語版</a>
+      <nav aria-label="メイン">
+        <ul class="nav-list">
+          <li><a href="./">AI議事録の比較</a></li>
+          <li><a href="ai-gijiroku-free.html">無料で使う</a></li>
+          <li><a href="../disclosure.html">広告について</a></li>
+          <li><a href="../privacy.html">プライバシー</a></li>
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <aside class="disclosure"><p><strong>【PR】本ページはアフィリエイト広告を含みます。</strong>リンク先でお申し込み・ご購入があると、当サイトが報酬を受け取ることがあります（お支払い額は変わりません）。掲載しているツールを当サイトが実際に使って試したレビューではありません。料金・対応言語は2026年12月6日（日本時間）に各社の公式ページで確認した内容で、変更されることがあります。お申し込み前に必ず公式ページで最新情報をご確認ください。</p></aside>
+      <article>
+        <header class="article-head">
+          <p class="eyebrow">2026年12月6日確認</p>
+          <h1>Circleback MCPとは？接続URL・認証・対応アプリとプラン条件</h1>
+        </header>
+        <div class="prose">
+<p>Circleback MCPは、ChatGPTやClaudeなどのAIアプリから、Circlebackの会議ノートや文字起こしを参照・更新するための、公式の接続口です。接続先は <code>https://circleback.ai/api/mcp</code> で、Freeを含む全プランで使えます。</p>
+<p>この記事は、CirclebackとKrispの公式ページを2026年12月6日に確認してまとめた調査ベースの解説で、当サイトが実際に使って試した結果ではありません。手順は各アプリの更新で変わることがあるため、公式サポートも確認してください。機能と料金の全体は<a href="circleback.html">Circlebackの使い方・日本語対応・料金</a>、Krispとの総合比較は<a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a>をご覧ください。</p>
+
+<h2 id="what">MCPとは（公式の範囲）</h2>
+<p>Circlebackのサポートによると、CirclebackのMCP（Model Context Protocol）サーバーは、対応するAIアプリがCirclebackのデータを標準的な方法で、手軽かつ安全に使えるようにする接続口です。接続すると、AIアプリを離れずに、会議、メール、カレンダーなどを検索・参照でき、コピー＆ペーストが要らなくなる、と説明されています。サーバーはCircleback側でホストされ、認証付きのリモートMCP仕様に従います。</p>
+<p>MCPとは別に、APIとCLIも全プランに含まれます。APIは Settings → API keys のキーをBearerトークンとして使います。CLIは <code>npm install -g @circleback/cli</code> で入れ、<code>cb</code> または <code>circleback</code> で操作します。</p>
+
+<h2 id="connect">接続URL・認証・できること</h2>
+<p>MCPは2026年1月13日の公式リリースで案内されています。接続の流れは、(1) AIアプリにURLをリモートMCPサーバーとして追加する、(2) Circlebackにサインインして許可する、(3) AIアプリに会議について尋ねる、です。</p>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">Circleback MCPの接続情報（公式の記載）</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">公式の記載</th>
+</tr></thead><tbody>
+<tr><th scope="row">接続URL</th><td><span class="col-name">公式の記載</span><code>https://circleback.ai/api/mcp</code></td></tr>
+<tr><th scope="row">通信方式</th><td><span class="col-name">公式の記載</span>Streamable HTTP</td></tr>
+<tr><th scope="row">認証</th><td><span class="col-name">公式の記載</span>OAuth。dynamic client registration、または client ID metadata documents</td></tr>
+<tr><th scope="row">対象プラン</th><td><span class="col-name">公式の記載</span>全プラン（Freeを含む）</td></tr>
+</tbody></table></div>
+<p>製品ページとサポートが挙げている操作は、会議・文字起こし・アクションアイテムの検索、ノート・参加者・インサイト・全文文字起こしの読み取り、アクションアイテムの作成・更新、ミーティングの更新と共有、カレンダーと接続済みメールの検索などです。書き込みも含まれます。</p>
+
+<h2 id="plan">プラン条件と料金</h2>
+<p>製品ページのFAQによると、MCPは全プランで使え、Freeのミーティング履歴は30日、Pro以上は全期間です。料金は米ドル、1ユーザーあたりです（公式の料金ページ、2026年12月6日確認）。</p>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">Circlebackの料金プランとMCP利用時の履歴（通常価格）</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">月払い</th>
+<th scope="col">年払い（月額換算）</th>
+<th scope="col">履歴</th>
+</tr></thead><tbody>
+<tr><th scope="row">Free</th><td><span class="col-name">月払い</span>$0</td><td><span class="col-name">年払い（月額換算）</span>$0</td><td><span class="col-name">履歴</span>30日</td></tr>
+<tr><th scope="row">Pro</th><td><span class="col-name">月払い</span>$18</td><td><span class="col-name">年払い（月額換算）</span>$15</td><td><span class="col-name">履歴</span>無制限</td></tr>
+<tr><th scope="row">Business</th><td><span class="col-name">月払い</span>$29</td><td><span class="col-name">年払い（月額換算）</span>$25</td><td><span class="col-name">履歴</span>無制限</td></tr>
+<tr><th scope="row">Enterprise</th><td><span class="col-name">月払い</span>年払いのみ</td><td><span class="col-name">年払い（月額換算）</span>$35〜（ボリューム段階あり）</td><td><span class="col-name">履歴</span>無制限</td></tr>
+</tbody></table></div>
+<p>サポートは、ワークスペース管理者が Enterprise-Managed Authorization を設定すると、IDプロバイダーからメンバーのMCPアクセスを管理できる、としています。割引価格や期間限定の価格は、この記事には載せていません。</p>
+<p><a class="cta" href="https://go.circleback.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Circlebackの料金とMCPを公式サイトで確認する</a></p>
+
+<h2 id="apps">主要アプリへの公式手順</h2>
+<p>公式サポートの接続例です。</p>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">Circleback MCPの接続例（公式サポート）</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">公式の案内</th>
+</tr></thead><tbody>
+<tr><th scope="row">Claude</th><td><span class="col-name">公式の案内</span>コネクタディレクトリからCirclebackを追加。または Settings → Connectors → Browse connectors でCirclebackを探して接続</td></tr>
+<tr><th scope="row">ChatGPT</th><td><span class="col-name">公式の案内</span>ChatGPTでCirclebackアプリを接続する。つながると、会議や会話の話題で自動的に参照される、とサポートは説明</td></tr>
+<tr><th scope="row">Muse</th><td><span class="col-name">公式の案内</span>Settings → Connectors でCirclebackを見つけて Connect。Circlebackにログインして許可</td></tr>
+<tr><th scope="row">Cursor</th><td><span class="col-name">公式の案内</span>Cursor Marketplace のCirclebackプラグインを追加</td></tr>
+<tr><th scope="row">Raycast</th><td><span class="col-name">公式の案内</span>RaycastにCircleback MCPサーバーをインストールし、検索やAIチャットで @circleback と入力</td></tr>
+<tr><th scope="row">Claude Code</th><td><span class="col-name">公式の案内</span>下記コマンドを実行し、セッションで /mcp を実行して認証</td></tr>
+<tr><th scope="row">Codex</th><td><span class="col-name">公式の案内</span>下記コマンドを実行。初回は設定が必要な場合あり</td></tr>
+</tbody></table></div>
+<p>Claude Code: <code>claude mcp add --transport http circleback https://circleback.ai/api/mcp</code></p>
+<p>Codex: <code>codex mcp add circleback --url https://circleback.ai/api/mcp</code></p>
+<p>CodexでMCPを初めて使う場合、サポートは、<code>~/.codex/config.toml</code> に <code>experimental_use_rmcp_client = true</code> を追加する必要がある、としています。設定ファイルで接続する場合は、そのあと <code>codex mcp login circleback</code> で認証します。</p>
+
+<h2 id="write">書き込み権限と注意</h2>
+<p>アクションアイテムの作成・削除、ノートやタグの更新、共有など、変更を伴うツールには書き込み権限が必要です。接続時にCirclebackが書き込み権限を求め、AIアプリ側でも変更ごとに確認を求められることがあります。既定では読み取りと書き込みの両方が許可されます（<code>scope=user user:write</code>）。読み取りだけで足りる場合は、認可リクエストで <code>scope=user</code> を指定します。その場合、変更を伴うツールは、書き込み権限つきで再接続するよう求めるエラーを返します。書き込みツールがまだ無かった時期に接続していた場合は、AIアプリでCirclebackをいったん切断し、再接続するよう案内されています。AIアプリ側の画面でスコープを指定する具体的な方法は、サポートでは説明されていません。</p>
+<p>データの扱いについて、Circlebackの公式ブログ（接続ガイド）には、MCP経由の会議データはAIプラットフォームに保存されず、モデルの学習にも使われない、という趣旨のFAQがあります。これは公式ブログの記述で、サポートの本体ページに同じ文はありません。社内の規程の確認には、公式の原文と各AIアプリの規約を直接ご覧ください。</p>
+
+<h2 id="krisp">Krisp MCPとの違い（URLと対象プラン）</h2>
+<p>Krispも公式MCPを案内しています（Krispヘルプ、2026年11月30日更新）。ここで比べるのは、公式に書かれている接続先と対象プランだけで、機能の優劣は判断しません。</p>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">Circleback MCPとKrisp MCPの公式の記載の比較</caption>
+<thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>
+<th scope="col">Circleback MCP</th>
+<th scope="col">Krisp MCP</th>
+</tr></thead><tbody>
+<tr><th scope="row">接続URL</th><td><span class="col-name">Circleback MCP</span><code>https://circleback.ai/api/mcp</code></td><td><span class="col-name">Krisp MCP</span><code>https://mcp.krisp.ai/mcp</code></td></tr>
+<tr><th scope="row">通信方式</th><td><span class="col-name">Circleback MCP</span>Streamable HTTP</td><td><span class="col-name">Krisp MCP</span>Streamable HTTP のみ（SSEは非対応）</td></tr>
+<tr><th scope="row">対象プラン（公式の書き方）</th><td><span class="col-name">Circleback MCP</span>全プラン（Freeを含む）。Freeの履歴は30日</td><td><span class="col-name">Krisp MCP</span>ヘルプの冒頭に Core and Advanced と記載</td></tr>
+<tr><th scope="row">対象プランの料金</th><td><span class="col-name">Circleback MCP</span>Free（$0）から</td><td><span class="col-name">Krisp MCP</span>Core は年払い月$8／ユーザー、月払い$16（Krisp公式の料金ページ）</td></tr>
+</tbody></table></div>
+<p>Krispは、プラン名が2026年3月24日に Pro→Core、Business→Advanced へ変わっています。Krispの料金全体は<a href="krisp.html">Krispの日本語対応・料金・無料版</a>をご覧ください。</p>
+<p><a class="cta" href="https://partner.krisp.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Krispの料金を公式サイトで確認する</a></p>
+
+<h2 id="summary">まとめ</h2>
+<p>Circleback MCPは、<code>https://circleback.ai/api/mcp</code> をAIアプリに登録し、OAuthで認証して使います。Freeでも使えますが、履歴は30日で、Pro以上は全期間です。既定では書き込みも許可されるため、参照だけが目的なら、公式の案内にある <code>scope=user</code> での接続を検討してください。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>Circleback MCPは無料プランでも使えますか？</h3>
+<p>使えます。公式の製品ページと料金ページは、MCPアクセスをFreeを含む全プランに含めています。Freeのミーティング履歴は30日です（2026年12月6日確認）。</p>
+<h3>Circleback MCPの接続URLは何ですか？</h3>
+<p><code>https://circleback.ai/api/mcp</code> です。通信方式はStreamable HTTP、認証はOAuthです。</p>
+<h3>Circleback MCPで、AIアプリから会議データを変更できますか？</h3>
+<p>できます。ただし、書き込み権限が必要です。接続時にCirclebackが権限を求め、AIアプリ側でも確認を求められることがあります。読み取りだけにしたい場合は、認可リクエストで scope=user を指定します。</p>
+<h3>Krisp MCPはどのプランで使えますか？</h3>
+<p>Krispヘルプの冒頭に Core and Advanced と書かれています（2026年11月30日更新）。</p>
+<h2 id="sources">確認した公式ページ・出典（2026年12月6日確認）</h2>
+<ul>
+<li><a href="https://circleback.ai/integrations/mcp" target="_blank" rel="noopener">Circleback公式：MCP server（製品ページ）</a></li>
+<li><a href="https://circleback.ai/docs/support/platform/circleback-mcp" target="_blank" rel="noopener">Circlebackサポート（英語）：Circleback MCP</a></li>
+<li><a href="https://circleback.ai/releases/circleback-mcp" target="_blank" rel="noopener">Circleback公式リリース：Circleback MCP（2026-01-13）</a></li>
+<li><a href="https://circleback.ai/pricing" target="_blank" rel="noopener">Circleback公式：料金ページ</a></li>
+<li><a href="https://circleback.ai/pricing.md" target="_blank" rel="noopener">Circleback公式：pricing.md（料金の構造化版）</a></li>
+<li><a href="https://circleback.ai/blog/how-to-connect-circleback-mcp" target="_blank" rel="noopener">Circleback公式ブログ（英語）：How to Connect Circleback MCP（データの扱いのFAQ。サポート本体とは別の出典）</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/25396920405148-Krisp-MCP" target="_blank" rel="noopener">Krispヘルプ（英語）：Krisp MCP（更新 2026-11-30）</a></li>
+<li><a href="https://krisp.ai/pricing/" target="_blank" rel="noopener">Krisp公式：料金ページ</a></li>
+<li><a href="https://whatsnew.krisp.ai/announcements/krisp-3-11-4-ai-meeting-assistant-updates" target="_blank" rel="noopener">Krisp公式アップデート：3.11.4（2026-03-24、Pro→Core、Business→Advanced）</a></li>
+</ul>
+        </div>
+      </article>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-security.html">AI議事録の情報漏洩対策・セキュリティ</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a></li><li><a href="ai-mojiokoshi-gemini.html">GeminiでAI文字起こしする方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="circleback-apple-watch.html">CirclebackのApple Watchアプリの使い方</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="krisp-discord.html">KrispをDiscordで使う方法</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="notta-ryokin.html">Nottaの料金プラン</a></li><li><a href="notta-memo-tsukaikata.html">Notta Memoの使い方・Memo Proとの違い</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="voice-recorder-ai-muryo.html">AIボイスレコーダーは無料で使える？</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="mojiokoshi-app-realtime.html">リアルタイム文字起こしアプリの選び方</a></li><li><a href="ai-mojiokoshi-douga.html">AIで動画を文字起こしする方法</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="plaud-notepin.html">PLAUD NotePinとは？NotePin Sとの違い・料金</a></li><li><a href="fireflies.html">Firefliesの日本語での使い方</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="tldv-kaiyaku.html">tl;dvの解約・退会・アンインストール方法</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-disclosure">当サイトのリンクの一部はアフィリエイトリンク（広告）です。お申し込みがあると当サイトが報酬を受け取ることがありますが、お支払い額は変わりません。</p>
+      <nav aria-label="フッター">
+        <ul class="footer-nav">
+          <li><a href="./">日本語ガイド</a></li>
+          <li><a href="../guides.html" hreflang="en" lang="en">English guides</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../disclosure.html">Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
