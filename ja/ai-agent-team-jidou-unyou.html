@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Grok Botを役割ごとに分け、毎日の定期実行と投稿前の人の承認、Metricoolで直近約14日を振り返る改善を組み合わせる運用方法を、実際の体制と公式情報（2026年12月8日確認）で整理しました。収入を約束する記事ではありません。">
+  <title>AIエージェント（Grok Bot）のチームで副業サイトとSNSを自動運用する方法｜役割分担・定期実行・承認</title>
+  <link rel="canonical" href="https://notetakernotes.com/ja/ai-agent-team-jidou-unyou.html">
+  <meta property="og:site_name" content="Notetaker Notes">
+  <meta property="og:title" content="AIエージェント（Grok Bot）のチームで副業サイトとSNSを自動運用する方法｜役割分担・定期実行・承認">
+  <meta property="og:description" content="Grok Botを役割ごとに分け、毎日の定期実行と投稿前の人の承認、Metricoolで直近約14日を振り返る改善を組み合わせる運用方法を、実際の体制と公式情報（2026年12月8日確認）で整理しました。収入を約束する記事ではありません。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://notetakernotes.com/ja/ai-agent-team-jidou-unyou.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://notetakernotes.com/ogp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AIエージェント（Grok Bot）のチームで副業サイトとSNSを自動運用する方法｜役割分担・定期実行・承認">
+  <meta name="twitter:description" content="Grok Botを役割ごとに分け、毎日の定期実行と投稿前の人の承認、Metricoolで直近約14日を振り返る改善を組み合わせる運用方法を、実際の体制と公式情報（2026年12月8日確認）で整理しました。収入を約束する記事ではありません。">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,system-ui,sans-serif;} h1,h2,h3,.prose{font-family:inherit;line-height:1.8;}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "AIエージェント（Grok Bot）のチームで副業サイトとSNSを自動運用する方法",
+      "description": "Grok Botを役割ごとに分け、毎日の定期実行と投稿前の人の承認、Metricoolで直近約14日を振り返る改善を組み合わせる運用方法を、実際の体制と公式情報（2026年12月8日確認）で整理しました。収入を約束する記事ではありません。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "url": "https://notetakernotes.com/ja/ai-agent-team-jidou-unyou.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Notetaker Notes",
+        "url": "https://notetakernotes.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AIエージェントだけで、副業を完全に自動化できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "この記事で紹介している体制では、投稿や予約の前に人の承認を挟んでいます。調査、下書き、集計を自動化しつつ、公開の判断は人が行う方法です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ノートパソコンを閉じてもルーティンは動きますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Grok Botのルーティンはクラウドで動くため、ノートパソコンを閉じていても実行されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "導入すれば収入は増えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "この記事は運用の仕組みを説明するもので、収入を約束するものではありません。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Notetaker Notes 日本語版</a>
+      <nav aria-label="メイン">
+        <ul class="nav-list">
+          <li><a href="./">AI議事録の比較</a></li>
+          <li><a href="ai-gijiroku-free.html">無料で使う</a></li>
+          <li><a href="../disclosure.html">広告について</a></li>
+          <li><a href="../privacy.html">プライバシー</a></li>
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <aside class="disclosure"><p><strong>広告について：</strong>本ページにアフィリエイトリンク（広告）はありません。記事の最後に、筆者自身がnoteで販売している有料マニュアル（980円）の案内があります。</p></aside>
+      <article>
+        <header class="article-head">
+          <p class="eyebrow">2026年12月8日確認</p>
+          <h1>AIエージェント（Grok Bot）のチームで副業サイトとSNSを自動運用する方法</h1>
+        </header>
+        <div class="prose">
+
+<p>副業でWebサイトやSNSを運営していると、記事の企画、SEO、投稿内容の作成、数字の確認など、毎日くり返す作業が増えていきます。</p>
+<p>この記事では、AIエージェント「Grok Bot」を役割ごとに分け、定期実行と人による承認を組み合わせる運用方法を紹介します。内容は、実際の運用体制と、2026年12月8日（日本時間）に確認したGrok Bot・Metricoolの公式情報をもとにしています。収入を約束するものではありません。</p>
+<h2 id="what-is-grok-bot">AIエージェント「Grok Bot」とは？</h2>
+<h3>複数のBOTがチームとして働く</h3>
+<p>Grok Botの公式ページには、複数のBOTが実際のチームのように一緒に働ける、とあります。公式の説明例は次のとおりです。</p>
+<ul>
+<li>1つのBOTのルーティンが、週の数字を集める</li>
+<li>別のBOTが、それをもとにキャンペーンを下書きする</li>
+<li>3つ目のBOTが、内容を確認する</li>
+<li>最後に人が、承認・編集・差し戻しをする</li>
+</ul>
+<h3>役割を分け、窓口のBOTが調整する</h3>
+<p>公式ドキュメントでは、ほとんどのBOTは1つの明確な仕事を持つのがよい、とされています。primary Bot（メインのBOT）は窓口となり、ほかのBOTとの作業を調整します。</p>
+<p>BOT同士は、非同期にメッセージを送って作業を引き継ぐことができます。グループチャットには2〜6個のBOTを追加でき、各段階に担当を1つずつ割り当てるのがよい、と説明されています。</p>
+<h2 id="actual-setup">実際の運用体制</h2>
+<h3>役割ごとにBOTを分ける</h3>
+<p>実際の体制では、役割ごとに分けた約15体のGrok Botで運用しています。主な役割は次のとおりです。</p>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr>
+<th scope="col">役割</th>
+<th scope="col">担当</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">メインのBOT</th>
+<td><span class="col-name">担当</span>アフィリエイトサイト、公開作業、事実確認、レポート</td>
+</tr>
+<tr>
+<th scope="row">外部AI担当のBOT</th>
+<td><span class="col-name">担当</span>Claude、ChatGPT、Perplexity、Geminiへの下書き・調査の依頼</td>
+</tr>
+<tr>
+<th scope="row">SEO担当のBOT</th>
+<td><span class="col-name">担当</span>サイトのSEOに関する作業</td>
+</tr>
+<tr>
+<th scope="row">FX/EA商品担当のBOT</th>
+<td><span class="col-name">担当</span>FX/EA商品に関する作業</td>
+</tr>
+<tr>
+<th scope="row">地域のSNS担当のBOT</th>
+<td><span class="col-name">担当</span>地域向けのSNSに関する作業</td>
+</tr>
+<tr>
+<th scope="row">会社業務担当のBOT</th>
+<td><span class="col-name">担当</span>会社の業務に関する作業</td>
+</tr>
+</tbody>
+</table></div>
+<p>記事の下書きは外部AIが書き、事実確認、アフィリエイトリンクの設置、公開はメインのBOTが担当します。サイトの公開は、GitHubのプルリクエスト（PR）で差分を確認してから行い、公開後にIndexNowへの送信とSearch Consoleでのサイトマップ再送信を行います。</p>
+<h3>毎日の定期実行</h3>
+<p>毎日の定期実行は、次の3つです（時刻は日本時間）。</p>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr>
+<th scope="col">時刻（ごろ）</th>
+<th scope="col">ルーティン</th>
+<th scope="col">内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">8:30</th>
+<td><span class="col-name">ルーティン</span>朝の秘書ブリーフ</td>
+<td><span class="col-name">内容</span>その日のタスクと、保留になっていることをまとめる</td>
+</tr>
+<tr>
+<th scope="row">9:00</th>
+<td><span class="col-name">ルーティン</span>Notetaker Notesの動画・ピン案</td>
+<td><span class="col-name">内容</span>直近約14日のTikTok・Pinterestの数字を振り返ってから、その日のTikTok動画とPinterestピンの下書きを作り、承認を求める</td>
+</tr>
+<tr>
+<th scope="row">21:00</th>
+<td><span class="col-name">ルーティン</span>毎日の収益レポート</td>
+<td><span class="col-name">内容</span>確認できた収益の数字だけを、アフィリエイト・収益源ごとに載せる。会社サイトは別の節に分ける</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="routines">Grok Botで定期実行を組み立てる</h2>
+<h3>STEP1：くり返す作業を整理する</h3>
+<p>最初からすべてを自動化する必要はありません。まず、自分がくり返している作業を洗い出し、どのBOTに担当させるかを決めます。</p>
+<h3>STEP2：単発の作業から始める</h3>
+<p>公式の推奨手順は、「まず1回だけの作業で確実にする → 方法をスキルとして保存する → その後に自動化する」という順番です。</p>
+<h3>STEP3：ルーティンで定期実行する</h3>
+<p>ルーティンは、1つのBOTがいつワークフローを実行するかを決めるものです。きっかけは、スケジュールか、使っているアプリで何かが起きたときです。クラウドで動くため、ノートパソコンを閉じていても実行されます。ルーティンを作るときは、担当するBOT、スケジュールとタイムゾーン、入力元、期待する結果、承認の境界、入力元がないときの動作を確認します。</p>
+<h2 id="approval">SNSの自動運用には、人による承認を入れる</h2>
+<h3>投稿案の作成と公開を分ける</h3>
+<p>実際の体制では、投稿や予約の前に必ず人の承認を挟んでいます。流れは次のとおりです。</p>
+<ol>
+<li>BOTが下書きをGrok Botのチャットに出す</li>
+<li>チャットで本人が明示的に承認するまで、何も投稿・予約しない</li>
+<li>承認後、BOTがMetricool経由でTikTokとPinterestの投稿を予約する</li>
+</ol>
+<p>メールは下書きカードとしてチャットに出され、本人が送信します。申込・購入・契約など元に戻せない操作も、先にチャットで承認を取ります。</p>
+<h3>Grok Botの承認の仕組み</h3>
+<p>Grok Botの公式では、明示的な境界を置くのが望ましい操作として、メッセージ送信、コンテンツの公開、購入などが挙げられています。Custom rules の「Ask first（先に確認）」に合う操作は必ず止まります。</p>
+<p>BOT自身のアドレスから送るメールのうち、ルーティンや受信メッセージなどから始まったものは、ユーザーがSendを押すまで下書きのまま待ちます。ルーティンなどバックグラウンド作業が出した承認カードは、30分で期限切れになり、その操作は実行されません。</p>
+<h2 id="metricool-review">Metricoolで直近約14日の数字を振り返り、次のネタを決める</h2>
+<h3>14日の期間を指定する</h3>
+<p>実際の体制では、毎朝9:00ごろのNotetaker Notesのルーティンの最初のステップで、直近約14日のTikTok・Pinterestの数字を、Metricoolの分析機能から任意の期間を指定して読んでいます。そのうえで投稿を相対的な成績で並べ、成績のよい投稿の続きのネタを選び、成績の弱い形式は避けています。</p>
+<p>公式ヘルプによると、Analytics画面右上の「Main period」で期間を選びます。プリセットの一覧に「Last 14 days」はありませんが、カレンダーで任意の開始日と終了日を選べるため、14日間を指定できます。比較対象は、選んだ期間と同じ長さの直前の期間です。</p>
+<p>Metricoolで見られる指標の例は、TikTokでは投稿の再生数、いいね、コメント、シェア、エンゲージメントなど、Pinterestではインプレッション、保存、ピンクリックなどです（アカウントの種類によって見られる項目が異なります）。</p>
+<h3>Metricoolの承認機能とMCP</h3>
+<p>Metricoolには、公開前に投稿を確認者へ送る承認システムがあります。AdvancedプランとCustomプランで利用でき、拒否があれば公開は止まります。ただし承認条件には「誰も拒否しなければ自動承認」があり、必ず人が承認する運用とは合いません。この体制では、予約の前にGrok Botのチャットで承認を取っています。</p>
+<p>この体制では、Metricoolを、承認した投稿の予約と、数字の分析に使っています。Metricoolには、AI連携の仕組みとして公式のMetricool MCPもあります。プランや、API・MCPの利用条件は変わることがあるため、使う場合はMetricoolの公式サイトで最新の内容を確認してください。</p>
+<h2 id="faq">よくある質問</h2>
+<h3>AIエージェントだけで、副業を完全に自動化できますか？</h3>
+<p>この記事で紹介している体制では、投稿や予約の前に人の承認を挟んでいます。調査、下書き、集計を自動化しつつ、公開の判断は人が行う方法です。</p>
+<h3>ノートパソコンを閉じてもルーティンは動きますか？</h3>
+<p>Grok Botのルーティンはクラウドで動くため、ノートパソコンを閉じていても実行されます。</p>
+<h3>導入すれば収入は増えますか？</h3>
+<p>この記事は運用の仕組みを説明するもので、収入を約束するものではありません。</p>
+<h2 id="summary">まとめ</h2>
+<p>Grok Botで副業サイトとSNSを運用するときは、「役割分担」「定期実行」「人の承認」「数字による改善」の4つを組み合わせるのがポイントです。実際の体制でも、役割ごとに分けたBOT、毎日の定期実行、投稿前のチャットでの承認、Metricoolで直近約14日を振り返る改善を組み合わせています。まずは1つの繰り返し作業から始め、確実にしてから自動化するのが、公式の推奨する順番です。</p>
+<h2 id="sources">確認した公式ページ・出典（2026年12月8日確認）</h2>
+<ul>
+<li><a href="https://docs.grok.com/grok-bot/overview" rel="noopener" target="_blank">Grok Bot 概要</a></li>
+<li><a href="https://docs.grok.com/grok-bot/how-grok-bot-works" rel="noopener" target="_blank">How Grok Bot works</a></li>
+<li><a href="https://docs.grok.com/grok-bot/chat-and-collaboration" rel="noopener" target="_blank">Message and collaborate</a></li>
+<li><a href="https://docs.grok.com/grok-bot/skills-routines-and-automations" rel="noopener" target="_blank">Skills and routines</a></li>
+<li><a href="https://docs.grok.com/grok-bot/approvals-security-and-privacy" rel="noopener" target="_blank">Approvals, security, and privacy</a></li>
+<li><a href="https://help.metricool.com/how-to-use-and-explore-the-analytics-tab-lmd52" rel="noopener" target="_blank">Metricool：Analytics タブの使い方</a></li>
+<li><a href="https://help.metricool.com/how-comparison-periods-work-in-your-metrics-yj8tx" rel="noopener" target="_blank">Metricool：比較期間の仕組み</a></li>
+<li><a href="https://help.metricool.com/how-to-send-posts-for-review-with-metricools-approval-system-yvdr0" rel="noopener" target="_blank">Metricool：承認システム</a></li>
+<li><a href="https://help.metricool.com/tiktok-metrics-fe7io" rel="noopener" target="_blank">Metricool：TikTok Metrics</a></li>
+<li><a href="https://help.metricool.com/pinterest-metrics-1a39l" rel="noopener" target="_blank">Metricool：Pinterest Metrics</a></li>
+<li><a href="https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0" rel="noopener" target="_blank">Metricool：MCP FAQ</a></li>
+</ul>
+<h2 id="own-manual">筆者が販売している有料マニュアル（note・980円）</h2>
+<p>Grok Botを活用した運用の仕組みを、より具体的に学びたい方に向けて、筆者がnoteで販売している有料マニュアル「AIエージェントのチームで回す、副業サイトとSNSの運用マニュアル」があります。</p>
+<p>BOTの役割分担、定期実行の組み立て方、記事やSNS投稿の下書き、人による承認フロー、Metricoolの分析結果を次のコンテンツ制作に生かす考え方などを解説します。付録には、役割定義、ルーティンの依頼文、承認ルール、チェックリストなど、コピーして使えるテンプレートを収録しています。</p>
+<p>AIにすべてを任せるのではなく、人が最終判断を行いながら、日々の作業を仕組み化したい方に向けた内容です。</p>
+<p>収益を保証するものではなく、運用の仕組みを学ぶためのマニュアルです。</p>
+<p><strong>販売先：note</strong>
+<strong>価格：980円（有料）</strong></p>
+<p>▶ <a href="https://note.com/mute_kiwi5115/n/n6a7266229a3f" rel="noopener" target="_blank">有料マニュアル「AIエージェントのチームで回す、副業サイトとSNSの運用マニュアル」の詳細・購入はこちら（note・980円）</a></p>
+
+        </div>
+      </article>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-security.html">AI議事録の情報漏洩対策・セキュリティ</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a></li><li><a href="ai-mojiokoshi-gemini.html">GeminiでAI文字起こしする方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="google-meet-mojiokoshi-smartphone.html">Google Meetの文字起こしをスマホで使う方法</a></li><li><a href="google-meet-mojiokoshi-smartphone.html">Google Meetの文字起こしをスマホで使う方法</a></li><li><a href="google-meet-mojiokoshi-smartphone.html">Google Meetの文字起こしをスマホで使う方法</a></li><li><a href="google-meet-mojiokoshi-smartphone.html">Google Meetの文字起こしをスマホで使う方法</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="circleback-apple-watch.html">CirclebackのApple Watchアプリの使い方</a></li><li><a href="circleback-mcp.html">Circleback MCPとは？接続URL・認証・対応アプリ</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="krisp-discord.html">KrispをDiscordで使う方法</a></li><li><a href="web-kaigi-noizu-jokyo.html">Web会議のノイズ除去を比較（Zoom・Teams・MeetとKrisp）</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="notta-ryokin.html">Nottaの料金プラン</a></li><li><a href="notta-mojiokoshi.html">Nottaの文字起こしの使い方</a></li><li><a href="notta-memo-tsukaikata.html">Notta Memoの使い方・Memo Proとの違い</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="voice-recorder-ai-muryo.html">AIボイスレコーダーは無料で使える？</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="mojiokoshi-app-iphone.html">iPhoneの文字起こしアプリの選び方</a></li><li><a href="kaigi-rokuon-app-android.html">Androidの会議録音アプリの選び方</a></li><li><a href="kaigi-rokuon-app-android.html">Androidの会議録音アプリの選び方</a></li><li><a href="kaigi-rokuon-app-android.html">Androidの会議録音アプリの選び方</a></li><li><a href="kaigi-rokuon-app-android.html">Androidの会議録音アプリの選び方</a></li><li><a href="mojiokoshi-app-realtime.html">リアルタイム文字起こしアプリの選び方</a></li><li><a href="ai-mojiokoshi-douga.html">AIで動画を文字起こしする方法</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="plaud-notepin.html">PLAUD NotePinとは？NotePin Sとの違い・料金</a></li><li><a href="fireflies.html">Firefliesの日本語での使い方</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="tldv-kaiyaku.html">tl;dvの解約・退会・アンインストール方法</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-disclosure">当サイトのリンクの一部はアフィリエイトリンク（広告）です。お申し込みがあると当サイトが報酬を受け取ることがありますが、お支払い額は変わりません。</p>
+      <nav aria-label="フッター">
+        <ul class="footer-nav">
+          <li><a href="./">日本語ガイド</a></li>
+          <li><a href="../guides.html" hreflang="en" lang="en">English guides</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../disclosure.html">Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
