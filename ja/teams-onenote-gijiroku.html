@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Teamsの会議メモをOneNoteに残したい人向けに、Teamsの会議メモ（Loopベース）とOneNote「会議の詳細」の関係、どこまでが自動でどこからが手動か、外部のAI議事録ツールを使う場面を公式情報で整理しました（2026年12月9日確認）。実機での検証ではありません。">
+  <title>Teamsの議事録はOneNoteに自動保存される？会議メモの連携方法とAI議事録ツールの使い分け【2026年12月】</title>
+  <link rel="canonical" href="https://notetakernotes.com/ja/teams-onenote-gijiroku.html">
+  <meta property="og:site_name" content="Notetaker Notes">
+  <meta property="og:title" content="Teamsの議事録はOneNoteに自動保存される？会議メモの連携方法とAI議事録ツールの使い分け【2026年12月】">
+  <meta property="og:description" content="Teamsの会議メモをOneNoteに残したい人向けに、Teamsの会議メモ（Loopベース）とOneNote「会議の詳細」の関係、どこまでが自動でどこからが手動か、外部のAI議事録ツールを使う場面を公式情報で整理しました（2026年12月9日確認）。実機での検証ではありません。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://notetakernotes.com/ja/teams-onenote-gijiroku.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://notetakernotes.com/ogp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Teamsの議事録はOneNoteに自動保存される？会議メモの連携方法とAI議事録ツールの使い分け【2026年12月】">
+  <meta name="twitter:description" content="Teamsの会議メモをOneNoteに残したい人向けに、Teamsの会議メモ（Loopベース）とOneNote「会議の詳細」の関係、どこまでが自動でどこからが手動か、外部のAI議事録ツールを使う場面を公式情報で整理しました（2026年12月9日確認）。実機での検証ではありません。">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,system-ui,sans-serif;} h1,h2,h3,.prose{font-family:inherit;line-height:1.8;}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Teamsの議事録はOneNoteに自動保存される？会議メモの連携方法とAI議事録ツールの使い分け",
+      "description": "Teamsの会議メモをOneNoteに残したい人向けに、Teamsの会議メモ（Loopベース）とOneNote「会議の詳細」の関係、どこまでが自動でどこからが手動か、外部のAI議事録ツールを使う場面を公式情報で整理しました（2026年12月9日確認）。実機での検証ではありません。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "url": "https://notetakernotes.com/ja/teams-onenote-gijiroku.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Notetaker Notes",
+        "url": "https://notetakernotes.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Teamsの会議メモはOneNoteに自動保存されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Teamsの会議メモは開催者のOneDriveに自動保存されます。OneNoteに常時自動保存されるという公式記載は確認できていません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CopilotなしでもOneNoteに会議情報を残せますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OneNoteの「詳細の設定」（会議の詳細）で日付・議題・出席者などを取り込む方法があります。ただし、TeamsのAI生成コンテンツの追加には、2024年の公式ブログではTeams PremiumまたはCopilotのライセンスが必要とされています。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Notetaker Notes 日本語版</a>
+      <nav aria-label="メイン">
+        <ul class="nav-list">
+          <li><a href="./">AI議事録の比較</a></li>
+          <li><a href="ai-gijiroku-free.html">無料で使う</a></li>
+          <li><a href="../disclosure.html">広告について</a></li>
+          <li><a href="../privacy.html">プライバシー</a></li>
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <aside class="disclosure"><p><strong>【PR】本ページはアフィリエイト広告を含みます。</strong>リンク先でお申し込み・ご購入があると、当サイトが報酬を受け取ることがあります（お支払い額は変わりません）。掲載しているツールを当サイトが実際に使って試したレビューではありません。料金・対応言語は2026年12月9日（日本時間）に各社の公式ページで確認した内容で、変更されることがあります。お申し込み前に必ず公式ページで最新情報をご確認ください。</p></aside>
+      <article>
+        <header class="article-head">
+          <p class="eyebrow">2026年12月9日確認</p>
+          <h1>Teamsの議事録はOneNoteに自動保存される？会議メモの連携方法とAI議事録ツールの使い分け</h1>
+        </header>
+        <div class="prose">
+
+<p>Teamsで会議をして、議事録をOneNoteにまとめて管理したい人もいるでしょう。Teamsには会議メモを自動保存する機能があり、OneNoteにも会議の詳細を取り込む機能があります。ただし、Teamsの会議メモが常にOneNoteへ自動保存・同期されるとは、公式には書かれていません。</p>
+<p>内容は2026年12月9日（日本時間）に確認した公式情報の整理で、当サイトが実機で検証したものではありません。</p>
+<p>Teamsの文字起こし、Copilot、インテリジェントな要約は、<a href="teams-gijiroku.html">Teamsで議事録を自動生成する方法</a>で扱っています。</p>
+<h2 id="auto">Teamsの議事録はOneNoteに自動保存できる？</h2>
+<p>Teamsの会議メモの自動保存と、OneNoteへの会議内容の取り込みは別の機能です。</p>
+<div class="table-wrap"><table class="compare">
+<caption class="visually-hidden">Teamsの会議メモとOneNoteの連携：自動と手動の違い</caption>
+<thead>
+<tr>
+<th scope="col">機能</th>
+<th scope="col">自動・手動の違い</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Teamsの会議メモ</th>
+<td><span class="col-name">自動・手動の違い</span>自動保存（保存先は開催者のOneDrive）</td>
+</tr>
+<tr>
+<th scope="row">OneNoteへの「会議の詳細」の挿入</th>
+<td><span class="col-name">自動・手動の違い</span>手動操作</td>
+</tr>
+<tr>
+<th scope="row">会議後のOneNoteへの内容の追加</th>
+<td><span class="col-name">自動・手動の違い</span>会議後にOneNote側で操作が必要（2024年の公式ブログの説明）</td>
+</tr>
+<tr>
+<th scope="row">TeamsからOneNoteへの常時自動同期</th>
+<td><span class="col-name">自動・手動の違い</span>公式の記載は確認できていない</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="teams-notes">Teamsの会議メモの使い方と保存先</h2>
+<h3>Teamsの会議メモはLoopベース</h3>
+<p>Teamsの会議メモでは、議題・メモ・タスクを追加できます。LoopドキュメントやOffice.comでも共有・編集できます。保存先は会議開催者のOneDriveで、ほかの参加者が会議メモを作成した場合も同じです。</p>
+<p><a href="https://support.microsoft.com/ja-jp/teams/meetings/take-meeting-notes-in-microsoft-teams" rel="noopener" target="_blank">Microsoftの公式ヘルプ</a>には、Teamsの会議メモがOneNoteに保存されるという記載はありません。また、外部出席者は会議メモにアクセスしたり編集したりできません。</p>
+<h3>会議前・会議中・会議後の操作</h3>
+<ul>
+<li><strong>会議前：</strong> Teamsの予定表で「新規」&gt;「詳細」&gt;「議題の追加」から入力します。</li>
+<li><strong>会議中：</strong> 会議コントロールの「メモ」から追加できます。</li>
+<li><strong>会議後：</strong> 会議メモは自動保存され、予定表の会議 &gt;「要約の表示」&gt;「メモ」から確認・編集できます。</li>
+</ul>
+<h2 id="onenote-insert">Teamsの会議内容をOneNoteに取り込む方法</h2>
+<h3>OneNoteの「会議の詳細」を使う</h3>
+<p>OneNoteには、Outlookの会議情報を取り込む機能があります。<a href="https://support.microsoft.com/ja-jp/onenote/onenote-help-and-learning/insert-outlook-meeting-details-into-onenote" rel="noopener" target="_blank">日本語の公式ヘルプ</a>の手順は、OneNoteで「ホーム」&gt;「詳細の設定」を選び、対象の会議を選んで「詳細の挿入」です（英語版では「Meeting Details」）。日付・場所・議題・出席者などが、新しいページにテキストで入ります。</p>
+<p>同じパソコンにOutlookとOneNoteが必要です。</p>
+<h3>会議後にTeamsの内容をOneNoteへ追加する</h3>
+<p>Microsoftが2024年に公開した<a href="https://techcommunity.microsoft.com/blog/microsoft365insiderblog/evolving-the-meeting-details-experience-across-microsoft-365-apps-and-services/4225038" rel="noopener" target="_blank">Microsoft 365 Insiderの公式ブログ</a>では、OneNoteの「会議の詳細」に、Teamsのインテリジェントな要約（AI生成の会議メモ、AI提案のタスク、共有資料）と、Loopの会議メモが含まれると紹介されています。</p>
+<p>この2024年のブログでは、会議前に「会議の詳細」を追加しておき、会議後に「ページ内のすべてを更新（Refresh all on page）」を選ぶと、録画や文字起こしから生成された内容が追加される、と説明されていました。AI生成の内容を追加するには、Teams PremiumまたはCopilotのライセンスが必要とされています。いずれにしても、会議後にOneNote側で操作が必要な仕組みです。</p>
+<h3>OneNoteとTeamsの連携に関する制限（2024年時点）</h3>
+<p>2024年の公式ブログでは、この機能はWindows版OneNoteへの展開中で、サードパーティのメール・カレンダーや共有カレンダーは非対応とされています。新しいOutlookの「OneNoteに送信」では、TeamsのAIコンテンツは追加されません。その後の変更を含む現在の対応範囲は、実際の画面と最新の公式ヘルプで確認してください。</p>
+<h2 id="teams-onenote-only">TeamsとOneNoteだけで議事録を管理できるケース</h2>
+<p>会議中に議題・決定事項・タスクを自分で記録する運用なら、Teamsの会議メモとOneNoteの組み合わせを検討できます。</p>
+<p>また、Windows版のOneNote for Microsoft 365には、直接録音した音声やアップロードした音声をトランスクリプト化する機能があります（<a href="https://support.microsoft.com/ja-jp/word/transcribe-your-recordings" rel="noopener" target="_blank">公式ページ</a>）。アップロードした音声の上限は、Microsoft 365サブスクリプションが月最大300分、Copilotライセンスが月最大30,000分です。日本語（日本）を含む80以上のロケールに対応しています。Windows PCでの録音方法の比較は、<a href="kaigi-rokuon-app-windows.html">Windowsの会議録音アプリの記事</a>をご覧ください。</p>
+<h2 id="external">外部のAI議事録ツールを使う場面</h2>
+<p>Teamsの録画を開始するには、指定のライセンスと管理者による機能の有効化が必要です。ゲストや別の組織のユーザーは録画を開始・停止できません（<a href="https://support.microsoft.com/ja-jp/teams/meetings/start-stop-and-find-meeting-recordings-in-microsoft-teams" rel="noopener" target="_blank">Microsoft公式</a>）。OneNoteにAI生成の内容を追加するにも、Teams PremiumかCopilotのライセンスが必要とされています（2024年の公式ブログ）。</p>
+<p>こうした条件でTeams標準機能が使えない場合は、外部のAI議事録ツールも検討対象になります。利用する前に、会議の主催者や所属組織のルールを確認してください。</p>
+<h3>Notta：Teamsを含むWeb会議をボットなしで録音</h3>
+<p><a href="https://www.notta.ai/desktop" rel="noopener" target="_blank">Nottaデスクトップ</a>はWindows／macOS向けのアプリです。Teamsを含むWeb会議で、PCのマイク音声とシステム音声を録音でき、参加者リストにボットは表示されません。文字起こしは日本語に対応しています。</p>
+<p>デスクトップ版の対象プランは、公式ページによって書き方が異なります。Nottaヘルプの「BotなしでWeb会議を録音する方法」（2026年10月16日更新）では、Botなし録音は「すべてのプランで利用可能」とされていますが、日本語のデスクトップ紹介ページのFAQでは、プレミアム／ビジネス／エンタープライズプランが挙げられています。料金は<a href="https://www.notta.ai/pricing/" rel="noopener" target="_blank">Notta公式料金ページ</a>で確認してください。</p>
+<h3>Circleback：ボットなしでもボットありでも録音できるAI議事録ツール</h3>
+<p>Circlebackのデスクトップアプリは、Zoom、Google Meet、Microsoft Teamsなどの会議を、ボットを参加させずに録音できます。マイクとコンピューター音声をPCから録音する方式です。Windows 11以降などに対応し、対応言語には日本語が含まれます（2026年12月7日確認）。</p>
+<p>ボットを使わない録音では、参加者側に何も表示されません。一方、ボットを参加させる場合は、会議チャットに録音している旨が投稿され、この通知はSlackハドルを除いてオフにできません。</p>
+<p><a class="cta" href="https://go.circleback.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Circlebackの公式サイトを見る（広告）</a></p>
+<p>サービス全体の特徴は<a href="circleback.html">Circlebackの解説記事</a>で紹介しています。</p>
+<h3>Krisp：日本語の文字起こしは非対応</h3>
+<p>KrispのAI Note TakerはCoreとAdvancedで提供されています。文字起こしの対応言語は16言語ですが、日本語は含まれていません。そのため、日本語会議の議事録作成用としては紹介しません。</p>
+<p><a class="cta" href="https://partner.krisp.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Krispの公式サイトを見る（広告）</a></p>
+<p>サービス全体の特徴は<a href="krisp.html">Krispの解説記事</a>で紹介しています。</p>
+<h2 id="to-onenote">外部AI議事録ツールの結果をOneNoteに残す方法</h2>
+<p>外部ツールで作った議事録をOneNoteにまとめる場合は、次のような手動の方法が考えられます。</p>
+<ul>
+<li>文字起こし結果や要約をコピーして貼り付ける</li>
+<li>保存した議事録ファイルを添付する</li>
+</ul>
+<p>各ツールからOneNoteへ自動連携する公式手順は確認できていません。</p>
+<p>録音する際は、参加者への告知と同意を行い、組織の情報管理ルールを守りましょう。ボットが表示されないことは、告知や同意が不要であることを意味しません。伝え方は<a href="voice-recorder-aite-shoudaku.html">ボイスレコーダーで録音する前の承諾の記事</a>、データの扱いは<a href="ai-gijiroku-security.html">AI議事録のセキュリティの記事</a>をご覧ください。</p>
+<h2 id="faq">よくある質問</h2>
+<h3>Teamsの会議メモはOneNoteに自動保存されますか？</h3>
+<p>Teamsの会議メモは開催者のOneDriveに自動保存されます。OneNoteに常時自動保存されるという公式記載は確認できていません。</p>
+<h3>CopilotなしでもOneNoteに会議情報を残せますか？</h3>
+<p>OneNoteの「詳細の設定」（会議の詳細）で日付・議題・出席者などを取り込む方法があります。ただし、TeamsのAI生成コンテンツの追加には、2024年の公式ブログではTeams PremiumまたはCopilotのライセンスが必要とされています。</p>
+<h2 id="summary">まとめ</h2>
+<p>Teamsの会議メモは自動保存されますが、保存先はOneNoteではなく開催者のOneDriveです。OneNoteに会議内容を残す場合は、「詳細の設定」（会議の詳細）の挿入や、会議後にOneNote側で行う更新操作を使います。ライセンスや参加条件でTeams標準機能が使えない場合は、NottaやCirclebackなどの外部ツールも候補になります。対応言語や利用条件を確認し、組織のルールに合った方法を選びましょう。</p>
+<p>関連記事：<a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a>／<a href="kaigi-rokuon-app.html">会議の録音アプリの選び方</a>／<a href="./">日本語記事の一覧</a></p>
+<h2 id="sources">確認した公式ページ・出典（2026年12月9日確認）</h2>
+<ul>
+<li><a href="https://support.microsoft.com/ja-jp/teams/meetings/take-meeting-notes-in-microsoft-teams" rel="noopener" target="_blank">Microsoft サポート：Microsoft Teams で会議のメモを取る</a></li>
+<li><a href="https://support.microsoft.com/ja-jp/onenote/onenote-help-and-learning/insert-outlook-meeting-details-into-onenote" rel="noopener" target="_blank">Microsoft サポート：OneNote に Outlook の会議の詳細を挿入する</a></li>
+<li><a href="https://techcommunity.microsoft.com/blog/microsoft365insiderblog/evolving-the-meeting-details-experience-across-microsoft-365-apps-and-services/4225038" rel="noopener" target="_blank">Microsoft 365 Insider ブログ：Evolving the Meeting Details experience（2024年）</a></li>
+<li><a href="https://support.microsoft.com/ja-jp/teams/meetings/start-stop-and-find-meeting-recordings-in-microsoft-teams" rel="noopener" target="_blank">Microsoft サポート：Microsoft Teams で会議の記録を開始、停止、検索する</a></li>
+<li><a href="https://support.microsoft.com/ja-jp/word/transcribe-your-recordings" rel="noopener" target="_blank">Microsoft サポート：レコーディングの文字起こし</a></li>
+<li><a href="https://www.notta.ai/desktop" rel="noopener" target="_blank">Notta デスクトップ</a></li>
+<li><a href="https://support.notta.ai/hc/ja/articles/48346134781339" rel="noopener" target="_blank">Notta ヘルプ：BotなしでWeb会議を録音する方法（更新 2026年10月16日）</a></li>
+<li><a href="https://circleback.ai/docs/support/recording/desktop-app/record-meetings-with-the-desktop-app" rel="noopener" target="_blank">Circleback：Record meetings with the desktop app</a></li>
+<li><a href="https://circleback.ai/docs/support/recording/desktop-app/desktop-recording-requirements" rel="noopener" target="_blank">Circleback：Desktop recording requirements</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/30146816045980" rel="noopener" target="_blank">Krisp Help：Record your meetings with Krisp AI Note Taker</a></li>
+</ul>
+
+        </div>
+      </article>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-security.html">AI議事録の情報漏洩対策・セキュリティ</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a></li><li><a href="ai-mojiokoshi-gemini.html">GeminiでAI文字起こしする方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="google-meet-mojiokoshi-smartphone.html">Google Meetの文字起こしをスマホで使う方法</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="circleback-apple-watch.html">CirclebackのApple Watchアプリの使い方</a></li><li><a href="circleback-mcp.html">Circleback MCPとは？接続URL・認証・対応アプリ</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="krisp-discord.html">KrispをDiscordで使う方法</a></li><li><a href="web-kaigi-noizu-jokyo.html">Web会議のノイズ除去を比較（Zoom・Teams・MeetとKrisp）</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="notta-ryokin.html">Nottaの料金プラン</a></li><li><a href="notta-mojiokoshi.html">Nottaの文字起こしの使い方</a></li><li><a href="notta-memo-tsukaikata.html">Notta Memoの使い方・Memo Proとの違い</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="voice-recorder-ai-muryo.html">AIボイスレコーダーは無料で使える？</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="mojiokoshi-app-iphone.html">iPhoneの文字起こしアプリの選び方</a></li><li><a href="mojiokoshi-app-realtime.html">リアルタイム文字起こしアプリの選び方</a></li><li><a href="mojiokoshi-app-nanchou.html">難聴のある方に向けた文字起こしアプリ</a></li><li><a href="ai-mojiokoshi-douga.html">AIで動画を文字起こしする方法</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="plaud-notepin.html">PLAUD NotePinとは？NotePin Sとの違い・料金</a></li><li><a href="fireflies.html">Firefliesの日本語での使い方</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="tldv-kaiyaku.html">tl;dvの解約・退会・アンインストール方法</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li><li><a href="ai-agent-team-jidou-unyou.html">AIエージェント（Grok Bot）のチームで副業サイトとSNSを自動運用する方法</a></li><li><a href="kaigi-rokuon-app-windows.html">Windows PCの会議録音アプリの選び方</a></li><li><a href="voice-recorder-aite-shoudaku.html">ボイスレコーダーで録音する前の相手の承諾</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-disclosure">当サイトのリンクの一部はアフィリエイトリンク（広告）です。お申し込みがあると当サイトが報酬を受け取ることがありますが、お支払い額は変わりません。</p>
+      <nav aria-label="フッター">
+        <ul class="footer-nav">
+          <li><a href="./">日本語ガイド</a></li>
+          <li><a href="../guides.html" hreflang="en" lang="en">English guides</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../disclosure.html">Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
