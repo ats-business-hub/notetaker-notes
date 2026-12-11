@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ボイスレコーダーの録音からAI要約・議事録を作る流れを、PLAUDとNotta（Notta Memo）の公式ヘルプの範囲で整理。要約テンプレートの種類、カスタムテンプレート、出力形式（TXT・DOCX・PDF・Markdownなど）と、確認不可の点を示します（2026年12月11日確認）。">
+  <title>ボイスレコーダーのAI要約・議事録の作り方｜PLAUDとNotta Memoの公式テンプレート・出力形式を整理【2026年12月】</title>
+  <link rel="canonical" href="https://notetakernotes.com/ja/voice-recorder-ai-yoyaku.html">
+  <meta property="og:site_name" content="Notetaker Notes">
+  <meta property="og:title" content="ボイスレコーダーのAI要約・議事録の作り方｜PLAUDとNotta Memoの公式テンプレート・出力形式を整理【2026年12月】">
+  <meta property="og:description" content="ボイスレコーダーの録音からAI要約・議事録を作る流れを、PLAUDとNotta（Notta Memo）の公式ヘルプの範囲で整理。要約テンプレートの種類、カスタムテンプレート、出力形式（TXT・DOCX・PDF・Markdownなど）と、確認不可の点を示します（2026年12月11日確認）。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://notetakernotes.com/ja/voice-recorder-ai-yoyaku.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://notetakernotes.com/ogp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ボイスレコーダーのAI要約・議事録の作り方｜PLAUDとNotta Memoの公式テンプレート・出力形式を整理【2026年12月】">
+  <meta name="twitter:description" content="ボイスレコーダーの録音からAI要約・議事録を作る流れを、PLAUDとNotta（Notta Memo）の公式ヘルプの範囲で整理。要約テンプレートの種類、カスタムテンプレート、出力形式（TXT・DOCX・PDF・Markdownなど）と、確認不可の点を示します（2026年12月11日確認）。">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,system-ui,sans-serif;} h1,h2,h3,.prose{font-family:inherit;line-height:1.8;}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "ボイスレコーダーのAI要約・議事録の作り方",
+      "description": "ボイスレコーダーの録音からAI要約・議事録を作る流れを、PLAUDとNotta（Notta Memo）の公式ヘルプの範囲で整理。要約テンプレートの種類、カスタムテンプレート、出力形式（TXT・DOCX・PDF・Markdownなど）と、確認不可の点を示します（2026年12月11日確認）。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "url": "https://notetakernotes.com/ja/voice-recorder-ai-yoyaku.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Notetaker Notes",
+        "url": "https://notetakernotes.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "PLAUDとNotta、どちらが議事録向きですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式ヘルプからは優劣を判断できませんでした。違いはPLAUDとNottaの比較をご覧ください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "テンプレートで要約を作ると、PLAUDのクレジットは減りますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式ヘルプには、テンプレートを使っても、Plaudクレジットや文字起こし時間は消費しないと書かれています。自動文字起こしと要約のルールもPlaudクレジットは使いませんが、処理にはプランの文字起こし時間を使います。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NottaのAI要約が作れないときは？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式ヘルプでは、AI要約の生成には200文字以上のテキストが必要とされています。生成に失敗した場合は回数が消費されず、成功するたびに1回分としてカウントされます（再生成も同じです）。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Notetaker Notes 日本語版</a>
+      <nav aria-label="メイン">
+        <ul class="nav-list">
+          <li><a href="./">AI議事録の比較</a></li>
+          <li><a href="ai-gijiroku-free.html">無料で使う</a></li>
+          <li><a href="../disclosure.html">広告について</a></li>
+          <li><a href="../privacy.html">プライバシー</a></li>
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <aside class="disclosure"><p><strong>【PR】本ページはアフィリエイト広告を含みます。</strong>リンク先でお申し込み・ご購入があると、当サイトが報酬を受け取ることがあります（お支払い額は変わりません）。掲載しているツールを当サイトが実際に使って試したレビューではありません。記載内容は2026年12月11日（日本時間）に各社の公式ページで確認した内容で、変更されることがあります。お申し込み前に必ず公式ページで最新情報をご確認ください。</p></aside>
+      <article>
+        <header class="article-head">
+          <p class="eyebrow">2026年12月11日確認</p>
+          <h1>ボイスレコーダーのAI要約・議事録の作り方</h1>
+        </header>
+        <div class="prose">
+
+<p>PLAUDやNotta Memoで録音したあと、要約や議事録をどう作るのか。録音後の流れ、テンプレートの種類、出力形式を、2026年12月11日（日本時間）時点の公式ヘルプの記載で整理します。価格は書きません。機種選びと価格は<a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a>、無料で使える範囲は<a href="voice-recorder-ai-muryo.html">無料で使えるAI要約・文字起こしの記事</a>をご覧ください。</p>
+<h2 id="conclusion">結論：議事録の形はアプリのテンプレートで決まる</h2>
+<p>流れはどちらも「録音→アプリへ転送→文字起こし→テンプレートを選んで要約・議事録」です。要約の形式を決めるのは「テンプレート」で、公式ヘルプではアプリ側でテンプレートを選んで生成する手順が案内されています。どちらの要約・議事録が優れているかは、公式ヘルプでは確認できませんでした（確認不可）。</p>
+<ol>
+<li>ボイスレコーダーで録音する</li>
+<li>アプリへ転送する（iPhoneへの取り込みは<a href="voice-recorder-iphone-tensou.html">iPhoneへの転送の記事</a>）</li>
+<li>アプリで文字起こしする</li>
+<li>文字起こしを確認・修正する</li>
+<li>テンプレートを選んで要約・議事録を生成する</li>
+<li>書き出す、コピーする、共有する</li>
+</ol>
+<h2>PLAUDで要約・議事録を作る</h2>
+<h3>自動文字起こしと要約のルール</h3>
+<p><a href="https://support.plaud.ai/hc/ja/articles/63429935495065" rel="noopener" target="_blank">公式ヘルプ（v4.3.0以降）</a>では、録音のアップロード後にルールが適用されれば、文字起こしと要約を同時に生成すると案内されています。一致するルールがなく、デフォルトのルールもオフなら自動生成されません。設定は「メニュー＞設定＞［ワークスペース］の［利用設定］＞［文字起こしと要約］＞［すべてのルール］」です。</p>
+<ul>
+<li>条件：キーワード（任意。録音の最初の1分間で判定）、録音の長さ、録音元</li>
+<li>実行内容：音声の言語、テンプレート、要約の言語、AIモデル</li>
+</ul>
+<p>ルールはデフォルトを除き最大5件です。処理にはプランの文字起こし時間を使い、Plaudクレジットは使いません。新規録音の自動要約が初期設定でオンと確認できたのはPLAUD Note Pro Flow Editionのみで、ほかの機種は確認不可です。</p>
+<h3>テンプレートの探し方と生成</h3>
+<p><a href="https://support.plaud.ai/hc/ja/articles/63429951493401" rel="noopener" target="_blank">要約テンプレート（v4.0.x以降）</a>は、会議の振り返り、インタビューレポート、営業電話のメモなど、要約の形式を決めるものです。「メニュー＞ツール」の「テンプレート」タブで、マイテンプレート、カテゴリー別、検索から探し、星でお気に入りに保存できます。</p>
+<ul>
+<li>要約を置き換える：ファイルの「⋯」＞再生成＞再要約＞テンプレートを選ぶ</li>
+<li>残して追加する：「+ 新規ノート」</li>
+</ul>
+<p>テンプレートの使用では、Plaudクレジットも文字起こし時間も消費しないと案内されています。自動要約の既定は「自動で選択」で、文字起こし全体から内容に合った構成を作ります。録音の詳細ページでは最大2つのテンプレートが提案されることがあり、適用すると新しいノートとして追加されます。議事録向けテンプレートの固定名称や個数（v4.0.x以降）は確認不可です。旧バージョン（v3.30.x以前）の公式資料には、公式テンプレートとコミュニティ作成のテンプレートを合わせて「10,000種類以上」とあります。</p>
+<h3>カスタムテンプレート</h3>
+<p>v4.0.x以降、カスタムテンプレートとお気に入りは「マイテンプレート」に移行されます。旧バージョンの公式資料には、プロンプトで決定事項・アクションアイテム・未解決の論点などのセクションを定義する方法があります。v4.0.x以降の最新の作成手順は確認不可です。</p>
+<h2>Notta／Notta Memoで要約・議事録を作る</h2>
+<p>Notta Memoは、録音が完了すると音声が自動でアプリへ転送され、文字起こしが行われます（<a href="https://support.notta.ai/hc/ja/articles/38025991408795" rel="noopener" target="_blank">Notta Memoのはじめかた</a>）。設定は<a href="notta-memo-tsukaikata.html">Notta Memoの使い方</a>をご覧ください。</p>
+<h3>テンプレートからAI要約を作る</h3>
+<p><a href="https://support.notta.ai/hc/ja/articles/21161394757659" rel="noopener" target="_blank">AI要約</a>はすべてのプランで、Web版とモバイルアプリから使えます。</p>
+<ul>
+<li>Web：文字起こしが完了したノートで要約の言語を指定し、よく使うテンプレートか「すべてのテンプレート」から選ぶ。新しい要約は既存を上書きせず上部に生成される</li>
+<li>アプリ：「AI要約」＞「テンプレートから始める」で選び、言語を指定して「生成」。新しい要約は既存を上書きする</li>
+</ul>
+<p>200文字以上のテキストが必要で、生成が成功するたびに1回分とカウントされます。フリープランは月10回です。ほかのプランは公式ページ内で記載が一致しないため、公式で確認してください（確認不可）。Notta Memoのハードウェアプランで使える回数も確認不可です。</p>
+<h3>テンプレートの種類とカスタム</h3>
+<p><a href="https://www.notta.ai/meeting-minutes-templates" rel="noopener" target="_blank">公式テンプレート</a>のカテゴリーは、基本、営業、人事・管理、IT・エンジニアリング、コンサルティング、マーケティング、医療、教育、ライター、メディア・ポッドキャスト、その他です。基本に「スタンダード」や「インタビュー・面接」、営業にBANT・MEDDIC・CHAMPなどがあります。総数は確認不可です。</p>
+<p><a href="https://support.notta.ai/hc/ja/articles/21714142581275" rel="noopener" target="_blank">カスタムテンプレート</a>はプレミアム・ビジネス・エンタープライズで作成できます（フリーは不可。プレミアムは最大5個、ビジネス・エンタープライズは上限なし）。名前とプロンプトを入力し、「最適化」ボタンでAIがプロンプトを提案します。Markdown（#、- [ ]、-）に対応しています。</p>
+<h2>テンプレートの比較</h2>
+<p>公式ヘルプで確認できた範囲で、優劣は判断していません。</p>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr><th scope="col">項目</th><th scope="col">PLAUD（v4.0.x以降）</th><th scope="col">Notta</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">公式の例</th><td>会議の振り返り、インタビューレポート、営業電話のメモ</td><td>基本・営業・人事・管理などカテゴリー別</td></tr>
+<tr><th scope="row">総数</th><td>確認不可（旧資料では公式とコミュニティ作成の合計で10,000種類以上）</td><td>確認不可</td></tr>
+<tr><th scope="row">カスタム</th><td>マイテンプレートに移行（最新手順は確認不可）</td><td>プレミアム以上</td></tr>
+<tr><th scope="row">既存の要約</th><td>再要約で置き換え／新規ノートで追加</td><td>Webは追加、アプリは上書き</td></tr>
+</tbody>
+</table></div>
+<h2>出力形式</h2>
+<h3>PLAUD</h3>
+<p><a href="https://support.plaud.ai/hc/ja/articles/63429911054617" rel="noopener" target="_blank">エクスポート</a>の形式は次のとおりです。</p>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr><th scope="col">対象</th><th scope="col">形式</th><th scope="col">オプション</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">文字起こし</th><td>TXT、SRT、DOCX、PDF</td><td>タイムスタンプ、自動話者ラベル、ハイライト</td></tr>
+<tr><th scope="row">ノート（要約）</th><td>TXT、Markdown、DOCX、PDF</td><td>カバー画像</td></tr>
+<tr><th scope="row">音声</th><td>MP3、WAV</td><td>デフォルトはMP3</td></tr>
+</tbody>
+</table></div>
+<p>「クリップボードにコピー」で文字起こしのみ、または要約のみをコピーできます。<a href="https://support.plaud.ai/hc/ja/articles/63429954114585" rel="noopener" target="_blank">共有</a>は、公開リンク（無期限・7日・14日・30日・任意の日付）か、メール招待による非公開共有で、録音・文字起こし・要約から共有する内容を選べます。</p>
+<h3>Notta</h3>
+<ul>
+<li><a href="https://support.notta.ai/hc/ja/articles/37171469805467" rel="noopener" target="_blank">AI要約のエクスポート</a>：コピー＆ペースト、ローカルファイルへのエクスポート（Web版のみ）、外部サービスへの同期（Web版のみ）</li>
+<li><a href="https://support.notta.ai/hc/ja/articles/10856013853979" rel="noopener" target="_blank">文字起こし</a>：txt、docx、srt、pdf、xlsx（プレミアム以上）</li>
+<li><a href="https://support.notta.ai/hc/ja/articles/47907105693851" rel="noopener" target="_blank">Word・Excel自動入力</a>（Web版のみ、全プラン、1回の生成成功で200クレジット）：「議事録（Word）」「複数議題の議事録（Word）」「打合せ議事録（Excel）」</li>
+</ul>
+<p>公式の説明では、テンプレートのAI要約はMarkdown形式の構造化テキスト、自動入力は完成したWord/Excelファイルが出力されます。</p>
+<h2>議事録として使う前の注意</h2>
+<ul>
+<li>Nottaの公式は、AI要約の生成前に文字起こしの校閲と修正をすすめています</li>
+<li>Nottaのカスタムテンプレートでは、公式が重要な内容や詳細を手動で修正・確認するよう案内しています</li>
+<li>要約・議事録の品質の優劣は確認不可です。共有前に、決定事項や固有名詞を文字起こしと見比べましょう</li>
+</ul>
+<h2 id="faq">よくある質問</h2>
+<h3>PLAUDとNotta、どちらが議事録向きですか？</h3>
+<p>公式ヘルプからは優劣を判断できませんでした。違いは<a href="plaud-vs-notta.html">PLAUDとNottaの比較</a>をご覧ください。</p>
+<h3>テンプレートで要約を作ると、PLAUDのクレジットは減りますか？</h3>
+<p>公式ヘルプには、テンプレートを使っても、Plaudクレジットや文字起こし時間は消費しないと書かれています。自動文字起こしと要約のルールもPlaudクレジットは使いませんが、処理にはプランの文字起こし時間を使います。</p>
+<h3>NottaのAI要約が作れないときは？</h3>
+<p>公式ヘルプでは、AI要約の生成には200文字以上のテキストが必要とされています。生成に失敗した場合は回数が消費されず、成功するたびに1回分としてカウントされます（再生成も同じです）。</p>
+<h2 id="summary">まとめ</h2>
+<p>要約・議事録は、アプリで文字起こしし、テンプレートを選んで生成します。PLAUDはルールでの自動生成と再要約、NottaはカテゴリーごとのテンプレートとWord・Excel自動入力を公式が案内しています。機種は<a href="plaud-notepin.html">PLAUD NotePin</a>、<a href="plaud-note-pro.html">PLAUD Note Pro</a>の記事へ。</p>
+<p>PCで会議を録音する選択肢には、次の2つもあります（PR表記のリンクです）。</p>
+<ul>
+<li>PR：<a href="https://go.circleback.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Circleback公式サイトを見る</a>／<a href="circleback.html">Circlebackの解説記事</a>（公式ヘルプによると、会議にボットを入れずにデスクトップアプリ（macOS・Windows）で録音できます。ヘルプの対応言語一覧は100言語で、日本語を含みます。2026年12月11日確認）</li>
+<li>PR：<a href="https://partner.krisp.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Krisp公式サイトを見る</a>／<a href="krisp.html">Krispの解説記事</a>（Krispの文字起こし対応16言語に日本語は含まれません）</li>
+</ul>
+<p>録音機そのものを検討する方は、次の2つもご覧ください（PR表記のリンクです）。</p>
+<ul>
+<li>PR：<a href="https://px.a8.net/svt/ejp?a8mat=4BIH3J+1R4CSI+5J4W+5YRHE" rel="sponsored nofollow noopener" target="_blank">PLAUD 日本公式ストアを見る</a>／<a href="plaud-note-pro.html">PLAUD Note Proの解説記事</a></li>
+<li>PR：<a href="https://px.a8.net/svt/ejp?a8mat=4BIH3J+1FT4AQ+5988+5YJRM" rel="sponsored nofollow noopener" target="_blank">Nottaの公式サイトを見る</a><img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BIH3J+1FT4AQ+5988+5YJRM" alt="">／<a href="notta-memo-tsukaikata.html">Notta Memoの使い方の記事</a></li>
+</ul>
+<p>ほかの記事は<a href="./">トップページ</a>から探せます。</p>
+<h2 id="sources">確認した公式ページ・出典（2026年12月11日確認）</h2>
+<ul>
+<li><a href="https://support.plaud.ai/hc/ja/articles/63429935495065" rel="noopener" target="_blank">Plaud：自動文字起こしと要約を設定するには？（v4.3.0以降、2026年12月2日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/63429951493401" rel="noopener" target="_blank">Plaud：要約テンプレート（v4.0.x以降、2026年10月20日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/51041238925081" rel="noopener" target="_blank">Plaud：テンプレートの選択（v3.30.x以前、2026年10月26日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/51041210733337" rel="noopener" target="_blank">Plaud：カスタム要約テンプレート（v3.30.x以前、2026年10月26日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/63429911054617" rel="noopener" target="_blank">Plaud：エクスポート（v4.0.x以降、2026年12月1日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/63429954114585" rel="noopener" target="_blank">Plaud：共有（v4.0.x以降、2026年12月9日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/50947269502105" rel="noopener" target="_blank">Plaud：ファイルを転送する（Note Pro、2026年11月30日更新）</a></li>
+<li><a href="https://support.notta.ai/hc/ja/articles/38025991408795" rel="noopener" target="_blank">Notta ヘルプ：Notta Memoのはじめかた（2026年9月17日更新）</a></li>
+<li><a href="https://support.notta.ai/hc/ja/articles/21161394757659" rel="noopener" target="_blank">Notta ヘルプ：テンプレートからAI要約を生成する（2026年8月24日更新）</a></li>
+<li><a href="https://support.notta.ai/hc/ja/articles/21714142581275" rel="noopener" target="_blank">Notta ヘルプ：カスタムテンプレートを作成する（2026年1月15日更新）</a></li>
+<li><a href="https://www.notta.ai/meeting-minutes-templates" rel="noopener" target="_blank">Notta：議事録テンプレート（公式）</a></li>
+<li><a href="https://support.notta.ai/hc/ja/articles/37171469805467" rel="noopener" target="_blank">Notta ヘルプ：AI要約をエクスポートする（2025年5月23日更新）</a></li>
+<li><a href="https://support.notta.ai/hc/ja/articles/10856013853979" rel="noopener" target="_blank">Notta ヘルプ：文字起こしデータのダウンロード（2025年6月6日更新）</a></li>
+<li><a href="https://support.notta.ai/hc/ja/articles/47907105693851" rel="noopener" target="_blank">Notta ヘルプ：Word・Excel自動入力（2026年10月29日更新）</a></li>
+</ul>
+
+        </div>
+      </article>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-security.html">AI議事録の情報漏洩対策・セキュリティ</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a></li><li><a href="ai-mojiokoshi-gemini.html">GeminiでAI文字起こしする方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="google-meet-mojiokoshi-smartphone.html">Google Meetの文字起こしをスマホで使う方法</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="circleback-apple-watch.html">CirclebackのApple Watchアプリの使い方</a></li><li><a href="circleback-mcp.html">Circleback MCPとは？接続URL・認証・対応アプリ</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="krisp-discord.html">KrispをDiscordで使う方法</a></li><li><a href="web-kaigi-noizu-jokyo.html">Web会議のノイズ除去を比較（Zoom・Teams・MeetとKrisp）</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="notta-ryokin.html">Nottaの料金プラン</a></li><li><a href="notta-mojiokoshi.html">Nottaの文字起こしの使い方</a></li><li><a href="notta-memo-tsukaikata.html">Notta Memoの使い方・Memo Proとの違い</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="voice-recorder-ai-muryo.html">AIボイスレコーダーは無料で使える？</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="mojiokoshi-app-iphone.html">iPhoneの文字起こしアプリの選び方</a></li><li><a href="mojiokoshi-app-realtime.html">リアルタイム文字起こしアプリの選び方</a></li><li><a href="mojiokoshi-app-nanchou.html">難聴のある方に向けた文字起こしアプリ</a></li><li><a href="ai-mojiokoshi-douga.html">AIで動画を文字起こしする方法</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="plaud-notepin.html">PLAUD NotePinとは？NotePin Sとの違い・料金</a></li><li><a href="fireflies.html">Firefliesの日本語での使い方</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="tldv-kaiyaku.html">tl;dvの解約・退会・アンインストール方法</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li><li><a href="ai-agent-team-jidou-unyou.html">AIエージェント（Grok Bot）のチームで副業サイトとSNSを自動運用する方法</a></li><li><a href="kaigi-rokuon-app-windows.html">Windows PCの会議録音アプリの選び方</a></li><li><a href="teams-onenote-gijiroku.html">Teamsの議事録とOneNoteの連携</a></li><li><a href="zoom-gijiroku-hozon-basho.html">Zoomの議事録の保存先はどこ？録画・文字起こし・AI要約の探し方</a></li><li><a href="google-meet-mojiokoshi-seido.html">Google Meetの文字起こしの精度は？日本語対応と公式に書かれた条件</a></li><li><a href="voice-recorder-iphone-tensou.html">ボイスレコーダーの録音をiPhoneに転送する方法（PLAUD・Notta Memo）</a></li><li><a href="google-meet-mojiokoshi-hozon-basho.html">Google Meetの文字起こし・会議メモはどこに保存される？探し方と共有のしかた</a></li><li><a href="voice-recorder-ai-yoyaku.html">ボイスレコーダーのAI要約・議事録の作り方（PLAUD・Notta Memo）</a></li><li><a href="google-meet-jidou-memo-gijiroku.html">Google Meetの文字起こしを議事録にするには？自動メモ生成との違い</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-disclosure">当サイトのリンクの一部はアフィリエイトリンク（広告）です。お申し込みがあると当サイトが報酬を受け取ることがありますが、お支払い額は変わりません。</p>
+      <nav aria-label="フッター">
+        <ul class="footer-nav">
+          <li><a href="./">日本語ガイド</a></li>
+          <li><a href="../guides.html" hreflang="en" lang="en">English guides</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../disclosure.html">Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
