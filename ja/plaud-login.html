@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PLAUD（PLAUD Note・Note Proなど）のアカウント作成と、Mobile App・Web・Desktopのログイン、パスワード再設定、認証コードが届かない場合の確認を、公式ヘルプの範囲で整理します（2026年12月12日確認）。">
+  <title>PLAUDのログイン方法｜アプリ・Web・Desktopの入り方と、ログインできないときの確認【2026年12月】</title>
+  <link rel="canonical" href="https://notetakernotes.com/ja/plaud-login.html">
+  <meta property="og:site_name" content="Notetaker Notes">
+  <meta property="og:title" content="PLAUDのログイン方法｜アプリ・Web・Desktopの入り方と、ログインできないときの確認【2026年12月】">
+  <meta property="og:description" content="PLAUD（PLAUD Note・Note Proなど）のアカウント作成と、Mobile App・Web・Desktopのログイン、パスワード再設定、認証コードが届かない場合の確認を、公式ヘルプの範囲で整理します（2026年12月12日確認）。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://notetakernotes.com/ja/plaud-login.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://notetakernotes.com/ogp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="PLAUDのログイン方法｜アプリ・Web・Desktopの入り方と、ログインできないときの確認【2026年12月】">
+  <meta name="twitter:description" content="PLAUD（PLAUD Note・Note Proなど）のアカウント作成と、Mobile App・Web・Desktopのログイン、パスワード再設定、認証コードが届かない場合の確認を、公式ヘルプの範囲で整理します（2026年12月12日確認）。">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,system-ui,sans-serif;} h1,h2,h3,.prose{font-family:inherit;line-height:1.8;}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "PLAUDのログイン方法｜アプリ・Web・Desktopの入り方と、ログインできないときの確認",
+      "description": "PLAUD（PLAUD Note・Note Proなど）のアカウント作成と、Mobile App・Web・Desktopのログイン、パスワード再設定、認証コードが届かない場合の確認を、公式ヘルプの範囲で整理します（2026年12月12日確認）。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "url": "https://notetakernotes.com/ja/plaud-login.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Notetaker Notes",
+        "url": "https://notetakernotes.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mobile Appがなくても、Webだけで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "v4.0.x以降の公式ページでは、Mobile Appがなくてもブラウザでインポート、文字起こし、要約、Ask Plaudを使えます。ただしデバイスのペアリングと設定にはMobile Appが必要です。要約はAI要約の解説へ。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ログイン方法の違いで分かれた録音を、1つにまとめられますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式が案内しているのは「同じ方法でログインし直す」ことだけで、まとめる方法は確認できませんでした（確認不可）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "デバイスを新しいアカウントに連携できません。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式ヘルプ（v4.0.x以降）では、別のアカウントに連携済みのデバイスは連携できず、先にそのアカウントから連携を解除します。転送・取り込みはiPhoneへの転送の記事をご覧ください。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Notetaker Notes 日本語版</a>
+      <nav aria-label="メイン">
+        <ul class="nav-list">
+          <li><a href="./">AI議事録の比較</a></li>
+          <li><a href="ai-gijiroku-free.html">無料で使う</a></li>
+          <li><a href="../disclosure.html">広告について</a></li>
+          <li><a href="../privacy.html">プライバシー</a></li>
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <aside class="disclosure"><p><strong>【PR】本ページはアフィリエイト広告を含みます。</strong>リンク先でお申し込み・ご購入があると、当サイトが報酬を受け取ることがあります（お支払い額は変わりません）。掲載しているツールを当サイトが実際に使って試したレビューではありません。記載内容は2026年12月12日（日本時間）に各社の公式ページで確認した内容で、変更されることがあります。お申し込み前に必ず公式ページで最新情報をご確認ください。</p></aside>
+      <article>
+        <header class="article-head">
+          <p class="eyebrow">2026年12月12日確認</p>
+          <h1>PLAUDのログイン方法｜アプリ・Web・Desktopの入り方と、ログインできないときの確認</h1>
+        </header>
+        <div class="prose">
+
+<p>PLAUDのアカウントの作り方と、Mobile App・Web・Desktopでのログインを、公式ヘルプの記載で整理します。2026年12月12日（日本時間）時点の整理で、実機では試していません。公式ページはバージョンごとに分かれるため、対象バージョンを併記します。デバイスの接続は<a href="plaud-notepin.html">PLAUD NotePinの接続ガイド</a>、機種の違いは<a href="plaud-note-pro.html">PLAUD Note Proの解説</a>をご覧ください。</p>
+<h2 id="conclusion">結論：アカウントは1つ。登録したときと同じ方法でログインする</h2>
+<ul>
+<li>v4.0.x以降の公式ページによると、1つのアカウントで、サブスクリプションとクラウド上のファイルをMobile App・Web・Desktopで共有できます。</li>
+<li>ログイン方法は「メール」「Google」「Apple」です。同じメールアドレスでも、別の方法で入るとログインできなかったり、空のアカウントが開いたりすることがあります。</li>
+<li>迷ったら、Mobile Appで使っている方法と同じ方法でログインします。</li>
+</ul>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr><th scope="col">入り口</th><th scope="col">入り方（v4.0.x以降）</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Mobile App</th><td>「Googleで続ける」「Appleで続ける」「メールで続ける」。デバイスの連携にもMobile Appが必要</td></tr>
+<tr><th scope="row">Web（<code>web.plaud.ai</code>）</th><td>Google／Appleを選ぶか、メールとパスワードで「ログイン」。「コードでログイン」も可</td></tr>
+<tr><th scope="row">Desktop</th><td>「Webでログイン」→ブラウザで確認→「Plaud Desktop を起動」</td></tr>
+</tbody>
+</table></div>
+<h2>アカウントを作成する（Mobile App）</h2>
+<p><a href="https://support.plaud.ai/hc/ja/articles/50946991610777" rel="noopener" target="_blank">公式ヘルプ</a>（2026年10月29日更新、対象機種はPlaud Note Pro、Plaud Note Pro Flow Edition）では、GoogleアカウントまたはApple IDなら「Googleで続ける」「Appleで続ける」から画面の指示に従います。メールの場合は次の流れです。</p>
+<ol>
+<li>「メールで続ける」→「新規登録」をタップ</li>
+<li>メールアドレスを入力</li>
+<li>パスワードを作る（8～16文字、英字の大文字・小文字と数字を各1つ以上、スペース不可）</li>
+<li>「アカウント登録」をタップし、メールで届いた認証コードを入力</li>
+</ol>
+<p>Note Pro以外の機種でも同じ画面かは、確認できませんでした（確認不可）。</p>
+<h2>Plaud Webにログインする（v4.0.x以降）</h2>
+<p><a href="https://support.plaud.ai/hc/ja/articles/63431011965977" rel="noopener" target="_blank">公式ヘルプ</a>（2026年12月11日更新）の手順です。</p>
+<ol>
+<li>ブラウザで <code>web.plaud.ai</code> を開く</li>
+<li>「Google で続ける」か「Apple で続ける」を選ぶか、メールアドレスとパスワードを入力して「ログイン」</li>
+<li>2段階認証をオンにしている場合は、2つ目の認証も行う</li>
+</ol>
+<p>パスワードの代わりに「コードでログイン」を選ぶと、メールのワンタイムコードでもログインできます。Mobile Appの録音は、Mobile Appでプライベートクラウド同期をオンにしている場合のみWebに表示されます。</p>
+<h2>Plaud Desktopにログインする</h2>
+<p><strong>v4.0.x以降</strong>（<a href="https://support.plaud.ai/hc/ja/articles/64176368808985" rel="noopener" target="_blank">公式ヘルプ</a>、2026年12月11日更新）</p>
+<ol>
+<li>Plaud Desktopで「Webでログイン」をクリック</li>
+<li>ブラウザでPlaud Webが開く。必要ならログインする</li>
+<li>確認を求められたら「許可」をクリック</li>
+<li>「Plaud Desktop を起動」をクリックし、Desktopに戻る</li>
+</ol>
+<p>Desktopでは、Plaud Webでログインしているアカウントが使われます。Mobile Appと録音が合わないときは、同じメールアドレスで別の方法を使っている可能性があります。Plaud Webからログアウトし、Mobile Appと同じ方法でログインし直します。ページが開かないときは、既定のブラウザ、リンクを開く許可、ポップアップ許可を確認します。</p>
+<p><strong>v3.30.x以前</strong>（<a href="https://support.plaud.ai/hc/ja/articles/53792840501657" rel="noopener" target="_blank">公式ヘルプ</a>、2026年12月11日更新）：「ログイン」をクリックし、ブラウザでPlaud Webを通じて認証してアカウントを連携します。同じメールアドレスでも、ログイン方法が違えば別アカウントになります。</p>
+<h2>パスワードを忘れた場合（Mobile App v4.0.x以降）</h2>
+<p><a href="https://support.plaud.ai/hc/ja/articles/63429905136921" rel="noopener" target="_blank">公式ヘルプ</a>（2026年12月11日更新）によると、再設定できるのはメールで登録したアカウントです。GoogleやAppleでログインしている場合、Plaud専用のパスワードはありません。</p>
+<ol>
+<li>「メールアドレスで続ける」の画面で「パスワードをお忘れですか？」をタップ</li>
+<li>登録メールアドレスと新しいパスワードを入力して「次へ」</li>
+<li>届いた確認コードを入力</li>
+<li>新しいパスワードでログイン（2段階認証が有効なら、2段階目の認証も行う）</li>
+</ol>
+<p>コードが届かないときは、迷惑メールフォルダと、入力したメールアドレスが登録したものか確認します。解決しない場合は、公式ヘルプからリクエストを送ります。Plaud Webのパスワード再設定にも別の公式ページがありますが、本文は確認できませんでした（確認不可）。</p>
+<h2>認証コードが届かない・無効な場合（v3.30.x以前）</h2>
+<p><a href="https://support.plaud.ai/hc/ja/articles/8127897495311" rel="noopener" target="_blank">公式ヘルプ</a>（2026年10月21日更新）は、v3.30.x以前向けです。v4.0.x以降には「確認コードが届かない場合」という別ページがありますが、本文は確認できませんでした（確認不可）。</p>
+<p><strong>届かない場合</strong></p>
+<ol>
+<li>迷惑メールフォルダを確認する</li>
+<li>受信箱の空き容量を確認する</li>
+<li>メールアドレスの誤りを確認する（誤りがあれば正しいアドレスで再登録）</li>
+<li>GoogleまたはAppleでのログインを試す（先にアプリを最新に更新）</li>
+</ol>
+<p><strong>無効・期限切れの場合</strong>：最新のメールのコードを使う（新しいコードを依頼するたびに以前のコードは無効）、すぐに入力する、コピー＆ペーストで前後にスペースが入っていないか確認する。</p>
+<p>コードは、登録時またはログイン時に入力したメールアドレスにだけ送られ、電話番号などほかの送信方法はありません。</p>
+<h2>Plaud Webにログインできないとき（v4.0.x以降）</h2>
+<p><a href="https://support.plaud.ai/hc/ja/articles/63431014074521" rel="noopener" target="_blank">公式ヘルプ</a>（2026年12月11日更新）は、よくある原因を次の順に挙げています。</p>
+<ol>
+<li><strong>アドレス</strong>：<code>www.plaud.ai</code>ではなく、<code>web.plaud.ai</code>を開く</li>
+<li><strong>ログイン方法</strong>：メール・Google・Appleを、Mobile Appで使っている方法から順に試す</li>
+<li><strong>パスワード</strong>：「パスワードをお忘れですか？」でリセットするか、「コードでログイン」を使う</li>
+<li><strong>2段階認証</strong>：オンの場合は、認証アプリまたはバックアップ方法を用意する</li>
+</ol>
+<p>2段階認証の設定手順は確認できませんでした（確認不可）。解決しない場合は、公式ヘルプからリクエストを送ります。これで必ずログインできるとは限りません。</p>
+<h2 id="faq">よくある質問</h2>
+<h3>Mobile Appがなくても、Webだけで使えますか？</h3>
+<p>v4.0.x以降の公式ページでは、Mobile Appがなくてもブラウザでインポート、文字起こし、要約、Ask Plaudを使えます。ただしデバイスのペアリングと設定にはMobile Appが必要です。要約は<a href="voice-recorder-ai-yoyaku.html">AI要約の解説</a>へ。</p>
+<h3>ログイン方法の違いで分かれた録音を、1つにまとめられますか？</h3>
+<p>公式が案内しているのは「同じ方法でログインし直す」ことだけで、まとめる方法は確認できませんでした（確認不可）。</p>
+<h3>デバイスを新しいアカウントに連携できません。</h3>
+<p><a href="https://support.plaud.ai/hc/ja/articles/63439108932121" rel="noopener" target="_blank">公式ヘルプ</a>（v4.0.x以降）では、別のアカウントに連携済みのデバイスは連携できず、先にそのアカウントから連携を解除します。転送・取り込みは<a href="voice-recorder-iphone-tensou.html">iPhoneへの転送の記事</a>をご覧ください。</p>
+<h2 id="summary">まとめ</h2>
+<ul>
+<li>アカウントは1つで、Mobile App・Web・Desktopで共有できる（v4.0.x以降）</li>
+<li>登録時と同じ方法（メール／Google／Apple）で入る</li>
+<li>Webは<code>web.plaud.ai</code>から。録音を表示するにはプライベートクラウド同期をオンにする</li>
+<li>公式ページはバージョン別。自分のバージョンのページを見る</li>
+</ul>
+<p>関連記事：<a href="plaud-vs-notta.html">PLAUDとNottaの比較</a>／<a href="ai-voice-recorder.html">AIボイスレコーダーのまとめ</a></p>
+<p>会議の録音・文字起こしにほかのツールも検討する場合の選択肢です。<a href="circleback.html">Circlebackの解説</a>もご覧ください。</p>
+<ul>
+<li>PR：<a href="https://go.circleback.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Circleback公式サイトを見る</a>／<a href="circleback.html">Circlebackの解説記事</a>（会議にボットを入れずにデスクトップアプリ（macOS・Windows）で録音でき、公式ヘルプの対応言語一覧は100言語で、日本語を含みます。2026年12月12日確認）</li>
+<li>PR：<a href="https://partner.krisp.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Krisp公式サイトを見る</a>／<a href="krisp.html">Krispの解説記事</a>（Krispの文字起こし対応16言語に日本語は含まれません）</li>
+<li>PR：<a href="https://px.a8.net/svt/ejp?a8mat=4BIH3J+1R4CSI+5J4W+5YRHE" rel="sponsored nofollow noopener" target="_blank">PLAUD 日本公式ストアを見る</a>／<a href="plaud-note-pro.html">PLAUD Note Proの解説記事</a></li>
+</ul>
+<p>ほかの記事は<a href="./">トップページ</a>から探せます。</p>
+<h2 id="sources">確認した公式ページ・出典（2026年12月12日確認）</h2>
+<ul>
+<li><a href="https://support.plaud.ai/hc/ja/articles/50946991610777" rel="noopener" target="_blank">Plaud：アカウントの作成（Note Pro、2026年10月29日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/63431011965977" rel="noopener" target="_blank">Plaud：Plaud Webへのログイン（v4.0.x以降、2026年12月11日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/63431014074521" rel="noopener" target="_blank">Plaud：Plaud Webにログインできない場合（v4.0.x以降、2026年12月11日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/64176368808985" rel="noopener" target="_blank">Plaud：Plaud Desktopへのログイン（v4.0.x以降、2026年12月11日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/53792840501657" rel="noopener" target="_blank">Plaud：Plaud Desktopへのログイン（v3.30.x以前、2026年12月11日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/63429905136921" rel="noopener" target="_blank">Plaud：パスワードを忘れた場合（v4.0.x以降、2026年12月11日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/8127897495311" rel="noopener" target="_blank">Plaud：認証コードが届かない・無効な場合（v3.30.x以前、2026年10月21日更新）</a></li>
+<li><a href="https://support.plaud.ai/hc/ja/articles/63439108932121" rel="noopener" target="_blank">Plaud：デバイスの連携（v4.0.x以降、2026年12月11日更新）</a></li>
+</ul>
+
+        </div>
+      </article>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-security.html">AI議事録の情報漏洩対策・セキュリティ</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a></li><li><a href="ai-mojiokoshi-gemini.html">GeminiでAI文字起こしする方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="google-meet-mojiokoshi-smartphone.html">Google Meetの文字起こしをスマホで使う方法</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="circleback-apple-watch.html">CirclebackのApple Watchアプリの使い方</a></li><li><a href="circleback-mcp.html">Circleback MCPとは？接続URL・認証・対応アプリ</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="krisp-discord.html">KrispをDiscordで使う方法</a></li><li><a href="web-kaigi-noizu-jokyo.html">Web会議のノイズ除去を比較（Zoom・Teams・MeetとKrisp）</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="notta-ryokin.html">Nottaの料金プラン</a></li><li><a href="notta-mojiokoshi.html">Nottaの文字起こしの使い方</a></li><li><a href="notta-memo-tsukaikata.html">Notta Memoの使い方・Memo Proとの違い</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="voice-recorder-ai-muryo.html">AIボイスレコーダーは無料で使える？</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="mojiokoshi-app-iphone.html">iPhoneの文字起こしアプリの選び方</a></li><li><a href="mojiokoshi-app-realtime.html">リアルタイム文字起こしアプリの選び方</a></li><li><a href="mojiokoshi-app-nanchou.html">難聴のある方に向けた文字起こしアプリ</a></li><li><a href="ai-mojiokoshi-douga.html">AIで動画を文字起こしする方法</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="plaud-notepin.html">PLAUD NotePinとは？NotePin Sとの違い・料金</a></li><li><a href="fireflies.html">Firefliesの日本語での使い方</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="tldv-kaiyaku.html">tl;dvの解約・退会・アンインストール方法</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li><li><a href="ai-agent-team-jidou-unyou.html">AIエージェント（Grok Bot）のチームで副業サイトとSNSを自動運用する方法</a></li><li><a href="kaigi-rokuon-app-windows.html">Windows PCの会議録音アプリの選び方</a></li><li><a href="teams-onenote-gijiroku.html">Teamsの議事録とOneNoteの連携</a></li><li><a href="zoom-gijiroku-hozon-basho.html">Zoomの議事録の保存先はどこ？録画・文字起こし・AI要約の探し方</a></li><li><a href="google-meet-mojiokoshi-seido.html">Google Meetの文字起こしの精度は？日本語対応と公式に書かれた条件</a></li><li><a href="voice-recorder-iphone-tensou.html">ボイスレコーダーの録音をiPhoneに転送する方法（PLAUD・Notta Memo）</a></li><li><a href="google-meet-mojiokoshi-hozon-basho.html">Google Meetの文字起こし・会議メモはどこに保存される？探し方と共有のしかた</a></li><li><a href="voice-recorder-ai-yoyaku.html">ボイスレコーダーのAI要約・議事録の作り方（PLAUD・Notta Memo）</a></li><li><a href="google-meet-jidou-memo-gijiroku.html">Google Meetの文字起こしを議事録にするには？自動メモ生成との違い</a></li><li><a href="krisp-tsukaenai.html">Krispが使えない時の確認順｜ダウンロード・インストールからKrisp Microphoneが出ない時まで</a></li><li><a href="notta-login.html">Nottaのログイン方法｜ログインできない・認証コードが届かないときの確認</a></li><li><a href="plaud-login.html">PLAUDのログイン方法｜アプリ・Web・Desktopの入り方と、ログインできないときの確認</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-disclosure">当サイトのリンクの一部はアフィリエイトリンク（広告）です。お申し込みがあると当サイトが報酬を受け取ることがありますが、お支払い額は変わりません。</p>
+      <nav aria-label="フッター">
+        <ul class="footer-nav">
+          <li><a href="./">日本語ガイド</a></li>
+          <li><a href="../guides.html" hreflang="en" lang="en">English guides</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../disclosure.html">Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
