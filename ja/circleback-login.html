@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Circleback（サークルバック）のログイン方法（メールに届くコードとSSO）、ログイン用コードのメールが届かないときの確認順、登録メールアドレスの変更手順を、公式サポートの範囲で整理します（2026年12月16日確認）。">
+  <title>Circlebackのログイン方法｜コードが届かないとき・SSO・メールアドレス変更まで</title>
+  <link rel="canonical" href="https://notetakernotes.com/ja/circleback-login.html">
+  <meta property="og:site_name" content="Notetaker Notes">
+  <meta property="og:title" content="Circlebackのログイン方法｜コードが届かないとき・SSO・メールアドレス変更まで">
+  <meta property="og:description" content="Circleback（サークルバック）のログイン方法（メールに届くコードとSSO）、ログイン用コードのメールが届かないときの確認順、登録メールアドレスの変更手順を、公式サポートの範囲で整理します（2026年12月16日確認）。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://notetakernotes.com/ja/circleback-login.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://notetakernotes.com/ogp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Circlebackのログイン方法｜コードが届かないとき・SSO・メールアドレス変更まで">
+  <meta name="twitter:description" content="Circleback（サークルバック）のログイン方法（メールに届くコードとSSO）、ログイン用コードのメールが届かないときの確認順、登録メールアドレスの変更手順を、公式サポートの範囲で整理します（2026年12月16日確認）。">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,system-ui,sans-serif;} h1,h2,h3,.prose{font-family:inherit;line-height:1.8;}</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Circlebackのログイン方法｜コードが届かないとき・SSO・メールアドレス変更まで",
+      "description": "Circleback（サークルバック）のログイン方法（メールに届くコードとSSO）、ログイン用コードのメールが届かないときの確認順、登録メールアドレスの変更手順を、公式サポートの範囲で整理します（2026年12月16日確認）。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "url": "https://notetakernotes.com/ja/circleback-login.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Notetaker Notes",
+        "url": "https://notetakernotes.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "パスワードでログインできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式ヘルプでは、パスワードでのログインについては確認できませんでした（確認不可）。公式の説明では、SSOを使わない場合は仕事用メールアドレスに届くコードでログインします。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ログインコードの有効期限や桁数は？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式ヘルプでは確認できませんでした（確認不可）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "コードを何度も間違えるとどうなりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式ヘルプでは確認できませんでした（確認不可）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "スマホアプリからのログイン手順は？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式ヘルプでは確認できませんでした（確認不可）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SSOが強制されたあとも、メールのコードでログインできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式の説明では、管理者がSSOを強制すると、ほかのログイン方法はすべてオフになります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "どのIDプロバイダーでSSOを使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SAMLとOIDCに対応しており、Okta、Google Workspace、Microsoft Entra ID などで使えると案内されています。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Circlebackは日本語に対応していますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式サイトでは、日本語を含む100以上の言語に対応していると案内されています。詳しくは Circlebackの使い方と日本語対応・料金 をご覧ください。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Notetaker Notes 日本語版</a>
+      <nav aria-label="メイン">
+        <ul class="nav-list">
+          <li><a href="./">AI議事録の比較</a></li>
+          <li><a href="ai-gijiroku-free.html">無料で使う</a></li>
+          <li><a href="../disclosure.html">広告について</a></li>
+          <li><a href="../privacy.html">プライバシー</a></li>
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <aside class="disclosure"><p><strong>【PR】本ページはアフィリエイト広告を含みます。</strong>リンク先でお申し込み・ご購入があると、当サイトが報酬を受け取ることがあります（お支払い額は変わりません）。掲載しているツールを当サイトが実際に使って試したレビューではありません。記載内容は2026年12月16日（日本時間）に各社の公式ページで確認した内容で、変更されることがあります。お申し込み前に必ず公式ページで最新情報をご確認ください。</p></aside>
+      <article>
+        <header class="article-head">
+          <p class="eyebrow">2026年12月16日確認</p>
+          <h1>Circlebackのログイン方法｜コードが届かないとき・SSO・メールアドレス変更まで</h1>
+        </header>
+        <div class="prose">
+
+<p>Circleback（サークルバック）にログインしようとしたときに、「どうやって入るの？」「コードのメールが来ない」「会社のSSOで入るように言われた」と迷う人に向けて、公式サポートに書かれている範囲でログインのしかたと困ったときの対処をまとめました（2026年12月16日確認）。実際に操作して確かめたものではありません。</p>
+<p>Circleback自体の概要や日本語対応については、<a href="circleback.html">Circlebackの使い方と日本語対応・料金</a>で詳しく紹介しています。</p>
+<h2>結論：基本はメールに届くコード、会社でSSOが強制されていればSSO</h2>
+<p>Circleback公式の説明では、ログイン方法は次の2つに分かれます。</p>
+<ul>
+<li><strong>SSOを使わない場合</strong>：ワークスペースのメンバーは、仕事用メールアドレスに届くコードを使ってログインします。</li>
+<li><strong>管理者がSSOを強制している場合</strong>：SSO（シングルサインオン）でログインします。このとき、ほかのログイン方法はすべてオフになります。</li>
+</ul>
+<p>会社のアカウントで使っている人は、まず自分のワークスペースでSSOが強制されているかどうかを管理者に確認すると迷いにくくなります。</p>
+<h2>メールに届くコードでログインする流れ</h2>
+<p>公式ヘルプで確認できた範囲で流れを書くと、次のとおりです。</p>
+<ol>
+<li><a href="https://circleback.ai/ja" rel="noopener" target="_blank">Circlebackの公式サイト</a>からログイン画面へ進む</li>
+<li>仕事用メールアドレスを使ってログインする</li>
+<li>そのメールアドレスに届いたコードを使ってログインを完了する</li>
+</ol>
+<p>なお、次の点は公式ヘルプでは確認できませんでした（確認不可）。</p>
+<ul>
+<li>公式のログインページのURL</li>
+<li>ログイン画面の正確なボタン名</li>
+<li>コードの桁数と有効期限</li>
+<li>コードを何度も間違えた場合の制限</li>
+</ul>
+<p>画面の表示が想定と違う場合は、無理に操作を続けず、公式サイトの案内に従ってください。</p>
+<h2>コードのメールが届かないとき</h2>
+<p>ログイン用のコードを含め、Circlebackからのメールが届かない場合について、公式サポート「Troubleshoot missing emails」では次の順で確認するよう案内されています。</p>
+<h3>1. 迷惑メールフォルダを確認する</h3>
+<p>まずは迷惑メール（spam / junk）フォルダを確認します。見つかった場合は「迷惑メールではない」とマークしておきましょう。</p>
+<h3>2. メールでのログインをやり直す</h3>
+<p>迷惑メールフォルダにもない場合は、届かないメールアドレスで、メールでログインする方法を使ってログインし直します。すでにログインしている場合は、いったんサインアウトしてからログインし直します。</p>
+<h3>3. 送信停止（email suppression）の仕組みを知っておく</h3>
+<p>メール事業者が恒久的な配信失敗（hard bounce）としてメールを拒否すると、Circlebackはそのアドレスへの送信を止めます。これを「email suppression」と呼びます。</p>
+<p>公式の説明では、配信失敗のあとにメールアドレスがブロックされていても、ログインすると自動的に送信が再開され、今後のメールを受け取れるようになります。ただし、拒否された原因そのものが解決していなければ、再び拒否されることがあります。</p>
+<h3>4. circleback.aiを許可リストに入れてもらう</h3>
+<p>会社のメールで受け取っている場合は、IT部門やメール事業者に依頼して circleback.ai を許可リストに入れてもらうと、今後の配信失敗を防ぎやすくなります。</p>
+<h3>5. Settings → Emails を確認する</h3>
+<p>それでも届かない場合は、Settings → Emails（Email preferences）で、必要なメールがオンになっているかを確認します。</p>
+<h3>6. サポートへ連絡する</h3>
+<p>ここまで試しても届かなければ、対象のメールアドレスと、届かないメールの種類を添えてCirclebackのサポートへ連絡するよう案内されています。</p>
+<h2>SSOでログインする場合</h2>
+<p>公式サポート「SSO」によると、IDプロバイダーを接続すると、ワークスペースのメンバーがSSOでログインできるようになります。</p>
+<ul>
+<li><strong>方式</strong>：SAMLとOIDCに対応</li>
+<li><strong>IDプロバイダーの例</strong>：Okta、Google Workspace、Microsoft Entra ID など</li>
+<li><strong>SSOの強制</strong>：接続後、ワークスペース管理者はSSOを強制できます。強制すると、ほかのログイン方法はすべてオフになり、誰がアクセスできるかはIDプロバイダー側で決まります。</li>
+<li><strong>SCIM</strong>：IDプロバイダーによるアカウント管理（SCIMプロビジョニング）にも対応しています。</li>
+</ul>
+<p>SSOが強制されたワークスペースでは、メールに届くコードでのログインは使えなくなります。ログインできない、アクセス権がないといった場合は、社内のIDプロバイダーを管理している担当者に確認しましょう。</p>
+<h2>登録メールアドレスを変更する手順</h2>
+<p>公式サポート「Change account email」では、次の手順が案内されています。</p>
+<ol>
+<li>Settings → Account を開く</li>
+<li>鉛筆アイコンを選ぶ</li>
+<li>現在のメールアドレスに届いたコードを入力する</li>
+<li>新しいメールアドレスを入力する</li>
+<li>新しいメールアドレスに届いたコードを入力する</li>
+</ol>
+<h3>新しいアドレスにすでにアカウントがある場合の注意</h3>
+<p>新しいメールアドレスで以前ログインしたことがあると、そのアドレスのアカウントがすでに存在している可能性があります。その場合は、新しいアドレス側のアカウントを削除してから変更します。</p>
+<p>新しいアドレス側のアカウントにある会議を残したい場合は、削除の前に、現在のアカウントへインポートしておきます。アカウントの削除については公式ヘルプ「<a href="https://circleback.ai/docs/support/account-and-setup/delete-your-account" rel="noopener" target="_blank">Delete your account</a>」に案内があります。</p>
+<h2>よくある質問</h2>
+<h3>Q. パスワードでログインできますか？</h3>
+<p>公式ヘルプでは、パスワードでのログインについては確認できませんでした（確認不可）。公式の説明では、SSOを使わない場合は仕事用メールアドレスに届くコードでログインします。</p>
+<h3>Q. ログインコードの有効期限や桁数は？</h3>
+<p>公式ヘルプでは確認できませんでした（確認不可）。</p>
+<h3>Q. コードを何度も間違えるとどうなりますか？</h3>
+<p>公式ヘルプでは確認できませんでした（確認不可）。</p>
+<h3>Q. スマホアプリからのログイン手順は？</h3>
+<p>公式ヘルプでは確認できませんでした（確認不可）。</p>
+<h3>Q. SSOが強制されたあとも、メールのコードでログインできますか？</h3>
+<p>公式の説明では、管理者がSSOを強制すると、ほかのログイン方法はすべてオフになります。</p>
+<h3>Q. どのIDプロバイダーでSSOを使えますか？</h3>
+<p>SAMLとOIDCに対応しており、Okta、Google Workspace、Microsoft Entra ID などで使えると案内されています。</p>
+<h3>Q. Circlebackは日本語に対応していますか？</h3>
+<p>公式サイトでは、日本語を含む100以上の言語に対応していると案内されています。詳しくは<a href="circleback.html">Circlebackの使い方と日本語対応・料金</a>をご覧ください。</p>
+<h2>まとめ</h2>
+<ul>
+<li>SSOを使わない場合は、仕事用メールアドレスに届くコードでログインします。</li>
+<li>管理者がSSOを強制している場合はSSOでログインし、ほかのログイン方法はオフになります。</li>
+<li>コードが届かないときは、迷惑メールの確認、メールでのログインのやり直し、許可リストへの追加、Settings → Emails の確認、サポートへの連絡の順に試します。</li>
+<li>メールアドレスの変更は Settings → Account の鉛筆アイコンから行い、新しいアドレスに既存アカウントがある場合は先に整理が必要です。</li>
+</ul>
+<p>ログイン後の活用については、<a href="circleback-mcp.html">Circleback MCPとは？</a>や<a href="circleback-apple-watch.html">CirclebackのApple Watchアプリの使い方</a>もあわせて参考にしてください。ほかのツールのログイン方法は<a href="notta-login.html">Nottaのログイン方法</a>、<a href="plaud-login.html">PLAUDのログイン方法</a>、ツール全体の比較は<a href="./">AI議事録ツール比較</a>にまとめています。</p>
+<h2>公式サイトを確認する</h2>
+<p>Circlebackは、日本語を含む100以上の言語に対応しており、macOS・Windows向けのデスクトップアプリではボットを通話に参加させずにミーティングを録音できます。ほかのツールとあわせて検討したい人は、それぞれの公式サイトも確認してみてください。</p>
+<ul>
+<li><a href="https://go.circleback.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Circleback公式サイトを見る</a>（PR）</li>
+<li><a href="https://partner.krisp.ai/atsushi" rel="sponsored nofollow noopener" target="_blank">Krisp公式サイトを見る</a>（PR）：Krispの文字起こし対応16言語に日本語は含まれません（<a href="https://help.krisp.ai/hc/en-us/articles/30146816045980-Record-your-meetings-with-Krisp-AI-Note-Taker" rel="noopener" target="_blank">Krispヘルプ</a>）。</li>
+</ul>
+<h2>確認した公式ページ・出典（2026年12月16日確認）</h2>
+<ul>
+<li><a href="https://circleback.ai/llms.txt" rel="noopener" target="_blank">Circleback 公式 llms.txt</a></li>
+<li><a href="https://circleback.ai/docs/support/account-and-setup/troubleshoot-missing-emails" rel="noopener" target="_blank">Circleback サポート「Troubleshoot missing emails」</a></li>
+<li><a href="https://circleback.ai/docs/support/security/single-sign-on/sso" rel="noopener" target="_blank">Circleback サポート「SSO」</a></li>
+<li><a href="https://circleback.ai/docs/support/account-and-setup/change-account-email" rel="noopener" target="_blank">Circleback サポート「Change account email」</a></li>
+<li><a href="https://circleback.ai/docs/support/account-and-setup/delete-your-account" rel="noopener" target="_blank">Circleback サポート「Delete your account」</a></li>
+<li><a href="https://circleback.ai/ja" rel="noopener" target="_blank">Circleback 日本語トップ</a></li>
+<li><a href="https://help.krisp.ai/hc/en-us/articles/30146816045980-Record-your-meetings-with-Krisp-AI-Note-Taker" rel="noopener" target="_blank">Krisp ヘルプ：Record your meetings with Krisp AI Note Taker</a>（文字起こしの対応16言語）</li>
+</ul>
+
+        </div>
+      </article>
+      <section class="prose" aria-labelledby="more-ja"><h2 id="more-ja">日本語ガイド一覧</h2><ul><li><a href="./">AI議事録ツール比較（日本語対応・料金）</a></li><li><a href="gijiroku-ai-chusho.html">中小企業向けAI議事録の選び方</a></li><li><a href="ai-gijiroku-security.html">AI議事録の情報漏洩対策・セキュリティ</a></li><li><a href="ai-gijiroku-free.html">無料で使えるAI議事録ツール</a></li><li><a href="ai-gijiroku-yoyaku-muryo.html">AI議事録の要約を無料で作る方法</a></li><li><a href="ai-gijiroku-chatgpt.html">ChatGPTでAI議事録を作る方法</a></li><li><a href="ai-mojiokoshi-gemini.html">GeminiでAI文字起こしする方法</a></li><li><a href="zoom-gijiroku.html">Zoomの議事録をAIで自動作成する方法</a></li><li><a href="teams-gijiroku.html">Teamsの議事録を自動生成する方法</a></li><li><a href="google-meet-mojiokoshi.html">Google Meetの文字起こし（無料で使える？）</a></li><li><a href="google-meet-mojiokoshi-smartphone.html">Google Meetの文字起こしをスマホで使う方法</a></li><li><a href="circleback.html">Circlebackの使い方・日本語対応・料金</a></li><li><a href="circleback-apple-watch.html">CirclebackのApple Watchアプリの使い方</a></li><li><a href="circleback-mcp.html">Circleback MCPとは？接続URL・認証・対応アプリ</a></li><li><a href="krisp.html">Krispの日本語対応・料金・無料版</a></li><li><a href="krisp-discord.html">KrispをDiscordで使う方法</a></li><li><a href="web-kaigi-noizu-jokyo.html">Web会議のノイズ除去を比較（Zoom・Teams・MeetとKrisp）</a></li><li><a href="circleback-vs-krisp.html">CirclebackとKrispの比較</a></li><li><a href="notta-vs-circleback.html">Notta と Circleback の比較</a></li><li><a href="notta-ryokin.html">Nottaの料金プラン</a></li><li><a href="notta-mojiokoshi.html">Nottaの文字起こしの使い方</a></li><li><a href="notta-memo-tsukaikata.html">Notta Memoの使い方・Memo Proとの違い</a></li><li><a href="plaud-vs-notta.html">PLAUDとNottaの比較</a></li><li><a href="ai-voice-recorder.html">AIボイスレコーダーの選び方</a></li><li><a href="voice-recorder-ai-muryo.html">AIボイスレコーダーは無料で使える？</a></li><li><a href="kaigi-rokuon-app.html">会議の録音・文字起こしアプリ</a></li><li><a href="mojiokoshi-app-iphone.html">iPhoneの文字起こしアプリの選び方</a></li><li><a href="mojiokoshi-app-realtime.html">リアルタイム文字起こしアプリの選び方</a></li><li><a href="mojiokoshi-app-nanchou.html">難聴のある方に向けた文字起こしアプリ</a></li><li><a href="ai-mojiokoshi-douga.html">AIで動画を文字起こしする方法</a></li><li><a href="plaud-note-pro.html">PLAUD Note Pro の料金と比較</a></li><li><a href="plaud-notepin.html">PLAUD NotePinとは？NotePin Sとの違い・料金</a></li><li><a href="fireflies.html">Firefliesの日本語での使い方</a></li><li><a href="tldv.html">tl;dvの料金・日本語対応・ボットの見え方</a></li><li><a href="tldv-kaiyaku.html">tl;dvの解約・退会・アンインストール方法</a></li><li><a href="ai-gijiroku-alternative.html">AI GIJIROKU（オルツ）終了後の乗り換え先</a></li><li><a href="ai-agent-team-jidou-unyou.html">AIエージェント（Grok Bot）のチームで副業サイトとSNSを自動運用する方法</a></li><li><a href="kaigi-rokuon-app-windows.html">Windows PCの会議録音アプリの選び方</a></li><li><a href="teams-onenote-gijiroku.html">Teamsの議事録とOneNoteの連携</a></li><li><a href="zoom-gijiroku-hozon-basho.html">Zoomの議事録の保存先はどこ？録画・文字起こし・AI要約の探し方</a></li><li><a href="google-meet-mojiokoshi-seido.html">Google Meetの文字起こしの精度は？日本語対応と公式に書かれた条件</a></li><li><a href="voice-recorder-iphone-tensou.html">ボイスレコーダーの録音をiPhoneに転送する方法（PLAUD・Notta Memo）</a></li><li><a href="google-meet-mojiokoshi-hozon-basho.html">Google Meetの文字起こし・会議メモはどこに保存される？探し方と共有のしかた</a></li><li><a href="voice-recorder-ai-yoyaku.html">ボイスレコーダーのAI要約・議事録の作り方（PLAUD・Notta Memo）</a></li><li><a href="google-meet-jidou-memo-gijiroku.html">Google Meetの文字起こしを議事録にするには？自動メモ生成との違い</a></li><li><a href="krisp-tsukaenai.html">Krispが使えない時の確認順｜ダウンロード・インストールからKrisp Microphoneが出ない時まで</a></li><li><a href="notta-login.html">Nottaのログイン方法｜ログインできない・認証コードが届かないときの確認</a></li><li><a href="plaud-login.html">PLAUDのログイン方法｜アプリ・Web・Desktopの入り方と、ログインできないときの確認</a></li><li><a href="circleback-login.html">Circlebackのログイン方法｜コードが届かないとき・SSO・メールアドレス変更まで</a></li><li><a href="tldv-login.html">tl;dv（tl dv）のログイン方法｜過去の会議が見つからない・ページが開かないときの対処法</a></li></ul></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-disclosure">当サイトのリンクの一部はアフィリエイトリンク（広告）です。お申し込みがあると当サイトが報酬を受け取ることがありますが、お支払い額は変わりません。</p>
+      <nav aria-label="フッター">
+        <ul class="footer-nav">
+          <li><a href="./">日本語ガイド</a></li>
+          <li><a href="../guides.html" hreflang="en" lang="en">English guides</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../disclosure.html">Disclosure</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
